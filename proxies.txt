@@ -1,7 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=www.firoeeni.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
-https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d
 https://t.me/proxy?server=secend-co.8keymond.site&port=9988&secret=10400103324995b07c030386e886e7f1
 https://t.me/proxy?server=proxystar.tgfast.top&port=8443&secret=dd8d3fdab52b11b4dd171cbc96f3790d0d
 https://t.me/proxy?server=mtproto.tgfast.top&port=7319&secret=dd446c657dcdbed6c5f59b29153c377029
@@ -25,3 +24,4 @@ https://t.me/proxy?server=pofak.mikhay.co.uk&port=8443&secret=EERighJJvXrFGRMCIM
 https://t.me/proxy?server=avataro.8keymond.site&port=9988&secret=10400103324995b07c030386e886e7f1
 https://t.me/proxy?server=5.222.20.63&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09
