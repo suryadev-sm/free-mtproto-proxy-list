@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=pspro9.co.uk&port=443&secret=dd104462821349bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.9.115&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.1.17&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275
@@ -24,4 +25,3 @@ https://t.me/proxy?server=31.6.50.22&port=443&secret=295e106c4caf38283a90e892884
 https://t.me/proxy?server=213.189.9.123&port=443&secret=ee74a294d10d87161a84b4fa420590ca323231332e3138392e392e313233
 https://t.me/proxy?server=176.65.151.77&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 https://t.me/proxy?server=176.65.151.242&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-https://t.me/proxy?server=162.19.251.245&port=443&secret=ee76356a8987e1ec6c2b3546bcbfa744
