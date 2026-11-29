@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 29 Nov 2026, 01:10 UTC | **Working now:** 24
+**Last update:** 29 Nov 2026, 01:40 UTC | **Working now:** 23
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -40,8 +40,7 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 20 | `91.107.140.144` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
 | 21 | `65.21.227.250` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=65.21.227.250&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
 | 22 | `65.109.106.179` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=65.109.106.179&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 23 | `stamina.mipysq.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=stamina.mipysq.ir&port=8443&secret=1603010200010001fc030386e24c3add) |
-| 24 | `james.mipysq.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=james.mipysq.ir&port=8443&secret=1603010200010001fc030386e24c3add) |
+| 23 | `james.mipysq.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=james.mipysq.ir&port=8443&secret=1603010200010001fc030386e24c3add) |
 
 ## How to use
 
