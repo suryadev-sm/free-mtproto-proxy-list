@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 29 Nov 2026, 04:40 UTC | **Working now:** 21
+**Last update:** 29 Nov 2026, 05:10 UTC | **Working now:** 22
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -36,9 +36,10 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 16 | `iprange.mipysq.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=iprange.mipysq.ir&port=8443&secret=1603010200010001fc030386e24c3add) |
 | 17 | `plum.heronglade.space` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=plum.heronglade.space&port=8443&secret=ee104dfe5da09d676c233f72e6d8daaef4786170692e6f7a6f6e2e7275) |
 | 18 | `petalcinder.heronglade.space` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=petalcinder.heronglade.space&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275) |
-| 19 | `t1.lava-pro.ru` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=t1.lava-pro.ru&port=443&secret=7u6KFGBDiXosyHifmCJ_Oud0MS5sYXZhLXByby5ydQ) |
-| 20 | `Rudmoain.co.uk.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d) |
-| 21 | `mio.mozitop.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 19 | `trial3.proxytale.lol` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=trial3.proxytale.lol&port=443&secret=ee70bb8fb64b1557bc8c2a93606902d7e07472616e73706f727432342e7275) |
+| 20 | `t1.lava-pro.ru` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=t1.lava-pro.ru&port=443&secret=7u6KFGBDiXosyHifmCJ_Oud0MS5sYXZhLXByby5ydQ) |
+| 21 | `Rudmoain.co.uk.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d) |
+| 22 | `mio.mozitop.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 
 ## How to use
 
