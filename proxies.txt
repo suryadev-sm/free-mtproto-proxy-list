@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=forour.mahdibeir.ir&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=predika.mahdibeir.ir&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=trail.sorrelbay.xyz&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
@@ -23,5 +25,3 @@ https://t.me/proxy?server=52.220.200.88&port=9530&secret=ee990dc68eee0ecb0f4771c
 https://t.me/proxy?server=65.109.106.132&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=65.108.123.76&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=51.20.193.167&port=443&secret=eeffe1f0996c3fed5cdda75531b71d7b756177732e616d617a6f6e2e636f6d
-https://t.me/proxy?server=5.102.37.20&port=443&secret=eefc1eaf7cf773e1518c7998bb71ade0917777772e636c6f7564666c6172652e636f6d
