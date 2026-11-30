@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=168.119.142.46&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=65.21.227.204&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=web-ir.4allbest.shop.&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=radar.lanternmoss.top&port=8443&secret=eeb68b66e59328f050485be0f96193ef26786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=prism.velvetoak.work&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
@@ -12,7 +14,6 @@ https://t.me/proxy?server=wind.velvetoak.work&port=8443&secret=ee2b6eb790d613a17
 https://t.me/proxy?server=saturn.hollowfern.sbs&port=8443&secret=eeb68b66e59328f050485be0f96193ef26786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=pepperember.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
 https://t.me/proxy?server=velvethorizon.kelpmoor.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165706574726f766963682e7275
-https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=dizgrakh.mamadali.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=kasco.alhosein.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=jadid.porsorate.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
@@ -22,6 +23,5 @@ https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b34
 https://t.me/proxy?server=light.heronglade.space&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
 https://t.me/proxy?server=frost.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=199.246.127.144&port=443&secret=0b0205af4ea1511058c799a11f75287b
 https://t.me/proxy?server=hex.telehelp.top&port=443&secret=eeac244c6bafa9d8cc1385ff1b816adb7964726976652e676f6f676c652e636f6d
-https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
-https://t.me/proxy?server=neobhod.noblok.org&port=443&secret=ee59523800f28b6c8384f93860bf9563026e656f62686f642e6e6f626c6f6b2e6f7267
