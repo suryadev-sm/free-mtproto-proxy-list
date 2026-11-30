@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=5.222.28.84&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.43.76&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=maple.driftquill.click&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=titan.hollowfern.sbs&port=8443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=www.www.360r.ir&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -22,6 +25,3 @@ https://t.me/proxy?server=phoenix.driftquill.click&port=8443&secret=eeb68b66e593
 https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65
 https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374
 https://t.me/proxy?server=www-tv5-sportnews.iribbtv98.com.tr&port=33895&secret=ee8df7f7f68798e6d5bca5e68bc54f1f9e7777772e676f6f676c652e636f6d
-https://t.me/proxy?server=srv-fgcqyt.giverra.sbs&port=443&secret=ee5c586edbacecaae2d5006e1a92e557a2646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=game.drzibanam.ir&port=2087&secret=744789ac9706a1604a3ef9c05bc07f10
-https://t.me/proxy?server=cotst.goalir.co.uk&port=9443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
