@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=quartz.driftquill.click&port=8443&secret=eeb68b66e59328f050485be0f96193ef26786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=zephyr.velvetoak.work&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=sky.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=drift.heronglade.space&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275
 https://t.me/proxy?server=www.artzxcb1000.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=mesleash.nist.dar.jahan.ir.artzxcb1000.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=web.pushinero.info&port=443&secret=7HQighJPBNMYVRNB6tdkVw
@@ -21,7 +25,3 @@ https://t.me/proxy?server=79.182.228.80&port=8443&secret=ee899032aa75159cc1d735f
 https://t.me/proxy?server=79.182.228.193&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b3564726976652e676f6f676c652e636f6d
 https://t.me/proxy?server=77.216.4.112&port=443&secret=eec8017bc0cd6ea4b51ca268fb7b3aba6237372e6d69736875746b696e2e636c69636b
 https://t.me/proxy?server=71v.le.ezk.4.6b.go.go.rosegogo.ir&port=8443&secret=eeNI0VVoN2N3qBrz9BcsrQ
-https://t.me/proxy?server=5.222.1.7&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=48.103.142.138&port=8443&secret=eee38448c7e07ec8d42dfb2ca4d668b790617669746f2e7275
-https://t.me/proxy?server=35.240.237.55&port=12345&secret=ee3900e931e2dbab61ad76a64a921013787777772e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=3.75.204.148&port=22&secret=65b686eb6cf8be7ae145983e377e613f
