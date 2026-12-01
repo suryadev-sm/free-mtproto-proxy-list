@@ -1,5 +1,18 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=shopp.dravino.ir&port=8443&secret=eeNI0VVoN2N3qBrz9BcsrQ
+https://t.me/proxy?server=rain.mur-mur.cv&port=6600&secret=d77db43ee3721f0fcb40a4ff63b5cd27
+https://t.me/proxy?server=mo.hermesss.de5.net&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275
+https://t.me/proxy?server=cdn.167-235-67-235.traefik.me&port=443&secret=3foPsjDyVrP9DiZrTPo17aQ
+https://t.me/proxy?server=85.93.2.31&port=443&secret=ee09ec1490b20fc584fe0b6e9277c4ae3e7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=82.39.165.231&port=443&secret=eedb90c023c0d4c88896496f718461762c7777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=82.152.197.47&port=8585&secret=eecc8e274299e8f9fd3548ef0c993706437777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=5.222.49.21&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=176.117.107.190&port=2096&secret=dd3586bc4ed735a4fdd192f325e4a40d22
+https://t.me/proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250
+https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7
+https://t.me/proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=fandogh.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
@@ -7,8 +20,3 @@ https://t.me/proxy?server=web-ir.4allbest.shop.&port=443&secret=AAAAAAAAAAAAAAAA
 https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b
 https://t.me/proxy?server=termsnal.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=meli2.irani-erd.co.uk&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
-https://t.me/proxy?server=91.108.240.224&port=443&secret=ee4e37ef322ac52cdb7653add28574367a7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=95.217.135.110&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ir.tovel.cl&port=443&secret=EERighJJvXrFGRMCIMjdCQ
