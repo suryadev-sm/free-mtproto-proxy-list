@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=onyx.hollowfern.sbs&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=white.driftquill.click&port=8443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=meli2.irani-erd.co.uk&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+https://t.me/proxy?server=91.108.240.224&port=443&secret=ee4e37ef322ac52cdb7653add28574367a7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=flintsky.heronglade.space&port=8443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82706574726f766963682e7275
+https://t.me/proxy?server=haven.heronglade.space&port=443&secret=ee7b7ab3da1b1cf3dad8b26b452df3ba82786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=95.217.135.110&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=recv.driftquill.click&port=8443&secret=eeb68b66e59328f050485be0f96193ef26786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=platinum.hollowfern.sbs&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
@@ -19,9 +25,3 @@ https://t.me/proxy?server=mirage.velvetoak.work&port=8443&secret=ee2b6eb790d613a
 https://t.me/proxy?server=mci.herze.ir.abbbbaaai.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ir.gta.cx&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=198.100.154.27&port=8443&secret=36a73f940959c7724302290424f1ddf7
-https://t.me/proxy?server=191.44.90.159&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=191.44.90.131&port=8443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157617669746f2e7275
-https://t.me/proxy?server=16.176.166.133&port=443&secret=3a7f339d62b7192c24cfb4cc36d7ed8d
-https://t.me/proxy?server=silverthistle.kelpmoor.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce3706574726f766963682e7275
-https://t.me/proxy?server=falcon.sorrelbay.xyz&port=443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275
