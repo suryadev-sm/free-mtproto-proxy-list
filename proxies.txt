@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=94.183.186.82&port=2053&secret=03ae3de173069663464ed059d126f1ca
+https://t.me/proxy?server=5.222.55.161&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=157.180.32.255&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D
+https://t.me/proxy?server=141.11.175.24&port=443&secret=645b0e00c13c9800271207485914e42b
+https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=65.109.106.132&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
@@ -9,9 +14,3 @@ https://t.me/proxy?server=Rain.mur-mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XN
 https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
 https://t.me/proxy?server=cdn.viasplit.com&port=8443&secret=dd71889eb517157210d61df330a5f11d95
 https://t.me/proxy?server=45.135.194.215&port=443&secret=d608bd42c3d9792e2b981a0ee0af6e5c
-https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.28.84&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=5.222.43.76&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=nebula.velvetoak.work&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
