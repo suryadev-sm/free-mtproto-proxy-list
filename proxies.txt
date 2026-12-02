@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=polyproxy.d-n-s.name&port=443&secret=eec3ba07d844ff3a384f0976dcf8ce06d0706f6c7970726f78792e642d6e2d732e6e616d65
+https://t.me/proxy?server=hilda.pikochin.ir&port=9443&secret=d7efd138edc1107fbf3133eba2dfbf04
+https://t.me/proxy?server=91.107.174.112&port=8880&secret=3TSAhEzkhBGDlAAAAAAAAAAAAAAA
+https://t.me/proxy?server=5.222.63.194&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=5.222.58.30&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=154.83.199.73&port=62807&secret=ee19245345d4de398db9c4d02363a1785c7777772e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
 https://t.me/proxy?server=87.248.144.154&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=87.248.144.98&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -18,7 +25,3 @@ https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549
 https://t.me/proxy?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
 https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70
 https://t.me/proxy?server=62.238.103.29&port=443&secret=104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09
-https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.cc&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
-https://t.me/proxy?server=refiq.poolaki.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
