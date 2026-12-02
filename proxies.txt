@@ -18,7 +18,3 @@ https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3
 https://t.me/proxy?server=soaqsiul6fe4.contigolibre.com&port=8080&secret=ee41d43b40ac0da9c371f93682a79a1d4a7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=65.109.207.254&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=5.222.63.181&port=8443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=45.134.38.250&port=8443&secret=7hBEYoISSb16xRkTAiDCXQlnb29nbGUuY29t
-https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
-https://t.me/proxy?server=87.248.144.98&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.144.154&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
