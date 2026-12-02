@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=65.109.106.179&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=propro-high.de5.net&port=4443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b706574726f766963682e7275
 https://t.me/proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=65.108.54.54&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D
@@ -15,6 +18,3 @@ https://t.me/proxy?server=mizaneshgh2.co.uk&port=4455&secret=dd104462821249bd7ac
 https://t.me/proxy?server=216.86.71.50&port=443&secret=875c9dd464f0b535e8bc78d7f0bd7677
 https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374
 https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65
-https://t.me/proxy?server=soaqsiul6fe4.contigolibre.com&port=8080&secret=ee41d43b40ac0da9c371f93682a79a1d4a7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=65.109.207.254&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
-https://t.me/proxy?server=5.222.63.181&port=8443&secret=1603010200010001fc030386e24c3add
