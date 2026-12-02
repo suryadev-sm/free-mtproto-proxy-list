@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 02 Dec 2026, 09:40 UTC | **Working now:** 19
+**Last update:** 02 Dec 2026, 10:10 UTC | **Working now:** 20
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -18,25 +18,26 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 | # | Server | Port | Link |
 |---|--------|------|------|
-| 1 | `87.248.144.50` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 2 | `87.248.144.60` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.60&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 3 | `e3fand.fesgheli.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 4 | `5.222.36.45` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.36.45&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
-| 5 | `5.222.39.91` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.39.91&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
-| 6 | `khamenei.ir.handmadeisf.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=khamenei.ir.handmadeisf.ir&port=443&secret=ee1a499af9a7a18282da82e30714402e157777772e6165726f666c6f742e7275) |
-| 7 | `5.222.59.71` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.59.71&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 8 | `5.222.48.88` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.48.88&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 9 | `176.117.107.91` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
-| 10 | `176.117.107.50` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
-| 11 | `176.117.107.251` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.251&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
-| 12 | `176.117.107.179` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
-| 13 | `176.117.107.149` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.149&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
-| 14 | `its.fastprx.co.uk` | 2086 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27) |
-| 15 | `My.fastprx.co.uk` | 2052 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=My.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d) |
-| 16 | `all.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 17 | `pofak.mikhay.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=pofak.mikhay.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 18 | `135.181.213.101` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=135.181.213.101&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
-| 19 | `167.233.179.230` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=167.233.179.230&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
+| 1 | `85.133.219.12` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 2 | `87.248.144.50` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 3 | `87.248.144.60` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.60&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 4 | `e3fand.fesgheli.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 5 | `5.222.36.45` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.36.45&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
+| 6 | `5.222.39.91` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.39.91&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
+| 7 | `khamenei.ir.handmadeisf.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=khamenei.ir.handmadeisf.ir&port=443&secret=ee1a499af9a7a18282da82e30714402e157777772e6165726f666c6f742e7275) |
+| 8 | `5.222.59.71` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.59.71&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 9 | `5.222.48.88` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.48.88&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 10 | `176.117.107.91` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
+| 11 | `176.117.107.50` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
+| 12 | `176.117.107.251` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.251&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
+| 13 | `176.117.107.179` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
+| 14 | `176.117.107.149` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.149&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
+| 15 | `its.fastprx.co.uk` | 2086 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27) |
+| 16 | `My.fastprx.co.uk` | 2052 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=My.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d) |
+| 17 | `all.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 18 | `pofak.mikhay.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=pofak.mikhay.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 19 | `135.181.213.101` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=135.181.213.101&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
+| 20 | `167.233.179.230` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=167.233.179.230&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09) |
 
 ## How to use
 
