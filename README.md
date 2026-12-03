@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 03 Dec 2026, 17:10 UTC | **Working now:** 15
+**Last update:** 03 Dec 2026, 17:40 UTC | **Working now:** 16
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -18,21 +18,22 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 | # | Server | Port | Link |
 |---|--------|------|------|
-| 1 | `65.109.106.132` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=65.109.106.132&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 2 | `135.181.74.183` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 3 | `65.108.123.76` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=65.108.123.76&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 4 | `87.248.144.211` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.211&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
-| 5 | `5.222.35.105` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.35.105&port=8880&secret=5-_AMOZrokJO9KWrB_FeBA) |
-| 6 | `freeconnect.lol` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 7 | `iphone.sincevidaokthen.co.uk` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872) |
-| 8 | `hide.sincevidaokthen.co.uk` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca) |
-| 9 | `envoy1-tel.tunnelwizard.net` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=envoy1-tel.tunnelwizard.net&port=443&secret=7lpZ7barqkVJeyOWoDGVwRFkYXJ0bm9kZS5jb20) |
-| 10 | `nyakawai.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 11 | `puot.mozitop.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 12 | `rain.mur-mur.cv.` | 6600 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=rain.mur-mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XNJw) |
-| 13 | `ving.mozitop.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 14 | `premium.speed-benz.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 15 | `dns.speed-benz.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 1 | `89.251.9.189` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=89.251.9.189&port=443&secret=ee1a8d4c7b70e219e1dc5262c905dca665707833352e7361666573656c6c65722e6972) |
+| 2 | `49.12.185.118` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=49.12.185.118&port=443&secret=7iJ0lf3qzeqD6HJzdm8skNppci5jaGFuY2hvYWxob21icm8uY2w) |
+| 3 | `38.17.115.245` | 31337 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=38.17.115.245&port=31337&secret=5dea1289c61729a9edad8687f1901f64) |
+| 4 | `176.117.107.114` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.114&port=2096&secret=dd924cc60d4b4125004eda4b6102f348e1) |
+| 5 | `you.pelastic.co.uk.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=you.pelastic.co.uk.&port=443&secret=ddc3b375786a3b9630e44cf87d2033a441) |
+| 6 | `matrixxx.vip` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970) |
+| 7 | `my.1py.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
+| 8 | `broxy.saatchi.space` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
+| 9 | `65.109.106.132` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=65.109.106.132&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
+| 10 | `135.181.74.183` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
+| 11 | `65.108.123.76` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=65.108.123.76&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
+| 12 | `87.248.144.211` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.211&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
+| 13 | `5.222.35.105` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.35.105&port=8880&secret=5-_AMOZrokJO9KWrB_FeBA) |
+| 14 | `freeconnect.lol` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
+| 15 | `iphone.sincevidaokthen.co.uk` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872) |
+| 16 | `hide.sincevidaokthen.co.uk` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca) |
 
 ## How to use
 
