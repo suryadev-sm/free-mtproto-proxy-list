@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=https-dns.dnstls.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ucpro.bornexa.ir&port=444&secret=ddd0d6e111bada5511fcce9584deadbeef
 https://t.me/proxy?server=srv-kmgybb.sixlimp.shop&port=443&secret=ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d
@@ -18,5 +20,3 @@ https://t.me/proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=94.182.107.31&port=8443&secret=dd64757374696e74686577696e642e6972
-https://t.me/proxy?server=85.8.231.219&port=2053&secret=dd64757374696e74686577696e642e6972
-https://t.me/proxy?server=62.113.102.62&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275
