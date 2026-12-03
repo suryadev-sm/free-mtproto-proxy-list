@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=91.107.179.170&port=8443&secret=104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=https-dns.dnstls.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -14,9 +17,4 @@ https://t.me/proxy?server=194.87.48.161&port=36904&secret=ee19245345d4de398db9c4
 https://t.me/proxy?server=185.141.219.61&port=13689&secret=ee19245345d4de398db9c4d02363a1785c7777772e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=185.117.0.207&port=443&secret=00000000000000000000000000000000
 https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/proxy?server=jhndoes.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/proxy?server=94.182.107.31&port=8443&secret=dd64757374696e74686577696e642e6972

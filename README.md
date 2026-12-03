@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 03 Dec 2026, 07:10 UTC | **Working now:** 20
+**Last update:** 03 Dec 2026, 07:40 UTC | **Working now:** 18
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -18,26 +18,24 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 | # | Server | Port | Link |
 |---|--------|------|------|
-| 1 | `85.133.219.11` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 2 | `https-dns.dnstls.info.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=https-dns.dnstls.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 3 | `speed.runserver.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 4 | `ucpro.bornexa.ir` | 444 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ucpro.bornexa.ir&port=444&secret=ddd0d6e111bada5511fcce9584deadbeef) |
-| 5 | `srv-kmgybb.sixlimp.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=srv-kmgybb.sixlimp.shop&port=443&secret=ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d) |
-| 6 | `e.api.alruno.casa` | 1443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=e.api.alruno.casa&port=1443&secret=dd8ef6ae2a68829529b0cf66f8826baa63) |
-| 7 | `connect.0xl1r.cfd` | 853 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=connect.0xl1r.cfd&port=853&secret=eea1f31ce5039ccb8331e906d5ab00a31777622e7275) |
-| 8 | `91.107.240.173` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.107.240.173&port=443&secret=f4413c17777a0b2654e88f47268d9370) |
-| 9 | `5.222.51.84` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.51.84&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 10 | `5.222.29.203` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.29.203&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 11 | `194.87.48.161` | 36904 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.87.48.161&port=36904&secret=ee19245345d4de398db9c4d02363a1785c7777772e6d6963726f736f66742e636f6d) |
-| 12 | `185.141.219.61` | 13689 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=185.141.219.61&port=13689&secret=ee19245345d4de398db9c4d02363a1785c7777772e6d6963726f736f66742e636f6d) |
-| 13 | `185.117.0.207` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=185.117.0.207&port=443&secret=00000000000000000000000000000000) |
-| 14 | `proxtstar.live` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 15 | `jhndoes.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=jhndoes.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 16 | `exiscos.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 17 | `85.133.219.13` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 18 | `85.133.219.14` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 19 | `ultraproxy.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 20 | `94.182.107.31` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=94.182.107.31&port=8443&secret=dd64757374696e74686577696e642e6972) |
+| 1 | `91.107.179.170` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.107.179.170&port=8443&secret=104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09104462821249bd7ac519130220c8dd09) |
+| 2 | `Rudmoain.co.uk.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d) |
+| 3 | `mio.mozitop.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 4 | `85.133.219.11` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 5 | `https-dns.dnstls.info.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=https-dns.dnstls.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 6 | `speed.runserver.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 7 | `ucpro.bornexa.ir` | 444 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ucpro.bornexa.ir&port=444&secret=ddd0d6e111bada5511fcce9584deadbeef) |
+| 8 | `srv-kmgybb.sixlimp.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=srv-kmgybb.sixlimp.shop&port=443&secret=ee75c62721fd8bb33bcf33f6e43d165c50646c2e676f6f676c652e636f6d) |
+| 9 | `e.api.alruno.casa` | 1443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=e.api.alruno.casa&port=1443&secret=dd8ef6ae2a68829529b0cf66f8826baa63) |
+| 10 | `connect.0xl1r.cfd` | 853 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=connect.0xl1r.cfd&port=853&secret=eea1f31ce5039ccb8331e906d5ab00a31777622e7275) |
+| 11 | `91.107.240.173` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.107.240.173&port=443&secret=f4413c17777a0b2654e88f47268d9370) |
+| 12 | `5.222.51.84` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.51.84&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 13 | `5.222.29.203` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.29.203&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 14 | `194.87.48.161` | 36904 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.87.48.161&port=36904&secret=ee19245345d4de398db9c4d02363a1785c7777772e6d6963726f736f66742e636f6d) |
+| 15 | `185.141.219.61` | 13689 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=185.141.219.61&port=13689&secret=ee19245345d4de398db9c4d02363a1785c7777772e6d6963726f736f66742e636f6d) |
+| 16 | `185.117.0.207` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=185.117.0.207&port=443&secret=00000000000000000000000000000000) |
+| 17 | `proxtstar.live` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
+| 18 | `exiscos.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 
 ## How to use
 
