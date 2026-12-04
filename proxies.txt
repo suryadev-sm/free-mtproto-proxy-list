@@ -3,6 +3,8 @@ https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740
 https://t.me/proxy?server=194.60.228.23&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
 https://t.me/proxy?server=194.60.228.136&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=194.60.228.122&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
+https://t.me/proxy?server=samsung.com.mur-mur.cv&port=443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=nokia.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q%3D%3D
 https://t.me/proxy?server=94.130.69.47&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267
 https://t.me/proxy?server=5.222.38.9&port=8443&secret=1603010200010001fc030386e24c3add
