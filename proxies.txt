@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=194.60.228.23&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
+https://t.me/proxy?server=194.60.228.136&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk
+https://t.me/proxy?server=194.60.228.122&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
 https://t.me/proxy?server=94.130.69.47&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267
 https://t.me/proxy?server=5.222.38.9&port=8443&secret=1603010200010001fc030386e24c3add
@@ -20,5 +23,3 @@ https://t.me/proxy?server=87.248.144.214&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQ
 https://t.me/proxy?server=proxy.irmnets.com&port=4366&secret=dd79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=hair.lite64.pro&port=443&secret=ee2e525a57eba79e5c53405a2e82321e0b686169722e6c69746536342e70726f
 https://t.me/proxy?server=54.180.157.155&port=443&secret=ee8683c68fe41d1a7d5fa6a146f6ada687617a7572652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=5.222.56.39&port=8443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=178.105.149.159&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA
