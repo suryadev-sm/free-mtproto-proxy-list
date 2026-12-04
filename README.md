@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 04 Dec 2026, 03:10 UTC | **Working now:** 23
+**Last update:** 04 Dec 2026, 03:40 UTC | **Working now:** 22
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -30,17 +30,16 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 10 | `87.248.144.98` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.98&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 11 | `room.fanzon.co.uk` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=room.fanzon.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 12 | `54.93.154.243` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d) |
-| 13 | `23.27.246.93` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=23.27.246.93&port=7443&secret=ee89fdc4c8e3b083a5351c270a8f4a627c6d792e61657a612e7275) |
-| 14 | `www.zone51.online` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65) |
-| 15 | `172.104.203.20` | 4366 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.104.203.20&port=4366&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 16 | `proxy.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 17 | `87.248.144.215` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
-| 18 | `87.248.144.212` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.212&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk) |
-| 19 | `87.248.144.213` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.213&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk) |
-| 20 | `87.248.144.214` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.214&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk) |
-| 21 | `proxy.irmnets.com` | 4366 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.irmnets.com&port=4366&secret=dd79e344818749bd7ac519130220c25d09) |
-| 22 | `hair.lite64.pro` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=hair.lite64.pro&port=443&secret=ee2e525a57eba79e5c53405a2e82321e0b686169722e6c69746536342e70726f) |
-| 23 | `54.180.157.155` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=54.180.157.155&port=443&secret=ee8683c68fe41d1a7d5fa6a146f6ada687617a7572652e6d6963726f736f66742e636f6d) |
+| 13 | `www.zone51.online` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65) |
+| 14 | `172.104.203.20` | 4366 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.104.203.20&port=4366&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 15 | `proxy.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 16 | `87.248.144.215` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
+| 17 | `87.248.144.212` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.212&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk) |
+| 18 | `87.248.144.213` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.213&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk) |
+| 19 | `87.248.144.214` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.214&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk) |
+| 20 | `proxy.irmnets.com` | 4366 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.irmnets.com&port=4366&secret=dd79e344818749bd7ac519130220c25d09) |
+| 21 | `hair.lite64.pro` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=hair.lite64.pro&port=443&secret=ee2e525a57eba79e5c53405a2e82321e0b686169722e6c69746536342e70726f) |
+| 22 | `54.180.157.155` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=54.180.157.155&port=443&secret=ee8683c68fe41d1a7d5fa6a146f6ada687617a7572652e6d6963726f736f66742e636f6d) |
 
 ## How to use
 
