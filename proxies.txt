@@ -1,3 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.200.213&port=115&secret=7hYDAQIAAQAB_AMDhuJMOt1kb3dubG9hZC5pcg
+https://t.me/proxy?server=91.132.162.15&port=3256&secret=1b0e31656f978c008270b53db3c92521
 https://t.me/proxy?server=176.117.107.84&port=443&secret=aa62c2dfb8d8bb13a0935f31a2255914
+https://t.me/proxy?server=85.133.196.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
