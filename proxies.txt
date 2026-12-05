@@ -1,10 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=host.bahraman.co.uk&port=443&secret=ee79e344818749bd7ac519130220c25d09686f73742e62616872616d616e2e636f2e756b
 https://t.me/proxy?server=85.133.200.213&port=115&secret=7hYDAQIAAQAB_AMDhuJMOt1kb3dubG9hZC5pcg
 https://t.me/proxy?server=91.132.162.15&port=3256&secret=1b0e31656f978c008270b53db3c92521
 https://t.me/proxy?server=84.200.33.167&port=8443&secret=979b4f71cc4ac3897a145f3554a0d803
-https://t.me/proxy?server=65.21.159.11&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=65.21.156.231&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.75.221.226&port=443&secret=dd9990bb0415eb3483cb983a5d6c7b4e7e
 https://t.me/proxy?server=5.75.221.152&port=443&secret=dddcbe47fff1d7ae80ff77d32974666eb7
 https://t.me/proxy?server=5.75.221.100&port=443&secret=dd6c7ac46da1c722611dbbe0601a3ef6a4
