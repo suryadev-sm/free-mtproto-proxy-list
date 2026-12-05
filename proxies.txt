@@ -1,8 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=65.109.248.130&port=7980&secret=8O6wvZrcT9SpOZTuOyohaw
+https://t.me/proxy?server=65.109.249.87&port=443&secret=EERighJJvXrFGRMCIMjdCQ
 https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/proxy?server=server.api.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.149.216&port=8880&secret=dd1603010200010001fc030386e24c3add
 https://t.me/proxy?server=85.133.200.188&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -20,5 +21,3 @@ https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJ
 https://t.me/proxy?server=87.248.144.230&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=87.248.144.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=87.248.144.232&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
-https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
