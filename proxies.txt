@@ -13,7 +13,7 @@ https://t.me/proxy?server=85.133.200.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=85.133.200.230&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=85.133.194.20&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=85.133.194.19&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
-https://t.me/proxy?server=5.222.61.98&port=8443&secret=NICETOSEEYOUAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=167.233.180.75&port=443&secret=dd6388a2003dedefc108787274e0899219
 https://t.me/proxy?server=135.181.213.101&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=m2.badwwiwn.win&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275
 https://t.me/proxy?server=167.233.190.213&port=443&secret=3fO4yeP-XRW4oz44NQ7CGC0
