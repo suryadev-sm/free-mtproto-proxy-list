@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=172.104.203.20&port=4366&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=proxy.irmnets.com&port=4366&secret=dd79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=172.65.117.217&port=25565&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=85.133.200.230&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
@@ -8,11 +14,9 @@ https://t.me/proxy?server=85.133.194.19&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=5.222.61.98&port=8443&secret=NICETOSEEYOUAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=167.233.180.75&port=443&secret=dd6388a2003dedefc108787274e0899219
 https://t.me/proxy?server=135.181.213.101&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=m2.badwwiwn.win&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275
-https://t.me/proxy?server=m3.badwwiwn.win&port=443&secret=eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275
 https://t.me/proxy?server=167.233.190.213&port=443&secret=3fO4yeP-XRW4oz44NQ7CGC0
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=65.109.248.130&port=7980&secret=8O6wvZrcT9SpOZTuOyohaw
 https://t.me/proxy?server=65.109.249.87&port=443&secret=EERighJJvXrFGRMCIMjdCQ
-https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
