@@ -1,10 +1,14 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=server.api.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.149.216&port=8880&secret=dd1603010200010001fc030386e24c3add
 https://t.me/proxy?server=85.133.200.188&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=65.109.213.28&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=43.201.116.188&port=443&secret=ee39d6ba5870ff4ed3c12fe8d884ffd7a2617a7572652e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365
 https://t.me/proxy?server=167.233.191.73&port=443&secret=3aW9Up7OagXbRYBdcWgJb6A
 https://t.me/proxy?server=167.233.176.245&port=443&secret=3WnC67mHdpigPII8f31lFVQ
 https://t.me/proxy?server=13.140.208.52&port=8443&secret=eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d
@@ -18,7 +22,3 @@ https://t.me/proxy?server=87.248.144.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=87.248.144.232&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
-https://t.me/proxy?server=pk1.kobonatak.com&port=443&secret=ee884309eb0f71fc4f8ccdc2fa9cd5154b706b312e6b6f626f6e6174616b2e636f6d
-https://t.me/proxy?server=85.93.2.12&port=443&secret=ee7ac48a82952157b430d7e833a3fa81
-https://t.me/proxy?server=5.222.65.63&port=8443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=45.192.192.130&port=5559&secret=eef86321c944d5de54438a8b027e1e5707617a7572652e6d6963726f736f66742e636f6d
