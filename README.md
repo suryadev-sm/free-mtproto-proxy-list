@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 06 Dec 2026, 03:10 UTC | **Working now:** 0
+**Last update:** 06 Dec 2026, 03:40 UTC | **Working now:** 1
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -16,7 +16,9 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 ### All proxies
 
-The list is being refreshed. Fresh proxies are in the [Telegram channel](https://t.me/TGProxyMax).
+| # | Server | Port | Link |
+|---|--------|------|------|
+| 1 | `yostavpn.casacam.net` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574) |
 
 ## How to use
 
