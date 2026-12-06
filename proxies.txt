@@ -15,7 +15,6 @@ https://t.me/proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac51913
 https://t.me/proxy?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=link.lanternmoss.top&port=8443&secret=eee9d789556129383a1bfcf42889efc617786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=canyon.hollowfern.sbs&port=8443&secret=ee9db59f5b1afdf9ec5084cb23fae4d104786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
 https://t.me/proxy?server=5.222.73.79&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.222.37.226&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=onyx.driftquill.click&port=8443&secret=ee9c61297d8f32d855712bd6c9bfad3fd7786170692e6f7a6f6e2e7275
@@ -25,3 +24,4 @@ https://t.me/proxy?server=mahiyedarya.ir&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=m.nightanime.ir&port=40171&secret=9547749666f0e3d50fdf846b0d0171b9
 https://t.me/proxy?server=join-to-maxvpn.maxvpn.me&port=443&secret=dda6f7b4e1a9d2bbd17d76fe91a0aa47a2
 https://t.me/proxy?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65
+https://t.me/proxy?server=85.133.200.249&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d
