@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 06 Dec 2026, 21:10 UTC | **Working now:** 25
+**Last update:** 06 Dec 2026, 21:40 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -33,16 +33,16 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 13 | `5.222.12.116` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 14 | `link.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=link.lanternmoss.top&port=8443&secret=eee9d789556129383a1bfcf42889efc617786170692e6f7a6f6e2e7275) |
 | 15 | `canyon.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=canyon.hollowfern.sbs&port=8443&secret=ee9db59f5b1afdf9ec5084cb23fae4d104786170692e6f7a6f6e2e7275) |
-| 16 | `matrixxx.vip` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970) |
-| 17 | `5.222.73.79` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.73.79&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 18 | `5.222.37.226` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.37.226&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 19 | `onyx.driftquill.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=onyx.driftquill.click&port=8443&secret=ee9c61297d8f32d855712bd6c9bfad3fd7786170692e6f7a6f6e2e7275) |
-| 20 | `mirage.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mirage.hollowfern.sbs&port=8443&secret=eef36263af6784fa9e466c1c3c1dea4847786170692e6f7a6f6e2e7275) |
-| 21 | `mt3.telehelp.one` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mt3.telehelp.one&port=443&secret=ee87b91f08aada2a977e7aef5cc910d4446d74332e74656c6568656c702e6f6e65) |
-| 22 | `mahiyedarya.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mahiyedarya.ir&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 23 | `m.nightanime.ir` | 40171 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=m.nightanime.ir&port=40171&secret=9547749666f0e3d50fdf846b0d0171b9) |
-| 24 | `join-to-maxvpn.maxvpn.me` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=join-to-maxvpn.maxvpn.me&port=443&secret=dda6f7b4e1a9d2bbd17d76fe91a0aa47a2) |
-| 25 | `core.proxynet.one` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65) |
+| 16 | `5.222.73.79` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.73.79&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 17 | `5.222.37.226` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.37.226&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 18 | `onyx.driftquill.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=onyx.driftquill.click&port=8443&secret=ee9c61297d8f32d855712bd6c9bfad3fd7786170692e6f7a6f6e2e7275) |
+| 19 | `mirage.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mirage.hollowfern.sbs&port=8443&secret=eef36263af6784fa9e466c1c3c1dea4847786170692e6f7a6f6e2e7275) |
+| 20 | `mt3.telehelp.one` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mt3.telehelp.one&port=443&secret=ee87b91f08aada2a977e7aef5cc910d4446d74332e74656c6568656c702e6f6e65) |
+| 21 | `mahiyedarya.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mahiyedarya.ir&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 22 | `m.nightanime.ir` | 40171 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=m.nightanime.ir&port=40171&secret=9547749666f0e3d50fdf846b0d0171b9) |
+| 23 | `join-to-maxvpn.maxvpn.me` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=join-to-maxvpn.maxvpn.me&port=443&secret=dda6f7b4e1a9d2bbd17d76fe91a0aa47a2) |
+| 24 | `core.proxynet.one` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65) |
+| 25 | `85.133.200.249` | 1234 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.249&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d) |
 
 ## How to use
 
