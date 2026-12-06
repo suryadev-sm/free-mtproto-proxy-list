@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 05 Dec 2026, 23:40 UTC | **Working now:** 25
+**Last update:** 06 Dec 2026, 00:10 UTC | **Working now:** 22
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -40,9 +40,6 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 20 | `46.224.57.44` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=46.224.57.44&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 21 | `43.161.251.163` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=43.161.251.163&port=8443&secret=ee1da1425ab7fd84f23d10c3d85217383a7777772e6170706c652e636f6d) |
 | 22 | `194.31.143.183` | 31337 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.31.143.183&port=31337&secret=5dea1289c61729a9edad8687f1901f64) |
-| 23 | `192.248.182.245` | 8446 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=192.248.182.245&port=8446&secret=eeb94b1608c7f4f0ff1bca3ad4abb5cc77617a7572652e6d6963726f736f66742e636f6d) |
-| 24 | `188.212.97.236` | 19228 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=188.212.97.236&port=19228&secret=ee60af7f2d9ccd7ad1f5b0ffa3ed5ccdf27777772e636c6f7564666c6172652e636f6d) |
-| 25 | `176.117.107.84` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.84&port=443&secret=aa62c2dfb8d8bb13a0935f31a2255914) |
 
 ## How to use
 

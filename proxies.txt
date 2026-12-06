@@ -22,6 +22,3 @@ https://t.me/proxy?server=5.222.66.187&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3
 https://t.me/proxy?server=46.224.57.44&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=43.161.251.163&port=8443&secret=ee1da1425ab7fd84f23d10c3d85217383a7777772e6170706c652e636f6d
 https://t.me/proxy?server=194.31.143.183&port=31337&secret=5dea1289c61729a9edad8687f1901f64
-https://t.me/proxy?server=192.248.182.245&port=8446&secret=eeb94b1608c7f4f0ff1bca3ad4abb5cc77617a7572652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=188.212.97.236&port=19228&secret=ee60af7f2d9ccd7ad1f5b0ffa3ed5ccdf27777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=176.117.107.84&port=443&secret=aa62c2dfb8d8bb13a0935f31a2255914
