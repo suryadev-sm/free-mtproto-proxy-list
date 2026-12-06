@@ -7,7 +7,6 @@ https://t.me/proxy?server=85.133.200.249&port=1234&secret=7hYDAQIAAQAB_AMDhuJMOt
 https://t.me/proxy?server=47.239.160.60&port=33034&secret=eee2d322bfe581249a9c4800eece188ff1617a7572652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=178.104.170.173&port=9&secret=dd34d0722fce1ec50c664ae8aac1bd5137
 https://t.me/proxy?server=172.245.219.147&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=109.70.74.158&port=443&secret=eee5e6fba456cee976d2b28af8e82f079e7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
@@ -19,9 +18,9 @@ https://t.me/proxy?server=84.200.33.167&port=8443&secret=979b4f71cc4ac3897a145f3
 https://t.me/proxy?server=5.75.221.226&port=443&secret=dd9990bb0415eb3483cb983a5d6c7b4e7e
 https://t.me/proxy?server=5.75.221.152&port=443&secret=dddcbe47fff1d7ae80ff77d32974666eb7
 https://t.me/proxy?server=5.75.221.100&port=443&secret=dd6c7ac46da1c722611dbbe0601a3ef6a4
-https://t.me/proxy?server=5.222.66.187&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3D%3D
 https://t.me/proxy?server=46.224.57.44&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=43.161.251.163&port=8443&secret=ee1da1425ab7fd84f23d10c3d85217383a7777772e6170706c652e636f6d
 https://t.me/proxy?server=194.31.143.183&port=31337&secret=5dea1289c61729a9edad8687f1901f64
 https://t.me/proxy?server=192.248.182.245&port=8446&secret=eeb94b1608c7f4f0ff1bca3ad4abb5cc77617a7572652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=188.212.97.236&port=19228&secret=ee60af7f2d9ccd7ad1f5b0ffa3ed5ccdf27777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=176.117.107.84&port=443&secret=aa62c2dfb8d8bb13a0935f31a2255914
