@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 07 Dec 2026, 04:40 UTC | **Working now:** 25
+**Last update:** 07 Dec 2026, 05:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -31,18 +31,18 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 11 | `191.44.90.11` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d) |
 | 12 | `91.98.96.0` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.98.96.0&port=8443&secret=104462821249bd7ac519130220c25d09) |
 | 13 | `77.237.90.11` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=77.237.90.11&port=443&secret=ee07f349c18d99e3f5f15d47ee87ba566a7777772e636c6f7564666c6172652e636f6d) |
-| 14 | `109.70.74.231` | 2525 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=109.70.74.231&port=2525&secret=ee0191a47b0c528db21b0b2010c0447f877777772e636c6f7564666c6172652e636f6d) |
-| 15 | `sparkpetal.sorrelbay.xyz` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=sparkpetal.sorrelbay.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275) |
-| 16 | `dunequill.ashwren.xyz` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=dunequill.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275) |
-| 17 | `85.133.200.233` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.233&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
-| 18 | `direct.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=direct.lanternmoss.top&port=8443&secret=ee56cd3af2edbf57dcd353d3923be3adba786170692e6f7a6f6e2e7275) |
-| 19 | `alpha.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=alpha.hollowfern.sbs&port=8443&secret=eecb51da7ba45c88525a2598d2f5f53a5f786170692e6f7a6f6e2e7275) |
-| 20 | `gladesail.heronglade.space` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=gladesail.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275) |
-| 21 | `lemon.heronglade.space` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=lemon.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275) |
-| 22 | `5.222.28.84` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.28.84&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 23 | `5.222.31.158` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 24 | `5.222.12.116` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 25 | `link.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=link.lanternmoss.top&port=8443&secret=eee9d789556129383a1bfcf42889efc617786170692e6f7a6f6e2e7275) |
+| 14 | `5.222.50.110` | 5777 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.50.110&port=5777&secret=10400103324995b07c030386e886e7f1) |
+| 15 | `109.70.74.231` | 2525 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=109.70.74.231&port=2525&secret=ee0191a47b0c528db21b0b2010c0447f877777772e636c6f7564666c6172652e636f6d) |
+| 16 | `sparkpetal.sorrelbay.xyz` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=sparkpetal.sorrelbay.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275) |
+| 17 | `dunequill.ashwren.xyz` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=dunequill.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275) |
+| 18 | `85.133.200.233` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.233&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
+| 19 | `direct.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=direct.lanternmoss.top&port=8443&secret=ee56cd3af2edbf57dcd353d3923be3adba786170692e6f7a6f6e2e7275) |
+| 20 | `alpha.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=alpha.hollowfern.sbs&port=8443&secret=eecb51da7ba45c88525a2598d2f5f53a5f786170692e6f7a6f6e2e7275) |
+| 21 | `gladesail.heronglade.space` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=gladesail.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275) |
+| 22 | `lemon.heronglade.space` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=lemon.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275) |
+| 23 | `5.222.28.84` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.28.84&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 24 | `5.222.31.158` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 25 | `5.222.12.116` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 
 ## How to use
 
