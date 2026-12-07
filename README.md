@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 06 Dec 2026, 23:40 UTC | **Working now:** 25
+**Last update:** 07 Dec 2026, 00:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -39,10 +39,10 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 19 | `5.222.12.116` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 20 | `link.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=link.lanternmoss.top&port=8443&secret=eee9d789556129383a1bfcf42889efc617786170692e6f7a6f6e2e7275) |
 | 21 | `canyon.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=canyon.hollowfern.sbs&port=8443&secret=ee9db59f5b1afdf9ec5084cb23fae4d104786170692e6f7a6f6e2e7275) |
-| 22 | `5.222.73.79` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.73.79&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 23 | `5.222.37.226` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.37.226&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 24 | `onyx.driftquill.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=onyx.driftquill.click&port=8443&secret=ee9c61297d8f32d855712bd6c9bfad3fd7786170692e6f7a6f6e2e7275) |
-| 25 | `mirage.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mirage.hollowfern.sbs&port=8443&secret=eef36263af6784fa9e466c1c3c1dea4847786170692e6f7a6f6e2e7275) |
+| 22 | `matrixxx.vip` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970) |
+| 23 | `5.222.73.79` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.73.79&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 24 | `5.222.37.226` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.37.226&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 25 | `onyx.driftquill.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=onyx.driftquill.click&port=8443&secret=ee9c61297d8f32d855712bd6c9bfad3fd7786170692e6f7a6f6e2e7275) |
 
 ## How to use
 
