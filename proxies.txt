@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=delta.velvetoak.work&port=8443&secret=ee8b99b25277e569f5aeca2b04b2ae154c786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=platinum.hollowfern.sbs&port=8443&secret=ee0e2bc038cbfd1676f154f02b19048a6f786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=for.iranian.ir.zigoraaat.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.194.18&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+https://t.me/proxy?server=85.133.194.17&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
+https://t.me/proxy?server=mmdf.novcae.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
 https://t.me/proxy?server=65.109.106.132&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
@@ -19,9 +25,3 @@ https://t.me/proxy?server=sonic.velvetoak.work&port=8443&secret=ee3aa40d5656fb86
 https://t.me/proxy?server=ivory.lanternmoss.top&port=8443&secret=ee5954f1214ce3133a4115c7be9786c0b1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d
 https://t.me/proxy?server=iris.driftquill.click&port=8443&secret=eeacd5376351a5d15d667238ecc64112ff786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=relay.lanternmoss.top&port=8443&secret=ee6690a6a7bef52762263196cd6edaba59786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=5.78.51.115&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=212.34.155.166&port=8443&secret=6321048187495dfac59a030220c25d8e
-https://t.me/proxy?server=212.108.98.204&port=443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=212.108.98.201&port=443&secret=1603010200010001fc030386e24c3add
-https://t.me/proxy?server=mintlily.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275
