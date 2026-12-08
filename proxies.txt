@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=stack.hollowfern.sbs&port=8443&secret=eee4623a91c3735a1cd31e7b7889b6ecde786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=rain.lanternmoss.top&port=8443&secret=ee886df762dfcde8f48c03f79da9017233786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=citrusharvest.sorrelbay.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275
 https://t.me/proxy?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=tide.hollowfern.sbs&port=8443&secret=ee4f97c543c7cf9ccc178a499492603004786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=glacier.velvetoak.work&port=8443&secret=ee4abe44348ba405ac59448f7f9fe6353c786170692e6f7a6f6e2e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=flintlark.heronglade.space&port=443&secret=eeb682303bb
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
 https://t.me/proxy?server=willow.hollowfern.sbs&port=8443&secret=ee657f99724d382ca99bf15af4f44354e3786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ember.velvetoak.work&port=8443&secret=ee4e2e9413e98d2dd622d29d7dfce9df94786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=jaderain.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
-https://t.me/proxy?server=moon.ashwren.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
