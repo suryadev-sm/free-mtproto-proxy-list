@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=coral.velvetoak.work&port=8443&secret=eeecef379de963b9405556eed54f00ea4a786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=quartz.lanternmoss.top&port=8443&secret=ee80900736c157ea772517074dd8eac1d1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=clover.sorrelbay.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
+https://t.me/proxy?server=fox.kelpmoor.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275
+https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=status.munfa.ir.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nimbus.hollowfern.sbs&port=8443&secret=ee8ff8d23bebf0e9734b277e3abec298ef786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=bolt.velvetoak.work&port=8443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e5786170692e6f7a6f6e2e7275
@@ -19,9 +25,3 @@ https://t.me/proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nebula.lanternmoss.top&port=8443&secret=ee1ccf7eefb5018c97c2e53f0dabf8fe12786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=jasper.hollowfern.sbs&port=8443&secret=ee920a4026fcc79354d87c30db9280e578786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=quartzglow.sorrelbay.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=bloom.ashwren.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
-https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=glow.velvetoak.work&port=8443&secret=ee236260970e6f0e824d88f8d443a912b4786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=send.lanternmoss.top&port=8443&secret=ee24c8636b7e946779a023ee708370719b786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.219.32&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
