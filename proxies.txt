@@ -4,7 +4,6 @@ https://t.me/proxy?server=willow.hollowfern.sbs&port=8443&secret=ee657f99724d382
 https://t.me/proxy?server=ember.velvetoak.work&port=8443&secret=ee4e2e9413e98d2dd622d29d7dfce9df94786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=jaderain.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
 https://t.me/proxy?server=moon.ashwren.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=random.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1
 https://t.me/proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -25,3 +24,4 @@ https://t.me/proxy?server=212.108.98.207&port=443&secret=1603010200010001fc03038
 https://t.me/proxy?server=185.126.237.143&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=185.126.237.124&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=176.117.107.80&port=2087&secret=dd8bbd0b2722278b1fd0ea264718a396b7
+https://t.me/proxy?server=cherrylark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
