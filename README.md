@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 08 Dec 2026, 15:40 UTC | **Working now:** 25
+**Last update:** 08 Dec 2026, 16:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -18,18 +18,18 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 | # | Server | Port | Link |
 |---|--------|------|------|
-| 1 | `87.248.144.50` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 2 | `87.248.149.203` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 3 | `85.133.200.149` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 4 | `bloom.driftquill.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=bloom.driftquill.click&port=8443&secret=ee6af28a70d249cf6a9b4246a3c9a52e3d786170692e6f7a6f6e2e7275) |
-| 5 | `tiger.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=tiger.lanternmoss.top&port=8443&secret=ee6ce7aa9636179a5f67366aaab4702a26786170692e6f7a6f6e2e7275) |
-| 6 | `nyakawai.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
-| 7 | `94.184.39.135` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=94.184.39.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 8 | `94.184.39.172` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=94.184.39.172&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 9 | `172.65.102.86` | 25565 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.65.102.86&port=25565&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 10 | `172.65.117.217` | 25565 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.65.117.217&port=25565&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 11 | `172.65.127.119` | 25565 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.65.127.119&port=25565&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D) |
-| 12 | `support.infinityhalo.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 1 | `random.ir.rotinwest.com` | 8770 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=random.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1) |
+| 2 | `87.248.144.50` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 3 | `87.248.149.203` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 4 | `85.133.200.149` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 5 | `bloom.driftquill.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=bloom.driftquill.click&port=8443&secret=ee6af28a70d249cf6a9b4246a3c9a52e3d786170692e6f7a6f6e2e7275) |
+| 6 | `tiger.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=tiger.lanternmoss.top&port=8443&secret=ee6ce7aa9636179a5f67366aaab4702a26786170692e6f7a6f6e2e7275) |
+| 7 | `nyakawai.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) |
+| 8 | `94.184.39.135` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=94.184.39.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 9 | `94.184.39.172` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=94.184.39.172&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 10 | `172.65.102.86` | 25565 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.65.102.86&port=25565&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 11 | `172.65.117.217` | 25565 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.65.117.217&port=25565&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 12 | `172.65.127.119` | 25565 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=172.65.127.119&port=25565&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D) |
 | 13 | `3etare.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 14 | `shadow.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=shadow.hollowfern.sbs&port=8443&secret=eefdf327d82c8f9565c0c7f4f8abcf393d786170692e6f7a6f6e2e7275) |
 | 15 | `pine.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=pine.lanternmoss.top&port=8443&secret=ee9267d78681726d5ff1bf826b750ba4ba786170692e6f7a6f6e2e7275) |
