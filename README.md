@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 08 Dec 2026, 20:10 UTC | **Working now:** 25
+**Last update:** 08 Dec 2026, 20:40 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -18,31 +18,31 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 | # | Server | Port | Link |
 |---|--------|------|------|
-| 1 | `85.133.224.7` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.7&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 2 | `one.horizon555.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 3 | `91.98.97.225` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.98.97.225&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 4 | `85.133.200.210` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 5 | `stack.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=stack.hollowfern.sbs&port=8443&secret=eee4623a91c3735a1cd31e7b7889b6ecde786170692e6f7a6f6e2e7275) |
-| 6 | `rain.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=rain.lanternmoss.top&port=8443&secret=ee886df762dfcde8f48c03f79da9017233786170692e6f7a6f6e2e7275) |
-| 7 | `citrusharvest.sorrelbay.xyz` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=citrusharvest.sorrelbay.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275) |
-| 8 | `apple.kelpmoor.xyz` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275) |
-| 9 | `152.237.230.106` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d) |
-| 10 | `tide.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=tide.hollowfern.sbs&port=8443&secret=ee4f97c543c7cf9ccc178a499492603004786170692e6f7a6f6e2e7275) |
-| 11 | `glacier.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=glacier.velvetoak.work&port=8443&secret=ee4abe44348ba405ac59448f7f9fe6353c786170692e6f7a6f6e2e7275) |
-| 12 | `85.133.219.33` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 13 | `85.133.219.34` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 14 | `all.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 15 | `85.133.224.2` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.2&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 16 | `85.133.224.3` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.3&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 17 | `85.133.224.4` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.4&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 18 | `87.248.144.215` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0) |
-| 19 | `Speed-speed.co.uk.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d) |
-| 20 | `puot.mozitop.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 21 | `Hel-hi.co.uk.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d) |
-| 22 | `eagle.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=eagle.hollowfern.sbs&port=8443&secret=eefed0d56dac6cb6910d60b81f0ee1cdab786170692e6f7a6f6e2e7275) |
-| 23 | `sonic.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=sonic.lanternmoss.top&port=8443&secret=ee796e23ad48fac2e118b50c34116c851f786170692e6f7a6f6e2e7275) |
-| 24 | `skyridge.heronglade.space` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=skyridge.heronglade.space&port=8443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9706574726f766963682e7275) |
-| 25 | `flintlark.heronglade.space` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=flintlark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275) |
+| 1 | `45.144.136.178` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=45.144.136.178&port=443&secret=ee4d97a58a163499bf80dc566173f9ae76636c6f7564666c6172652e636f6d) |
+| 2 | `212.108.98.206` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=212.108.98.206&port=443&secret=FgMBAgABAAH8AwOG4kw63Q) |
+| 3 | `195.201.193.101` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=195.201.193.101&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 4 | `194.29.79.103` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.29.79.103&port=443&secret=82ef81bd45a9f220e4684b4ee01809e3) |
+| 5 | `169.40.32.176` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=169.40.32.176&port=2096&secret=dd319d23bad814ff6a1b8144441c6525e8) |
+| 6 | `152.237.230.108` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=152.237.230.108&port=443&secret=eeafd1da8408f644efc27dcc2423806c1c7570646174652e6d6963726f736f66742e636f6d) |
+| 7 | `sapphire.velvetwindow.cc` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=sapphire.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275) |
+| 8 | `fern.velvetwindow.cc` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=fern.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275) |
+| 9 | `unrestrict.online` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=unrestrict.online&port=8443&secret=4b6ff2f33b66b7f6e384bf77d9f9c030) |
+| 10 | `85.133.224.7` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.7&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 11 | `one.horizon555.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 12 | `91.98.97.225` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=91.98.97.225&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 13 | `85.133.200.210` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 14 | `stack.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=stack.hollowfern.sbs&port=8443&secret=eee4623a91c3735a1cd31e7b7889b6ecde786170692e6f7a6f6e2e7275) |
+| 15 | `rain.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=rain.lanternmoss.top&port=8443&secret=ee886df762dfcde8f48c03f79da9017233786170692e6f7a6f6e2e7275) |
+| 16 | `citrusharvest.sorrelbay.xyz` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=citrusharvest.sorrelbay.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275) |
+| 17 | `apple.kelpmoor.xyz` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275) |
+| 18 | `152.237.230.106` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d) |
+| 19 | `tide.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=tide.hollowfern.sbs&port=8443&secret=ee4f97c543c7cf9ccc178a499492603004786170692e6f7a6f6e2e7275) |
+| 20 | `glacier.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=glacier.velvetoak.work&port=8443&secret=ee4abe44348ba405ac59448f7f9fe6353c786170692e6f7a6f6e2e7275) |
+| 21 | `85.133.219.33` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 22 | `85.133.219.34` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 23 | `all.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 24 | `85.133.224.2` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.2&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 25 | `85.133.224.3` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.3&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 
 ## How to use
 
