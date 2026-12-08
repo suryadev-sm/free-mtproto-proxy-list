@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=glow.velvetoak.work&port=8443&secret=ee236260970e6f0e824d88f8d443a912b4786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=send.lanternmoss.top&port=8443&secret=ee24c8636b7e946779a023ee708370719b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.32&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=pearl.lanternmoss.top&port=8443&secret=ee058376895311c89ae1de04845447474a786170692e6f7a6f6e2e7275
@@ -23,5 +25,3 @@ https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302
 https://t.me/proxy?server=rootssh2.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=new1.ugtd8sxxcyt.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.79.125&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.60.185&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=212.108.98.97&port=2020&secret=FgMBAgABAAH8AwOG4kw63Q
