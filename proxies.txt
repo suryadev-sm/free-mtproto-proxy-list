@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=russia.knox-proxy.world&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
 https://t.me/proxy?server=node.lanternmoss.top&port=8443&secret=ee16e2ce1e9674cfc5e517fcaa2fed58b4786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=nova.hollowfern.sbs&port=8443&secret=ee39c068a9eef03a858d82c840c0b3728b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=22s.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09
@@ -24,4 +25,3 @@ https://t.me/proxy?server=frost.velvetoak.work&port=8443&secret=ee313ccc8ef06434
 https://t.me/proxy?server=prismjasmine.sorrelbay.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275
 https://t.me/proxy?server=crest.ashwren.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=65.21.227.204&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
