@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=tg5.vpncontrol.online&port=8443&secret=eea4df12544d6f295e7e29dfbe6383edb673332e616d617a6f6e6177732e636f6d
+https://t.me/proxy?server=tg6.vpncontrol.online&port=8443&secret=eebbaf9914b3e66e02ad14c3f99d39d92973332e616d617a6f6e6177732e636f6d
 https://t.me/proxy?server=eagle.velvetoak.work&port=8443&secret=ee5428cbc91c2e54b60908e85fc0d6e6aa786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=bolt.lanternmoss.top&port=8443&secret=ee016da71646a263a7ef7e7e91522916ef786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rose.sorrelbay.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c617669746f2e7275
@@ -22,6 +25,3 @@ https://t.me/proxy?server=polar.lanternmoss.top&port=8443&secret=ee56df43598f1fc
 https://t.me/proxy?server=85.133.194.10&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=172.237.96.61&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=tide.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275
-https://t.me/proxy?server=crest.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
-https://t.me/proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
