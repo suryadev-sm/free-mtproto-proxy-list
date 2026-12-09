@@ -12,7 +12,6 @@ https://t.me/proxy?server=193.23.213.204&port=443&secret=ee5627ca56f4dc1d59ad775
 https://t.me/proxy?server=193.148.253.65&port=8&secret=dd3659125b51592997433d57b736840413
 https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275
 https://t.me/proxy?server=87.248.144.110&port=7443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.144.204&port=9443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=45.144.136.178&port=443&secret=ee4d97a58a163499bf80dc566173f9ae76636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=212.108.98.206&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=195.201.193.101&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -21,6 +20,7 @@ https://t.me/proxy?server=169.40.32.176&port=2096&secret=dd319d23bad814ff6a1b814
 https://t.me/proxy?server=152.237.230.108&port=443&secret=eeafd1da8408f644efc27dcc2423806c1c7570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=sapphire.velvetwindow.cc&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=fern.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275
+https://t.me/proxy?server=unrestrict.online&port=8443&secret=4b6ff2f33b66b7f6e384bf77d9f9c030
 https://t.me/proxy?server=85.133.224.7&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=91.98.97.225&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
