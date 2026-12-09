@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=glacier.lanternmoss.top&port=8443&secret=ee15fa1c4c3e1760de35d1918e3e4d7bbc786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=spruce.hollowfern.sbs&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=echo.sorrelbay.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275
@@ -7,6 +8,7 @@ https://t.me/proxy?server=bamboo.ashwren.xyz&port=443&secret=ee786a515d6869b7b08
 https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=65.21.227.250&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=95.217.193.214&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=de2.h1cloud.biz&port=26100&secret=eef4a638641ac5dcc86a4dc0544c4942103135353738636d2e6465322e686f706e6f64652e696375
 https://t.me/proxy?server=karma.velvetoak.work&port=8443&secret=eefc1b8382a3301f3cfe4b2d75942ce3e9786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ion.lanternmoss.top&port=8443&secret=ee39d3b1d3fe4d2e7c46ddf88c1eb87b45786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -23,5 +25,3 @@ https://t.me/proxy?server=45.12.238.22&port=443&secret=eea339ca5cc76d3f7946a1356
 https://t.me/proxy?server=meadowriver.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=finchfalcon.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275
 https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=tg5.vpncontrol.online&port=8443&secret=eea4df12544d6f295e7e29dfbe6383edb673332e616d617a6f6e6177732e636f6d
-https://t.me/proxy?server=eagle.velvetoak.work&port=8443&secret=ee5428cbc91c2e54b60908e85fc0d6e6aa786170692e6f7a6f6e2e7275
