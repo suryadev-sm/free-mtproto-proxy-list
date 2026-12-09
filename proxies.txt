@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0
 https://t.me/proxy?server=jasper.velvetoak.work&port=8443&secret=ee02a8cd3c66b31f07c7f85335a8b4b81e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=axis.lanternmoss.top&port=8443&secret=ee8054cc4a965243f8be531dac2b46330f786170692e6f7a6f6e2e7275
@@ -8,6 +11,7 @@ https://t.me/proxy?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e2
 https://t.me/proxy?server=dunefox.kelpmoor.xyz&port=8443&secret=ee786a515d6869b7b08befd1e6e78fe60c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=deltasummit.sorrelbay.xyz&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c706574726f766963682e7275
 https://t.me/proxy?server=193.5.250.153&port=443&secret=b5d512deda6557a38b03e22b921bf062
+https://t.me/proxy?server=tg2.x6.homes&port=7443&secret=876b09f14db7c91c7db1989c38661f49
 https://t.me/proxy?server=pulse.lanternmoss.top&port=8443&secret=eec656b30311471670aee8d5e41bd6bd83786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=swift.hollowfern.sbs&port=8443&secret=eea4497816abdf7eecc1c666766d48ab3a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=yakarimabad.online&port=4455&secret=dd104462821249bd7ac519130220c25d09
@@ -21,7 +25,3 @@ https://t.me/proxy?server=noble.lanternmoss.top&port=8443&secret=ee8ac4f89d6036e
 https://t.me/proxy?server=petros-iranim.qavi-tarin.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=mokatebe-275hs.ramezan-83.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=95.135.125.28&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-https://t.me/proxy?server=82.152.132.109&port=443&secret=ee978dd4f788980ee1ceb515583c06d0f77570646174652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=212.100.171.145&port=2096&secret=dd57fc8a8ecb0e864aef343c6450aa23e5
-https://t.me/proxy?server=192.109.10.27&port=443&secret=eed5d643df65359ee8655aee5cb3b9b2d27570646174652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=167.233.34.63&port=443&secret=3RBEYoISSb16xRkTAiDCXQk%3D
