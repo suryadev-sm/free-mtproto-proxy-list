@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=saturn.hollowfern.sbs&port=8443&secret=eea8631122b1021653603d56de2aafa3ca786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=forest.lanternmoss.top&port=8443&secret=eedbad00fa3701e749ce51688662312673786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=65.109.215.212&port=443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60QE60QTC0XO0FodFQ1yzE6OQQ1yzE60QE60Q
+https://t.me/proxy?server=65.109.215.110&port=8880&secret=EERighJJvXrFGRMCIMJdCQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+https://t.me/proxy?server=rose.ashwren.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
+https://t.me/proxy?server=mint.kelpmoor.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275
 https://t.me/proxy?server=rain.hollowfern.sbs&port=8443&secret=ee130c0c59fe76652e5f9d5fac286a17d2786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=breeze.velvetoak.work&port=8443&secret=ee43c16e412f5ade18ffd6233d0eb58066786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=jasmineivory.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946a61736d696e6569766f72792e7061706572746561706f742e636f6d
@@ -19,9 +25,3 @@ https://t.me/proxy?server=service.hollowfern.sbs&port=8443&secret=ee8947f491031b
 https://t.me/proxy?server=safe.lanternmoss.top&port=8443&secret=ee57b6739f3aba6920635027022b629446786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=moss.kelpmoor.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=gem.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c62726f777365722e79616e6465782e7275
-https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ivory.lanternmoss.top&port=8443&secret=eeb02d231f3564160c8f60dae3578b3112786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=zero.hollowfern.sbs&port=8443&secret=ee6450a16296558c32d1aa9c4bb0313dd9786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=67.159.52.118&port=443&secret=a4fe5aa1555a2a037da9a96bb22f1e84
