@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d
 https://t.me/proxy?server=origin.velvetoak.work&port=8443&secret=eee6c322fc58a6c7f5dd43477556c25c38786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ocean.lanternmoss.top&port=8443&secret=eed5271bbef4df19dbd7f5b2e1907af6a7786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=45.132.185.90&port=3443&secret=eea8c4bec8ef342dfe3702af84c3ca614b7777772e6d61782e7275
@@ -24,4 +25,3 @@ https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc
 https://t.me/proxy?server=165.245.163.52&port=443&secret=eebd7794daf123f06abdf6364d24138ec67777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=mahsa-khanom.mahastim-57-232.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-https://t.me/proxy?server=lemonmoss45.mywire.org&port=8443&secret=dd70746ef0b2d5c1b9cb71566e646280d2
