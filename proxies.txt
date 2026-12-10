@@ -16,7 +16,6 @@ https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5
 https://t.me/proxy?server=104.252.53.96&port=443&secret=ee4f8a1c7d9e2b6a3f5d0c8e1b7a9f2d4c7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=mahsa-khanom.mahastim-57-232.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=lemonmoss45.mywire.org&port=8443&secret=dd70746ef0b2d5c1b9cb71566e646280d2
-https://t.me/proxy?server=89.45.68.153&port=80&secret=8466e6dbdd81e003fa023250f21b913b
 https://t.me/proxy?server=89.167.11.95&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=89.108.71.59&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275
 https://t.me/proxy?server=65.109.54.131&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -25,3 +24,4 @@ https://t.me/proxy?server=206.1.103.239&port=443&secret=eea29306533e364f32eeb9fe
 https://t.me/proxy?server=194-63.aghaee.54-65-43-p.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=193.23.212.16&port=8443&secret=eef32039221f9a0a89f18c7388f97f8a39706574726f766963682e7275
 https://t.me/proxy?server=193.23.212.127&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275
