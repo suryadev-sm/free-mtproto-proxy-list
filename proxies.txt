@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=planet.velvetoak.work&port=8443&secret=ee83d0939658417014d15d0be0e5d7723c786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=noble.hollowfern.sbs&port=8443&secret=ee8a3710d2476a6976413c1654f262dc4d786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=grovepixel.kelpmoor.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=ridge.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
+https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -20,8 +25,3 @@ https://t.me/proxy?server=85.133.219.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=galaxy.hollowfern.sbs&port=8443&secret=ee9251cb9b41940964766ba3a39b5666e5786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=lunar.velvetoak.work&port=8443&secret=ee44f33295547b09ac13649a4c51c296f6786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=ir.planet35.com&port=443&secret=dd9abba50e5313be58e5e1c7a2858b0376
-https://t.me/proxy?server=connect.0xl1r.cfd&port=853&secret=eea1f31ce5039ccb8331e906d5ab00a31777622e7275
-https://t.me/proxy?server=91.98.105.213&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-https://t.me/proxy?server=87.248.144.240&port=443&secret=dd1603010200010001fc030386e24c3add
-https://t.me/proxy?server=85.133.194.14&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
