@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=citrus.lanternmoss.top&port=8443&secret=eec8010143e44b6080cdeeda8c0976b561786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=garnet.hollowfern.sbs&port=8443&secret=ee701a687a46052fd2ca5a15b6f4971dee786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=anchorvalley.kelpmoor.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275
+https://t.me/proxy?server=blossom.ashwren.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
+https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.21&port=5443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=yakarimabad.online&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=62.60.184.19&port=8880&secret=104462821249bd7ac519130220c25d09
@@ -20,8 +25,3 @@ https://t.me/proxy?server=89.167.57.165&port=443&secret=dda7baebc03d052682327df7
 https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
 https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c
 https://t.me/proxy?server=planet.velvetoak.work&port=8443&secret=ee83d0939658417014d15d0be0e5d7723c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=noble.hollowfern.sbs&port=8443&secret=ee8a3710d2476a6976413c1654f262dc4d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=grovepixel.kelpmoor.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=ridge.sorrelbay.xyz&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
-https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
