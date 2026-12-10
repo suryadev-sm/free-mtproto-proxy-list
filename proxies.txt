@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=wonder.w.hat.rest&port=1203&secret=eeceea3e6b80d41ac6faffb570d8bb1ac1776f6e6465722e772e6861742e72657374
+https://t.me/proxy?server=gervulspa.1moviedl.buzz&port=8443&secret=eef7e1e9f09052535fba87c66d0ac53eff7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=91.107.174.77&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=88.99.30.66&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=78.18.1.97&port=8443&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=45.192.192.132&port=8443&secret=ee154a8a8c4f9c0d6232f2184f6a1224407777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=srv-tjbysr.mangaradar.shop&port=443&secret=eeb7954a8260a8a93d5f1c2b3eb1567df7646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=45.192.242.76&port=8443&secret=ee9041deaf12f1095c9459fb67282bfdbc7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=45.192.203.61&port=8443&secret=eec348bcc7505080bdedc345bd1f77258f7777772e636c6f7564666c6172652e636f6d
@@ -19,9 +25,3 @@ https://t.me/proxy?server=anchorvalley.kelpmoor.xyz&port=443&secret=eed5807cd8ec
 https://t.me/proxy?server=blossom.ashwren.xyz&port=8443&secret=eed5807cd8ecfdb9637c270be7d14be62c706574726f766963682e7275
 https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.21&port=5443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=yakarimabad.online&port=4455&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=62.60.184.19&port=8880&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=62.60.184.14&port=8880&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=fern.velvetoak.work&port=8443&secret=ee8351a4b5a32d6102efef7ee88b7abae2786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=ultra.hollowfern.sbs&port=8443&secret=ee0e64e9c23cb7c36a7bdba40eabaf39be786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=gem.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467656d2e7061706572746561706f742e636f6d
