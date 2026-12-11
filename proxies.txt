@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ir.mauicreativos.com&port=443&secret=dd44c689c12753c82ecc1c772b80890638
+https://t.me/proxy?server=ir.planet35.cn&port=443&secret=dda82bcf83d534acdd8da024b03aef270f
 https://t.me/proxy?server=arbor.sorrelbay.xyz&port=443&secret=eeb7e968928916916a7bed06e219ce812662726f777365722e79616e6465782e7275
 https://t.me/proxy?server=autumnecho.kelpmoor.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
@@ -13,6 +15,7 @@ https://t.me/proxy?server=109.70.74.176&port=443&secret=b9207e703d9baf8eab767e17
 https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=wonder.w.hat.rest&port=1203&secret=eeceea3e6b80d41ac6faffb570d8bb1ac1776f6e6465722e772e6861742e72657374
 https://t.me/proxy?server=gervulspa.1moviedl.buzz&port=8443&secret=eef7e1e9f09052535fba87c66d0ac53eff7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=91.107.174.77&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=88.99.30.66&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -22,6 +25,3 @@ https://t.me/proxy?server=srv-tjbysr.mangaradar.shop&port=443&secret=eeb7954a826
 https://t.me/proxy?server=45.192.242.76&port=8443&secret=ee9041deaf12f1095c9459fb67282bfdbc7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=45.192.203.61&port=8443&secret=eec348bcc7505080bdedc345bd1f77258f7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=45.192.201.29&port=8443&secret=ee5109b018f278f8f35b2ac618940164777777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=45.192.194.210&port=8443&secret=ee9e2ab065905257368fc781511f4cfc6c7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=45.192.192.209&port=8443&secret=ee06dabda1ef135b74a2afba5fbec1235c7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=My.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d
