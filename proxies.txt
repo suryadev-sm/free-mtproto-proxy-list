@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=wolf.lanternmoss.top&port=8443&secret=eeabeed27b31e7172590b28bbd00347255786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=solar.hollowfern.sbs&port=8443&secret=ee5ac0b2e9a1fc16db76843c86bb831775786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
+https://t.me/proxy?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
+https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
 https://t.me/proxy?server=nimbus.velvetoak.work&port=8443&secret=ee9f52208a0712c84da04bec19db6fcfec786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=meteor.hollowfern.sbs&port=8443&secret=ee07a7113d9cc076eb507fd60f62223fa3786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=193.106.222.185&port=443&secret=3daa469fb9bc21c3a311e3731fbcc0b5
@@ -20,8 +25,3 @@ https://t.me/proxy?server=hawk.velvetoak.work&port=8443&secret=eebc22b86dbe1784b
 https://t.me/proxy?server=garden.kelpmoor.xyz&port=8443&secret=eed0450101fce8281130d2793e5efdcaeb6f7a6f6e2e7275
 https://t.me/proxy?server=ivypixel.ashwren.xyz&port=443&secret=eed0450101fce8281130d2793e5efdcaeb62726f777365722e79616e6465782e7275
 https://t.me/proxy?server=drift.velvetwindow.cc&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363
-https://t.me/proxy?server=birchthistle.heronglade.space&port=443&secret=eec1ab0b1065a44903830154f02147de25626972636874686973746c652e6865726f6e676c6164652e7370616365
-https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=vista.velvetoak.work&port=8443&secret=ee4e20abe7183e8eaab22b353722e43548786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=nine.hollowfern.sbs&port=8443&secret=eebfaa380ece59e315e3ddc1c66db4fdd9786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
