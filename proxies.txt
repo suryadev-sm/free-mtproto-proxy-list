@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=pro1.drwrdoh.org&port=443&secret=ddad333910a60e450934d8a3fbf23b4626
+https://t.me/proxy?server=83.243.86.86&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=83.243.86.212&port=7443&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=18.203.83.89&port=49006&secret=ee71930045b72061b0f735dd53cffa23637777772e706c61792e676f6f676c652e636f6d
+https://t.me/proxy?server=172.233.46.33&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=172.233.206.160&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=62.60.184.27&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -19,9 +25,3 @@ https://t.me/proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249
 https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=test.lanternmoss.top&port=8443&secret=ee274a262236bf12ed142ace06e1ba7a25786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=connect.velvetoak.work&port=8443&secret=ee5e0432a980a8a58aebaa40580866bbc1786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=olive.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976652e7061706572746561706f742e636f6d
-https://t.me/proxy?server=olive.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f6c6976652e76656c76657477696e646f772e6363
-https://t.me/proxy?server=5.222.69.176&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.86.50&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.61.104&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
