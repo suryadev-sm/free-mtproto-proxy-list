@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=echo.lanternmoss.top&port=8443&secret=ee58788f94dd3de6d0f2cc17d96714b215786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=dune.hollowfern.sbs&port=8443&secret=ee8e4f7b7fd4e73702a04cd36ead27c949786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=opal.baysolar.click&port=443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c2e626179736f6c61722e636c69636b
+https://t.me/proxy?server=opalautumn.ashwren.xyz&port=8443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c617574756d6e2e6173687772656e2e78797a
+https://t.me/proxy?server=tulip.kelpmoor.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275
+https://t.me/proxy?server=auroraivory.sorrelbay.xyz&port=443&secret=ee06300ec097115ce916c4bb9a148a39556f7a6f6e2e7275
 https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d
@@ -7,7 +13,6 @@ https://t.me/proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=91.98.97.225&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=sanjesh.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1
 https://t.me/proxy?server=wolf.lanternmoss.top&port=8443&secret=eeabeed27b31e7172590b28bbd00347255786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=solar.hollowfern.sbs&port=8443&secret=ee5ac0b2e9a1fc16db76843c86bb831775786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
@@ -20,8 +25,3 @@ https://t.me/proxy?server=178.83.45.123&port=2096&secret=dd5538216a732dd18cb6883
 https://t.me/proxy?server=172.239.237.65&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=172.239.237.183&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d
-https://t.me/proxy?server=breezeplum.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a65706c756d2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=breezeplum.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a65706c756d2e76656c76657477696e646f772e6363
-https://t.me/proxy?server=quilllunar.paperteapot.com&port=443&secret=eec1ab0b1065a44903830154f02147de257175696c6c6c756e61722e7061706572746561706f742e636f6d
-https://t.me/proxy?server=anchorjade.silkgalaxy.click&port=8443&secret=eec1ab0b1065a44903830154f02147de25616e63686f726a6164652e73696c6b67616c6178792e636c69636b
-https://t.me/proxy?server=onyxcotton.ashwren.xyz&port=443&secret=ee06300ec097115ce916c4bb9a148a395562726f777365722e79616e6465782e7275
