@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=haven.ashwren.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de62726f777365722e79616e6465782e7275
+https://t.me/proxy?server=swan.sorrelbay.xyz&port=8443&secret=eed5161be1ae90c584bb84ebd70115a9de706574726f766963682e7275
+https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=wavegingeR.ashwren.xyz&port=443&secret=eeca539d6c7694dcc6e2550286024a96176f7a6f6e2e7275
+https://t.me/proxy?server=dEW.sorrelbay.xyz&port=8443&secret=eeca539d6c7694dcc6e2550286024a9617617669746f2e7275
 https://t.me/proxy?server=mt.mtlous.tech&port=2053&secret=eec12fff63f29c7c844e8145609e8ebb2f7777772e676f6f676c652e636f6d
 https://t.me/proxy?server=83.243.86.243&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=pro1.drwrdoh.org&port=443&secret=ddad333910a60e450934d8a3fbf23b4626
@@ -12,7 +17,6 @@ https://t.me/proxy?server=62.60.184.27&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=206.1.103.176&port=8880&secret=ee94de9c318628ea9d0895d0aea362fcb47777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=176.117.107.148&port=143&secret=ee69e08c272b1c22815f45ee39572526177777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=My.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d
 https://t.me/proxy?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27
 https://t.me/proxy?server=startide.ashwren.xyz&port=8443&secret=eeb7e968928916916a7bed06e219ce81266f7a6f6e2e7275
@@ -20,8 +24,4 @@ https://t.me/proxy?server=baysail.sorrelbay.xyz&port=443&secret=eeb7e96892891691
 https://t.me/proxy?server=moonbasil.sorrelbay.xyz&port=443&secret=eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275
 https://t.me/proxy?server=flora.kelpmoor.xyz&port=8443&secret=eeabbf933a938f8daa01aa18c13178fef96f7a6f6e2e7275
 https://t.me/proxy?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=test.lanternmoss.top&port=8443&secret=ee274a262236bf12ed142ace06e1ba7a25786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=connect.velvetoak.work&port=8443&secret=ee5e0432a980a8a58aebaa40580866bbc1786170692e6f7a6f6e2e7275
