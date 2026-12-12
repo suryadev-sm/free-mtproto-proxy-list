@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.26&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ion.hollowfern.sbs&port=8443&secret=ee7ed0060764873466da1f465f962db0ca786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ewe.velvetoak.work&port=8443&secret=ee44a8049a5d308c177a8fc6366b090573786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=005.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -23,5 +25,3 @@ https://t.me/proxy?server=azurE.kelpmoor.xyz&port=443&secret=eee2c5518fbe2912afd
 https://t.me/proxy?server=basIL.kelpmoor.xyz&port=8443&secret=eeca539d6c7694dcc6e2550286024a9617617669746f2e7275
 https://t.me/proxy?server=frostEmber.ashwren.xyz&port=443&secret=eeca539d6c7694dcc6e2550286024a9617786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=tunnel.hollowfern.sbs&port=8443&secret=ee347ad6b4985513141992915c7b472332786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=start.velvetoak.work&port=8443&secret=ee6f7c521856bf338d3bc2adef4fb7e515786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=russia.knox-proxy.world&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
