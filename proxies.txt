@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=sky.velvetoak.work&port=8443&secret=ee778a6ec86f8f4b1b324ee6c10637af2d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=frost.hollowfern.sbs&port=8443&secret=ee1f215421cdb84b4a7d78eddba24b94c4786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=FLint.ashwren.xyz&port=443&secret=eee2c5518fbe2912afd486461741874a5462726f777365722e79616e6465782e7275
@@ -24,4 +25,3 @@ https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341b
 https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=swift.velvetoak.work&port=8443&secret=ee0fb293c93cad929172e7f7e5505b456c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=node.lanternmoss.top&port=8443&secret=ee5cac3adfa72c48ab8caa75ede101e2fe786170692e6f7a6f6e2e7275
