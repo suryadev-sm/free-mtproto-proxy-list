@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=access.hollowfern.sbs&port=8443&secret=ee5659a3e1e4b897c3fbb04f50779ffd61786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=north.velvetoak.work&port=8443&secret=ee9003a5709f438329248406799073bd40786170692e6f7a6f6e2e7275
@@ -11,7 +13,6 @@ https://t.me/proxy?server=31.56.235.223&port=8443&secret=ee31ef08e41a84a6cfcb97f
 https://t.me/proxy?server=206.1.103.64&port=443&secret=eea6ae3908c796e0a400bfaf5be809734a7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=iris.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94697269732e7061706572746561706f742e636f6d
 https://t.me/proxy?server=iris.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94697269732e76656c76657477696e646f772e6363
-https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
 https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -24,4 +25,3 @@ https://t.me/proxy?server=roseIvoRy.ashwren.xyz&port=443&secret=ee4b23f8b79c6cf5
 https://t.me/proxy?server=auRoRa.kelpmoor.xyz&port=8443&secret=ee4b23f8b79c6cf5f0edd3030c5e9acca2617669746f2e7275
 https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=canyon.hollowfern.sbs&port=8443&secret=ee2c328d99cd5493c31ca3c4976397f607786170692e6f7a6f6e2e7275
