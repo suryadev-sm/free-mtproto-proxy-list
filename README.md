@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 13 Dec 2026, 15:40 UTC | **Working now:** 25
+**Last update:** 13 Dec 2026, 16:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -38,7 +38,7 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 18 | `de1.vpncontrol.online` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=de1.vpncontrol.online&port=8443&secret=eef036a13463e833df94fc01564922100f73332e616d617a6f6e6177732e636f6d) |
 | 19 | `5.22.215.244` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.22.215.244&port=8443&secret=eef036a13463e833df94fc01564922100f73332e616d617a6f6e6177732e636f6d) |
 | 20 | `159.195.114.85` | 9443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=159.195.114.85&port=9443&secret=2325d6075a7dc9dbfbdaa5e54b2b46e3) |
-| 21 | `holonlni1.cactostel.site` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=holonlni1.cactostel.site&port=443&secret=dd6e7f1b65f927affb2bfcae69228db0e6) |
+| 21 | `holonli2.cactostel.site` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=holonli2.cactostel.site&port=8443&secret=dd54194860f125aad237459590f9914210) |
 | 22 | `165.245.163.52` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=165.245.163.52&port=8443&secret=ee65bd1a5041a89725a89f5b640fb49d6f7777772e636c6f7564666c6172652e636f6d) |
 | 23 | `nocloudnew.co.uk.` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 24 | `shadow.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=shadow.velvetoak.work&port=8443&secret=eefa1881571e1490951b28a1ba9eb2fe06786170692e6f7a6f6e2e7275) |

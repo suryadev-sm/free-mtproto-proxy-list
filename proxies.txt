@@ -20,7 +20,7 @@ https://t.me/proxy?server=fast1.vpncontrol.online&port=8443&secret=eef036a13463e
 https://t.me/proxy?server=de1.vpncontrol.online&port=8443&secret=eef036a13463e833df94fc01564922100f73332e616d617a6f6e6177732e636f6d
 https://t.me/proxy?server=5.22.215.244&port=8443&secret=eef036a13463e833df94fc01564922100f73332e616d617a6f6e6177732e636f6d
 https://t.me/proxy?server=159.195.114.85&port=9443&secret=2325d6075a7dc9dbfbdaa5e54b2b46e3
-https://t.me/proxy?server=holonlni1.cactostel.site&port=443&secret=dd6e7f1b65f927affb2bfcae69228db0e6
+https://t.me/proxy?server=holonli2.cactostel.site&port=8443&secret=dd54194860f125aad237459590f9914210
 https://t.me/proxy?server=165.245.163.52&port=8443&secret=ee65bd1a5041a89725a89f5b640fb49d6f7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=shadow.velvetoak.work&port=8443&secret=eefa1881571e1490951b28a1ba9eb2fe06786170692e6f7a6f6e2e7275
