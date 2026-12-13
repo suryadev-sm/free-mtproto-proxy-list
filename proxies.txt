@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=aurora.hollowfern.sbs&port=8443&secret=ee4ab5639443165aabdcf59e6b9474059d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=anchor.lanternmoss.top&port=8443&secret=ee1a9f1268411f091eff4aaca46d0c7fa5786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
@@ -24,4 +25,3 @@ https://t.me/proxy?server=orChid.kelpmoor.xyz&port=8443&secret=ee1bcb773581c1dda
 https://t.me/proxy?server=188.212.97.236&port=17161&secret=ee4caeb661543207864e8205bf0aaceb3b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=153.121.37.187&port=443&secret=ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=107.181.112.230&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-https://t.me/proxy?server=1.fixprice.online&port=443&secret=7sqriqfZadvbiij9GH5S4mwxLmZpeHByaWNlLm9ubGluZQ
