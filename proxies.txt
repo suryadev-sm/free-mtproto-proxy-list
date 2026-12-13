@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ocean.ashwren.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81706574726f766963682e7275
+https://t.me/proxy?server=thistle.sorrelbay.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
+https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=opalhorizOn.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275
+https://t.me/proxy?server=orChid.kelpmoor.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275
 https://t.me/proxy?server=188.212.97.236&port=17161&secret=ee4caeb661543207864e8205bf0aaceb3b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=153.121.37.187&port=443&secret=ee7dde448990ba7ed66a9dc8435cbecbb27777772e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=107.181.112.230&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
@@ -20,8 +25,3 @@ https://t.me/proxy?server=82.152.132.91&port=443&secret=eeeb274f44e484def4bbd2a5
 https://t.me/proxy?server=82.148.254.66&port=443&secret=dd4b6b17517f7df19e2a788208bbdc5b6f
 https://t.me/proxy?server=192.109.10.17&port=443&secret=ee30ca1c614cb6b75190254a73dff169297570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=176.117.107.168&port=443&secret=ee231748d6b9c521384b0d8f1a143005e17777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
-https://t.me/proxy?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
-https://t.me/proxy?server=amber.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94616d6265722e7061706572746561706f742e636f6d
-https://t.me/proxy?server=amber.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94616d6265722e76656c76657477696e646f772e6363
-https://t.me/proxy?server=83.243.86.244&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
