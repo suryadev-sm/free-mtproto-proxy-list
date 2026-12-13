@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=cedar.hollowfern.sbs&port=8443&secret=eeb179f45669b26dc43b8eedcab579f351786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=orbit2.lanternmoss.top&port=8443&secret=eec1dd9c9e0c41db87706fd53310304100786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
+https://t.me/proxy?server=lightmeaDow.ashwren.xyz&port=8443&secret=ee19985ef4c0f2c3677c8296c771726d00786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=autumNpolar.kelpmoor.xyz&port=443&secret=ee19985ef4c0f2c3677c8296c771726d006f7a6f6e2e7275
 https://t.me/proxy?server=spark.hollowfern.sbs&port=8443&secret=eeb7f706ef708bd6a43223481ef31877a6786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=glow.velvetoak.work&port=8443&secret=ee1d40ec7c9e6e1752bedecca9dabafa96786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=91.204.74.37&port=443&secret=eb4112b71cd360fb9c5c25e92595377a
@@ -20,8 +25,3 @@ https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=pulse3.hollowfern.sbs&port=8443&secret=ee630a7e0e3f70729b25d2ac2c0ae01c0c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=onyx.lanternmoss.top&port=8443&secret=ee8949b93282819357aeb77c5a7ab08054786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-https://t.me/proxy?server=makako.keremlino.lifestyle.&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-https://t.me/proxy?server=newvorod.cactostel.site&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-https://t.me/proxy?server=oasissilk.ashwren.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=hazelgarden.kelpmoor.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb8162726f777365722e79616e6465782e7275
