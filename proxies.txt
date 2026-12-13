@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=eg1.sevas-ping.pro&port=443&secret=7jGSuE7Un87kgQVbhD1R4dplZzEuc2V2YXMtcGluZy5wcm8
 https://t.me/proxy?server=eg2.sevas-ping.pro&port=443&secret=7lmwahYP_p_IvjCubKNmGQxlZzIuc2V2YXMtcGluZy5wcm8
 https://t.me/proxy?server=eg.sevas-ping.pro&port=443&secret=7vgjavHMmZeaAty-x7hd6QhlZy5zZXZhcy1waW5nLnBybw
@@ -23,5 +25,3 @@ https://t.me/proxy?server=vector1.lanternmoss.top&port=8443&secret=eec576f3b7479
 https://t.me/proxy?server=photon.velvetoak.work&port=8443&secret=eece48f48dea0f08a511ab638e9127d272786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=185.19.40.94&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
