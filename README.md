@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 13 Dec 2026, 00:10 UTC | **Working now:** 25
+**Last update:** 13 Dec 2026, 00:40 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -40,9 +40,9 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 20 | `194.77.220.32` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.77.220.32&port=2096&secret=ddc14486bb75ad94f9c795a7cd7ebe52b9) |
 | 21 | `192.109.10.17` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=192.109.10.17&port=443&secret=ee30ca1c614cb6b75190254a73dff169297570646174652e6d6963726f736f66742e636f6d) |
 | 22 | `176.117.107.168` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.168&port=443&secret=ee231748d6b9c521384b0d8f1a143005e17777772e636c6f7564666c6172652e636f6d) |
-| 23 | `104.194.132.203` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=104.194.132.203&port=443&secret=eecd545ac34f57a7407900fc9a8591f11b7777772e636c6f7564666c6172652e636f6d) |
-| 24 | `hope.fastprx.co.uk` | 2082 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6) |
-| 25 | `A2.callofdutyc.com` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d) |
+| 23 | `hope.fastprx.co.uk` | 2082 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6) |
+| 24 | `A2.callofdutyc.com` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d) |
+| 25 | `amber.paperteapot.com` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=amber.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94616d6265722e7061706572746561706f742e636f6d) |
 
 ## How to use
 

@@ -22,6 +22,6 @@ https://t.me/proxy?server=46.8.68.76&port=52759&secret=ee8454c99006069f67efcc298
 https://t.me/proxy?server=194.77.220.32&port=2096&secret=ddc14486bb75ad94f9c795a7cd7ebe52b9
 https://t.me/proxy?server=192.109.10.17&port=443&secret=ee30ca1c614cb6b75190254a73dff169297570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=176.117.107.168&port=443&secret=ee231748d6b9c521384b0d8f1a143005e17777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=104.194.132.203&port=443&secret=eecd545ac34f57a7407900fc9a8591f11b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
 https://t.me/proxy?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
+https://t.me/proxy?server=amber.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94616d6265722e7061706572746561706f742e636f6d
