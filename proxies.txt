@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=165.245.163.52&port=8443&secret=ee65bd1a5041a89725a89f5b640fb49d6f7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.25&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=lotus.lanternmoss.top&port=8443&secret=ee867a5da30cbf76fee3756166f67c8543786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=silver.hollowfern.sbs&port=8443&secret=ee28887325f2bb86770fa7caa8eb94c272786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=PetAl.sorrelbay.xyz&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=lumen.sorrelbay.xyz&port=443&secret=ee8772cf64c26d6f2d
 https://t.me/proxy?server=cove.kelpmoor.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc5786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=apollo.velvetoak.work&port=8443&secret=ee8a53309b3157f279ab1f2a4e94e4ae56786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=opal.lanternmoss.top&port=8443&secret=eee2e4aa087800d8ad12ebf6dfeb4cc971786170692e6f7a6f6e2e7275
