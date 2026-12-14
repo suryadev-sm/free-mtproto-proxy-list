@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=granite.lanternmoss.top&port=8443&secret=ee17302b18abcba0bd712787b2b0f3393d786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=crest.velvetoak.work&port=8443&secret=eeade510f807837248c60a1f592584fef3786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=leonardo.unoui.ir&port=1819&secret=ee11b0b6b4566a0a707b33da72599675277777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=77.42.95.255&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=77.42.65.72&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=176.117.107.125&port=443&secret=eecd545ac34f57a7407900fc9a8591f11b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d
@@ -19,9 +25,3 @@ https://t.me/proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a9
 https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=solid.hollowfern.sbs&port=8443&secret=ee4e6da1c2f5063a12eca8e94710ec1c7d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=apollo.lanternmoss.top&port=8443&secret=ee428922521936478cf4378d2da862aa31786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=91.234.147.45&port=2020&secret=00000000000000000000000000000000
-https://t.me/proxy?server=84.12.171.7&port=10443&secret=ee1ca7843301b8084ef2a77ce75cfc047f7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=136.244.99.54&port=8443&secret=6f0565ce717f5738a7f040623811ea62
-https://t.me/proxy?server=135.126.94.4&port=443&secret=ddef7017f26c9ecb71ed8d760999294318
