@@ -14,7 +14,6 @@ https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=eg1.sevas-ping.pro&port=443&secret=7jGSuE7Un87kgQVbhD1R4dplZzEuc2V2YXMtcGluZy5wcm8
 https://t.me/proxy?server=eg2.sevas-ping.pro&port=443&secret=7lmwahYP_p_IvjCubKNmGQxlZzIuc2V2YXMtcGluZy5wcm8
 https://t.me/proxy?server=eg.sevas-ping.pro&port=443&secret=7vgjavHMmZeaAty-x7hd6QhlZy5zZXZhcy1waW5nLnBybw
-https://t.me/proxy?server=178.104.38.221&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=109.70.74.40&port=6000&secret=ee90338700d89d6c07382f6fc61593f3523072307230723065303065306530307230646530657265307230653072
 https://t.me/proxy?server=done.fastprx.co.uk&port=2083&secret=d823b87220ced5d8d18ac8cf16bc9610
 https://t.me/proxy?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46
@@ -25,3 +24,4 @@ https://t.me/proxy?server=orbit.lanternmoss.top&port=8443&secret=ee4968cc2d1ad42
 https://t.me/proxy?server=stone.velvetoak.work&port=8443&secret=ee3d177a932217660e326370e2f64f0352786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=harborcrystal.kelpmoor.xyz&port=443&secret=ee30b31a38258841ebc8f64c7be4f6eb81786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cherry.ashwren.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275
+https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
