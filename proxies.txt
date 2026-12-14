@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=solid.hollowfern.sbs&port=8443&secret=ee4e6da1c2f5063a12eca8e94710ec1c7d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=apollo.lanternmoss.top&port=8443&secret=ee428922521936478cf4378d2da862aa31786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=91.234.147.45&port=2020&secret=00000000000000000000000000000000
@@ -23,5 +25,3 @@ https://t.me/proxy?server=oceanaurOra.heronglade.space&port=443&secret=ee0877c2b
 https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=garnet.hollowfern.sbs&port=8443&secret=ee32ba5990c58468f4482c8f9b6a65ba8f786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=frost.velvetoak.work&port=8443&secret=eecd3a8a940f63920c7d88f242f0457274786170692e6f7a6f6e2e7275
