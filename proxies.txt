@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=lark.hollowfern.sbs&port=8443&secret=ee6874e9dd82082ccebf7384b9760a33ea786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=jet.lanternmoss.top&port=8443&secret=ee38f8e53c0cf60d4bf9b30013c901cbb1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=5.222.240.51&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=167.233.150.167&port=443&secret=ee2bbe2941ed34afee619f961ffdf493417777772e636c6f7564666c6172652e636f6d1ce937fe1a653a6fe8b1d3c86bba0432
+https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=185.19.40.74&port=4455&secret=dd104462821249bd7ac519130220c25d09
@@ -20,8 +25,3 @@ https://t.me/proxy?server=stonedrift.brenktech.com&port=8443&secret=eea0ab0c4fec
 https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
 https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90
 https://t.me/proxy?server=granite.lanternmoss.top&port=8443&secret=ee17302b18abcba0bd712787b2b0f3393d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=crest.velvetoak.work&port=8443&secret=eeade510f807837248c60a1f592584fef3786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=leonardo.unoui.ir&port=1819&secret=ee11b0b6b4566a0a707b33da72599675277777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=77.42.95.255&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=77.42.65.72&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=176.117.107.125&port=443&secret=eecd545ac34f57a7407900fc9a8591f11b7777772e636c6f7564666c6172652e636f6d
