@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 14 Dec 2026, 04:40 UTC | **Working now:** 25
+**Last update:** 14 Dec 2026, 05:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -34,14 +34,14 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 14 | `85.133.219.33` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 15 | `85.133.219.34` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 16 | `eg1.sevas-ping.pro` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=eg1.sevas-ping.pro&port=443&secret=7jGSuE7Un87kgQVbhD1R4dplZzEuc2V2YXMtcGluZy5wcm8) |
-| 17 | `eg.sevas-ping.pro` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=eg.sevas-ping.pro&port=443&secret=7vgjavHMmZeaAty-x7hd6QhlZy5zZXZhcy1waW5nLnBybw) |
-| 18 | `109.70.74.40` | 6000 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=109.70.74.40&port=6000&secret=ee90338700d89d6c07382f6fc61593f3523072307230723065303065306530307230646530657265307230653072) |
-| 19 | `done.fastprx.co.uk` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=done.fastprx.co.uk&port=2083&secret=d823b87220ced5d8d18ac8cf16bc9610) |
-| 20 | `take.fastprx.co.uk` | 2052 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46) |
-| 21 | `62.60.184.90` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 22 | `62.60.184.120` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 23 | `62.60.184.100` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.100&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 24 | `orbit.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=orbit.lanternmoss.top&port=8443&secret=ee4968cc2d1ad420e00def77982dd28276786170692e6f7a6f6e2e7275) |
+| 17 | `eg2.sevas-ping.pro` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=eg2.sevas-ping.pro&port=443&secret=7lmwahYP_p_IvjCubKNmGQxlZzIuc2V2YXMtcGluZy5wcm8) |
+| 18 | `eg.sevas-ping.pro` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=eg.sevas-ping.pro&port=443&secret=7vgjavHMmZeaAty-x7hd6QhlZy5zZXZhcy1waW5nLnBybw) |
+| 19 | `109.70.74.40` | 6000 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=109.70.74.40&port=6000&secret=ee90338700d89d6c07382f6fc61593f3523072307230723065303065306530307230646530657265307230653072) |
+| 20 | `done.fastprx.co.uk` | 2083 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=done.fastprx.co.uk&port=2083&secret=d823b87220ced5d8d18ac8cf16bc9610) |
+| 21 | `take.fastprx.co.uk` | 2052 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46) |
+| 22 | `62.60.184.90` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 23 | `62.60.184.120` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 24 | `62.60.184.100` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.100&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 25 | `stone.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=stone.velvetoak.work&port=8443&secret=ee3d177a932217660e326370e2f64f0352786170692e6f7a6f6e2e7275) |
 
 ## How to use
