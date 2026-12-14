@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 https://t.me/proxy?server=echo.lanternmoss.top&port=8443&secret=ee8b35f0b607f65540ee60f743719ce08a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=pulse.velvetoak.work&port=8443&secret=ee3273480819998ba362f57567c6e689fe786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
@@ -15,13 +17,11 @@ https://t.me/proxy?server=5.222.253.89&port=8443&secret=dd104462821249bd7ac51913
 https://t.me/proxy?server=5.222.242.96&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=194.110.210.203&port=443&secret=ee97c87f312f42163c8aa3cc6ec5dfa6fd7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
-https://t.me/proxy?server=140.233.177.219&port=2096&secret=ddd1f864ed8cebd210070c06adc9db8c82
 https://t.me/proxy?server=135.181.91.169&port=443&secret=dda82bcf83d534acdd8da024b03aef270f
 https://t.me/proxy?server=85.133.204.8&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.204.9&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
 https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=access.lanternmoss.top&port=8443&secret=eec3628cde9bf28ff404dfc3df02804ea9786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=axis.velvetoak.work&port=8443&secret=ee4ab1587a2543bc660112121f6ffe2b45786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=ivy.ashwren.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc56f7a6f6e2e7275
