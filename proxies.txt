@@ -1,5 +1,14 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.204.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=77.105.142.223&port=8443&secret=73519df357c6b0cbab789196a7b535ec
+https://t.me/proxy?server=5.222.250.24&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.240.106&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=201.51.25.214&port=443&secret=eeaefff5eff19784d7ccdc3da4e3f746f572323438302e7275
+https://t.me/proxy?server=176.117.107.102&port=443&secret=ee860fed1d378ae7e84b01e22692c09d617777772e676f6f676c652e636f6d
+https://t.me/proxy?server=156.9.34.65&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65
+https://t.me/proxy?server=155.103.68.174&port=8444&secret=eed7233ecb083a42bc47b46297664a9644646c2e676f6f676c652e636f6d
+https://t.me/proxy?server=116.203.133.250&port=8443&secret=dd41e3db3a5453d415f95fdd9417e0a2e4
 https://t.me/proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nebula.lanternmoss.top&port=8443&secret=ee5471f0327c3bb0b4bcdb01ab82d2f83d786170692e6f7a6f6e2e7275
@@ -16,12 +25,3 @@ https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a30637
 https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cover.hono.mrdatac.ir.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q%3D%3D
-https://t.me/proxy?server=pulse.hollowfern.sbs&port=8443&secret=ee55aacaa25707a918e93846c112a150bc786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=stable.velvetoak.work&port=8443&secret=ee4e5ae5f8da0208be46dae73a0fe764aa786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=srv-bowumq.tinagh.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=94.237.100.111&port=8443&secret=eef17a634e4363520ba722b59f43fddfcb73332e616d617a6f6e6177732e636f6d
-https://t.me/proxy?server=85.133.211.5&port=443&secret=79e7010200010007f0030386e24c3add
-https://t.me/proxy?server=5.222.253.89&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=5.222.242.96&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=194.110.210.203&port=443&secret=ee97c87f312f42163c8aa3cc6ec5dfa6fd7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
