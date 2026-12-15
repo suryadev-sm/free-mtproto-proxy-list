@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.21&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=t.me.t.me.t.me.t.met.me.fuzqem.ir&port=903&secret=dd90338700d89d6c07382f6fc61593f352
 https://t.me/proxy?server=srv-okubch.mangaradar.shop&port=443&secret=ee5bd250ddec2d5f07a925c35eefab9df7646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=31.77.57.248&port=443&secret=7mjjIBV5QkRVD9yW8i1vj9B3d3cubWljcm9zb2Z0LmNvbQ
@@ -24,4 +25,3 @@ https://t.me/proxy?server=nebula.lanternmoss.top&port=8443&secret=ee5471f0327c3b
 https://t.me/proxy?server=radar.velvetoak.work&port=8443&secret=eea208439f89c551765bdc3a874edb0cde786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
 https://t.me/proxy?server=anchorpolar.kelpmoor.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc5617669746f2e7275
-https://t.me/proxy?server=brook.ashwren.xyz&port=443&secret=ee8772cf64c26d6f2da62f2d9694f86bc562726f777365722e79616e6465782e7275
