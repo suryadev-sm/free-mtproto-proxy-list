@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 15 Dec 2026, 16:40 UTC | **Working now:** 25
+**Last update:** 15 Dec 2026, 17:10 UTC | **Working now:** 23
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -18,9 +18,9 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 
 | # | Server | Port | Link |
 |---|--------|------|------|
-| 1 | `north.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=north.lanternmoss.top&port=8443&secret=ee331920d9c1005203443b6ea677f4635d786170692e6f7a6f6e2e7275) |
-| 2 | `connect.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=connect.velvetoak.work&port=8443&secret=ee08f75cd75def43c04382460a934e21a6786170692e6f7a6f6e2e7275) |
-| 3 | `45.94.31.240` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 1 | `okala.mrdatac.ir` | 44300 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=okala.mrdatac.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D) |
+| 2 | `north.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=north.lanternmoss.top&port=8443&secret=ee331920d9c1005203443b6ea677f4635d786170692e6f7a6f6e2e7275) |
+| 3 | `connect.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=connect.velvetoak.work&port=8443&secret=ee08f75cd75def43c04382460a934e21a6786170692e6f7a6f6e2e7275) |
 | 4 | `yyfdchiyf.co.uk` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 5 | `ykima.davay.click` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b) |
 | 6 | `mkima.davay.click` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b) |
@@ -39,10 +39,8 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 19 | `89.44.76.17` | 2046 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=89.44.76.17&port=2046&secret=51900d0c070c7fa8e345a05491e9bc8e) |
 | 20 | `51.161.180.26` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=51.161.180.26&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 21 | `178.104.181.144` | 47381 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=178.104.181.144&port=47381&secret=NICETOMEETYOUAAAAAAAAA%3D%3D) |
-| 22 | `176.117.107.225` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.117.107.225&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793) |
-| 23 | `13.58.72.48` | 8452 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=13.58.72.48&port=8452&secret=eeb5215cb09a643fb49b027afeb0fbe5827777772e636c6f7564666c6172652e636f6d) |
-| 24 | `max.kimt.click` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
-| 25 | `saturn.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=saturn.lanternmoss.top&port=8443&secret=ee133b6403cdfe6f1fbc309e704c14f2fc786170692e6f7a6f6e2e7275) |
+| 22 | `13.58.72.48` | 8452 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=13.58.72.48&port=8452&secret=eeb5215cb09a643fb49b027afeb0fbe5827777772e636c6f7564666c6172652e636f6d) |
+| 23 | `max.kimt.click` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) |
 
 ## How to use
 
