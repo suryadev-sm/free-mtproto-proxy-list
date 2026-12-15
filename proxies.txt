@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=t.me.t.me.t.me.t.met.me.fuzqem.ir&port=903&secret=dd90338700d89d6c07382f6fc61593f352
+https://t.me/proxy?server=srv-okubch.mangaradar.shop&port=443&secret=ee5bd250ddec2d5f07a925c35eefab9df7646c2e676f6f676c652e636f6d
+https://t.me/proxy?server=31.77.57.248&port=443&secret=7mjjIBV5QkRVD9yW8i1vj9B3d3cubWljcm9zb2Z0LmNvbQ
+https://t.me/proxy?server=185.230.137.107&port=443&secret=eeca62e43af3d092194afe2694e94dd57c7570646174652e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=155.103.68.147&port=2085&secret=ee2db210cbd1043c3ac1d1ae9b2f8b520a646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
 https://t.me/proxy?server=best.proxies.baby&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
 https://t.me/proxy?server=ben10.unoui.ir&port=1819&secret=ee1ddf8eccae283e419e9bfa81795af84f7777772e636c6f7564666c6172652e636f6d
@@ -20,8 +25,3 @@ https://t.me/proxy?server=radar.velvetoak.work&port=8443&secret=eea208439f89c551
 https://t.me/proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
 https://t.me/proxy?server=anchorpolar.kelpmoor.xyz&port=8443&secret=ee8772cf64c26d6f2da62f2d9694f86bc5617669746f2e7275
 https://t.me/proxy?server=brook.ashwren.xyz&port=443&secret=ee8772cf64c26d6f2da62f2d9694f86bc562726f777365722e79616e6465782e7275
-https://t.me/proxy?server=musicdaryaei.ir&port=443&secret=ee79e7010200010007f0030386e24c3add6d75736963646172796165692e6972
-https://t.me/proxy?server=85.133.219.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-https://t.me/proxy?server=echo.lanternmoss.top&port=8443&secret=ee8b35f0b607f65540ee60f743719ce08a786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=pulse.velvetoak.work&port=8443&secret=ee3273480819998ba362f57567c6e689fe786170692e6f7a6f6e2e7275
