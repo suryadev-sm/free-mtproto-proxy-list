@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=www.bookmarksman.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
+https://t.me/proxy?server=signal.hollowfern.sbs&port=8443&secret=ee210fb2a1d5865c3594939c7ff1e77bc2786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=topaz.lanternmoss.top&port=8443&secret=ee00f3aea5358101b8ee6ac093f0fb2747786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
@@ -14,11 +17,8 @@ https://t.me/proxy?server=51.161.180.26&port=8443&secret=dd104462821249bd7ac5191
 https://t.me/proxy?server=178.104.181.144&port=47381&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
 https://t.me/proxy?server=176.117.107.225&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 https://t.me/proxy?server=13.58.72.48&port=8452&secret=eeb5215cb09a643fb49b027afeb0fbe5827777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 https://t.me/proxy?server=galaxy.hollowfern.sbs&port=8443&secret=ee36ca21a9ea2118caa4af2055c7e26285786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=saturn.lanternmoss.top&port=8443&secret=ee133b6403cdfe6f1fbc309e704c14f2fc786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rako.master.bookmarksman.ir.&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
 https://t.me/proxy?server=drift.lanternmoss.top&port=8443&secret=ee9af15a913401d36391283be0e577fa5f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=opal.velvetoak.work&port=8443&secret=eee36adac98fa6d0485336ef6dd5ce9753786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=fable.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d
-https://t.me/proxy?server=jUnipeR.ashwren.xyz&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275
