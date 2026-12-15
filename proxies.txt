@@ -11,7 +11,6 @@ https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e8
 https://t.me/proxy?server=okala.mrdatac.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
 https://t.me/proxy?server=north.lanternmoss.top&port=8443&secret=ee331920d9c1005203443b6ea677f4635d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=connect.velvetoak.work&port=8443&secret=ee08f75cd75def43c04382460a934e21a6786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
 https://t.me/proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b
@@ -21,6 +20,5 @@ https://t.me/proxy?server=topaz.lanternmoss.top&port=8443&secret=ee00f3aea535810
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
