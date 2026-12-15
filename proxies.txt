@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=bolt.velvetoak.work&port=8443&secret=eec225f1c6db88b768ce41221b1430d5d1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=dune.hollowfern.sbs&port=8443&secret=ee1402ee8c5f34b02f36621ec9bd515352786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=roskompozor.ddns.net&port=443&secret=ee9dd5b81d3ebd7ad777848c64f111e148726f736b6f6d706f7a6f722e64646e732e6e6574
+https://t.me/proxy?server=201.58.185.179&port=443&secret=ee944eb4e3538a86edda5f3e2e745b78bd74672e736d6172746d692e756b
+https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=jhndoes.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=65.21.227.250&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
@@ -18,10 +25,3 @@ https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIM
 https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=master.master.bookmarksman.ir.&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
-https://t.me/proxy?server=cobalt.hollowfern.sbs&port=8443&secret=eee79f281ff34ef085ad0241be3614b66f786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=granite.velvetoak.work&port=8443&secret=ee414ab4ecc3b3ca728f2906bee91a7b25786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=195.201.193.125&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=194.110.210.165&port=443&secret=ee32750abd8263ccf3e68886068e4845517777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=5.222.111.207&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=5.222.105.208&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275
