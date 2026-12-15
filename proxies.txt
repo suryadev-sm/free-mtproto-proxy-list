@@ -14,7 +14,6 @@ https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3
 https://t.me/proxy?server=best.proxies.baby&port=443&secret=eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d
 https://t.me/proxy?server=ben10.unoui.ir&port=1819&secret=ee1ddf8eccae283e419e9bfa81795af84f7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=5.222.240.163&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=168.222.43.128&port=2096&secret=dd44f37313c4201543aebcd4f08c3a05f6
 https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
 https://t.me/proxy?server=77.105.142.223&port=8443&secret=73519df357c6b0cbab789196a7b535ec
 https://t.me/proxy?server=5.222.250.24&port=8443&secret=dd104462821249bd7ac519130220c25d09
