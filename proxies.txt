@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cipher.lanternmoss.top&port=8443&secret=eeb81af3e83dc42d5e37ee1ac9c5038f26786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ivory.velvetoak.work&port=8443&secret=ee3af38e0d42b0d6a32b921b0f2737dc4a786170692e6f7a6f6e2e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=garnet.velvetoak.work&port=8443&secret=eebc1c2a6e83c16cf058a760e29d14a7cb786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=fast1.lanternmoss.top&port=8443&secret=ee58eea2e9626dda2c236cb4c85308a1ca786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=olive.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96f6c6976652e6272656e6b746563682e636f6d
-https://t.me/proxy?server=horizonbirch.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9686f72697a6f6e62697263682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=marble.hollowfern.sbs&port=8443&secret=ee319626093ca6cb1c4c0c8ae6f71dca2e786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=tunnel.velvetoak.work&port=8443&secret=ee0fde41eb62ad6ce7e55c5d018a87732e786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=px2.shadowq.cc&port=443&secret=ee93db9a30beec51ed7c8313f5e71dd94964726976652e676f6f676c652e636f6d
