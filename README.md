@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 16 Dec 2026, 03:10 UTC | **Working now:** 25
+**Last update:** 16 Dec 2026, 03:40 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -36,13 +36,13 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 16 | `5.222.47.163` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.47.163&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 17 | `206.1.103.8` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=206.1.103.8&port=443&secret=ee2ca2809cd633d7c19abbd87ec7107fbe7777772e636c6f7564666c6172652e636f6d) |
 | 18 | `168.119.142.46` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=168.119.142.46&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 19 | `167.233.133.162` | 47381 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=167.233.133.162&port=47381&secret=NICETOMEETYOUAAAAAAAAA) |
-| 20 | `67.159.52.118` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d) |
-| 21 | `w2a.silkgalaxy.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=w2a.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732612e73696c6b67616c6178792e636c69636b) |
-| 22 | `w2b.silkgalaxy.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=w2b.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b) |
-| 23 | `pr.6ml.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
-| 24 | `karen.mrdatac.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=karen.mrdatac.ir&port=443&secret=iORid5lJ237IiBMGYMQMdw%3D%3D) |
-| 25 | `85.133.196.40` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 19 | `67.159.52.118` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d) |
+| 20 | `w2a.silkgalaxy.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=w2a.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732612e73696c6b67616c6178792e636c69636b) |
+| 21 | `w2b.silkgalaxy.click` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=w2b.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b) |
+| 22 | `pr.6ml.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b) |
+| 23 | `karen.mrdatac.ir` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=karen.mrdatac.ir&port=443&secret=iORid5lJ237IiBMGYMQMdw%3D%3D) |
+| 24 | `85.133.196.40` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 25 | `62.60.184.137` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 
 ## How to use
 
