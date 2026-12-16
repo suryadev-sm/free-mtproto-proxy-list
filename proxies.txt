@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=spark.hollowfern.sbs&port=8443&secret=ee124a91d7e6e653471175f384d96b9f6b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=glacier.velvetoak.work&port=8443&secret=ee3e175e0503b04fc22a65e6b6b60d5d9c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
@@ -12,7 +15,6 @@ https://t.me/proxy?server=solar.velvetoak.work&port=8443&secret=ee24a2e186d77b84
 https://t.me/proxy?server=stellaris.parsiengineer.ir&port=443&secret=eea4798813a6733137182a93894fe8a1e87777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=144.31.151.222&port=443&secret=ee79612e7275171a7fb8da5fba2afd61
 https://t.me/proxy?server=109.71.255.95&port=443&secret=ee92cb395ab857dddc871ebb05ef1310dc64726976652e676f6f676c652e636f6d
-https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=karma.hollowfern.sbs&port=8443&secret=eeea634b9ec4f326c4d0d378f66ccf700f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=link.lanternmoss.top&port=8443&secret=ee8052a5757cc12faa6dc818a508165565786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
@@ -23,5 +25,3 @@ https://t.me/proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=citrus.velvetoak.work&port=8443&secret=eebcb798bfd4ebbe81763b2fcec8906b89786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=olive.lanternmoss.top&port=8443&secret=eee279647020eebfa18cc77b516b7bfd85786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=kaka3yd.cactostel.site&port=443&secret=dd7f666fa8b5952ff21cbc6a5485b2d9a5
-https://t.me/proxy?server=kazempollazm.cactostel.site&port=443&secret=ddc9f5894548801fde6a4088a10cb73525
-https://t.me/proxy?server=prairie.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9707261697269652e6272656e6b746563682e636f6d
