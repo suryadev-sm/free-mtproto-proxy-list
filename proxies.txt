@@ -10,7 +10,6 @@ https://t.me/proxy?server=31.76.240.2&port=8443&secret=ee322f4b1aa92ede1744c465e
 https://t.me/proxy?server=212.100.171.218&port=2096&secret=dd27be54e8e3b4692fe0a49bb23c747504
 https://t.me/proxy?server=194.116.236.24&port=8585&secret=ee03f6d41076e943d5328771459e17ae29646c2e676f6f676c652e636f6d
 https://t.me/proxy?server=176.117.107.226&port=2525&secret=ee01069ccefe2488beef9da712557d0a0e7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=176.117.107.206&port=443&secret=eefe2d0f829d561367845d35cf528a3f0e7570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=107.181.112.71&port=32000&secret=EEDDE0000000E0E00EE00E0EE0EE0EDD
 https://t.me/proxy?server=hawthorn.paperteapot.com&port=8443&secret=eeb8bc37ab31200fc39ffcbd38e9b4a7f968617774686f726e2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=moonriver.jlpokcu-6e3-cmc.ink&port=8443&secret=eeb8bc37ab31200fc39ffcbd38e9b4a7f9706574726f766963682e7275
