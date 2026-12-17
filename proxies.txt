@@ -1,5 +1,13 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=vista.velvetoak.work&port=8443&secret=eec92ff2a3269409a6bea1d9f9f54aaf04786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=clean.lanternmoss.top&port=8443&secret=eef36263af6784fa9e466c1c3c1dea4847786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=91.234.147.202&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+https://t.me/proxy?server=5.222.83.169&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.178.109.194&port=30525&secret=dd2f92dff68b1c2c6bcf50268137165166
+https://t.me/proxy?server=144.31.198.243&port=443&secret=ee74388fd297fec3716a4377810eff977f70726f78792e7368656c7465722d76706e2e73697465
+https://t.me/proxy?server=107.182.185.91&port=443&secret=3175b50238dc453c7015aa03c46a6d3c
 https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -17,11 +25,3 @@ https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJv
 https://t.me/proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=anchor.velvetoak.work&port=8443&secret=ee4e802caaf0693cc30a5383f33a6abc97786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ruby.hollowfern.sbs&port=8443&secret=ee79bb85ccf314a2ae99d362e84ed3104a786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=5.222.34.43&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=206.1.102.239&port=443&secret=ee52ac286410e93cde22e5d01c82bf355a7777772e6e65746c656e2e636f6d2e7472
-https://t.me/proxy?server=galaxy.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=light.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c6c696768742e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=eagle.velvetoak.work&port=8443&secret=ee1b2b85d75c1d3c9c6c3402bbf022b874786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=signal.lanternmoss.top&port=8443&secret=ee6ea1d0dba312024f5fa8eed472cb99d4786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=reef.kelpmoor.xyz&port=443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c77617669746f2e7275
