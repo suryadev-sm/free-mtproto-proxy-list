@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ember.velvetoak.work&port=8443&secret=eedf7eb106280fe93162a5580aa06fb0ae786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=wind.hollowfern.sbs&port=8443&secret=ee73558c8fd6bde4f148276b9918b379c6786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=p1.arvnovin.cv&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=82.22.40.157&port=443&secret=bee9e1dfa688087f34f9418a01800220
+https://t.me/proxy?server=46.8.78.178&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=46.224.167.164&port=8880&secret=ee8661ac232043cdfc6455beac7cd16125736e6170702e6972
+https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=lark.sorrelbay.xyz&port=8443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c776f7a6f6e2e7275
@@ -18,10 +25,3 @@ https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
-https://t.me/proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=31.76.240.2&port=8443&secret=ee322f4b1aa92ede1744c465edaf0f47e36d61782e6d616b736d716b732e6f6e6c696e65
-https://t.me/proxy?server=194.116.236.24&port=8585&secret=ee03f6d41076e943d5328771459e17ae29646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=176.117.107.226&port=2525&secret=ee01069ccefe2488beef9da712557d0a0e7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=107.181.112.71&port=32000&secret=EEDDE0000000E0E00EE00E0EE0EE0EDD
-https://t.me/proxy?server=hawthorn.paperteapot.com&port=8443&secret=eeb8bc37ab31200fc39ffcbd38e9b4a7f968617774686f726e2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=moonriver.jlpokcu-6e3-cmc.ink&port=8443&secret=eeb8bc37ab31200fc39ffcbd38e9b4a7f9706574726f766963682e7275
