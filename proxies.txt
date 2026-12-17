@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=194.120.230.37&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=red.velvetoak.work&port=8443&secret=ee1f9ad27cb749089c074d1bfe42a25c32786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=helix.hollowfern.sbs&port=8443&secret=ee5954f1214ce3133a4115c7be9786c0b1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
@@ -9,7 +12,6 @@ https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJ
 https://t.me/proxy?server=connect.play2go.uk&port=443&secret=ee8eae5d8294d7ec54e639b51187093c9e636f6e6e6563742e706c617932676f2e756b
 https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
 https://t.me/proxy?server=mohsen.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90
 https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ember.hollowfern.sbs&port=8443&secret=eee418f291b6279b0f441469b2d05e5a7e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=flare.velvetoak.work&port=8443&secret=eee9f6c8b95072cc56dba60147e20c3f32786170692e6f7a6f6e2e7275
@@ -23,5 +25,3 @@ https://t.me/proxy?server=176.117.107.162&port=443&secret=ee59f6cbd720f397631c91
 https://t.me/proxy?server=167.233.109.236&port=47381&secret=NICETOMEETYOUAAAAAAAAA
 https://t.me/proxy?server=107.181.112.81&port=32000&secret=DDEEAAA0E0E0EAEDDE0EDDCAAAAAAAAA
 https://t.me/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-https://t.me/proxy?server=tide.velvetoak.work&port=8443&secret=eed3d6b3b8d93b5be1f694920f4b3df5c3786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=private.hollowfern.sbs&port=8443&secret=eecb51da7ba45c88525a2598d2f5f53a5f786170692e6f7a6f6e2e7275
