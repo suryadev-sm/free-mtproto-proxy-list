@@ -16,6 +16,7 @@ https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJ
 https://t.me/proxy?server=connect.play2go.uk&port=443&secret=ee8eae5d8294d7ec54e639b51187093c9e636f6e6e6563742e706c617932676f2e756b
 https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
 https://t.me/proxy?server=mohsen.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90
 https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ember.hollowfern.sbs&port=8443&secret=eee418f291b6279b0f441469b2d05e5a7e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=flare.velvetoak.work&port=8443&secret=eee9f6c8b95072cc56dba60147e20c3f32786170692e6f7a6f6e2e7275
@@ -24,4 +25,3 @@ https://t.me/proxy?server=65.109.191.200&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.222.77.229&port=6&secret=DDEEAAA0E0E0EAEDDE0EDDCAAAAAAAAA
 https://t.me/proxy?server=43.165.176.156&port=31451&secret=ee1ca781f9932226aaa54bf892b6681a777777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=176.117.107.238&port=8443&secret=ee9e3c90e109a2ee7751ec6270963b7a717777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=176.117.107.162&port=443&secret=ee59f6cbd720f397631c9176a10904b1497777772e636c6f7564666c6172652e636f6d
