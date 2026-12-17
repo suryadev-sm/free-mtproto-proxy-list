@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=valley.hollowfern.sbs&port=8443&secret=ee3d71b34edabfcb55d3f3b8baf76db018786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=bolt.lanternmoss.top&port=8443&secret=ee1ea09cb7dacde768c6c7d9ae03d05b63786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=Fable.paperteapot.com&port=443&secret=ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d
+https://t.me/proxy?server=sprucesieRra.silkgalaxy.click&port=8443&secret=ee1450a7ccbe93c8527fda1cb3541f129b7370727563657369657272612e73696c6b67616c6178792e636c69636b
+https://t.me/proxy?server=crestmIsT.velvetwindow.cc&port=8443&secret=eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363
+https://t.me/proxy?server=lAKe.heronglade.space&port=443&secret=eeaf7f6f53296502f28927ec2998b1e6936c616b652e6865726f6e676c6164652e7370616365
 https://t.me/proxy?server=ember.velvetoak.work&port=8443&secret=eedf7eb106280fe93162a5580aa06fb0ae786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=wind.hollowfern.sbs&port=8443&secret=ee73558c8fd6bde4f148276b9918b379c6786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=p1.arvnovin.cv&port=443&secret=eea3a8259810d62ab8288549e2643c8bd07777772e636c6f7564666c6172652e636f6d
@@ -19,9 +25,3 @@ https://t.me/proxy?server=5.222.26.27&port=8443&secret=dd104462821249bd7ac519130
 https://t.me/proxy?server=45.4.196.62&port=443&secret=eec238aca798d6da675c5059a9145173f46976692e7275
 https://t.me/proxy?server=37.49.227.53&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=176.117.107.199&port=443&secret=eede99f3b2fc6371daa982a94d4380b7c07570646174652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=176.117.107.158&port=443&secret=55e5688debffdbcea0a0b9a1931c1dd1
-https://t.me/proxy?server=167.104.216.57&port=9450&secret=ddcdef77b395f912c0ec7237ba903ea0ee
-https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
