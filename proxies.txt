@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 https://t.me/proxy?server=ion.velvetoak.work&port=8443&secret=ee83acbe1b332000bec311375c7cf6e101786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=spruce.hollowfern.sbs&port=8443&secret=ee9c1d1f316f97608561eeac49af7d0e2c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
@@ -19,9 +25,3 @@ https://t.me/proxy?server=start.velvetoak.work&port=8443&secret=ee98dc8de7895bb0
 https://t.me/proxy?server=green.hollowfern.sbs&port=8443&secret=ee0e2bc038cbfd1676f154f02b19048a6f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.199.192&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.199.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.199.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.249.43&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=47.82.73.42&port=443&secret=ee1038e00eaa4641b66428c8d5f5cedbf5617a7572652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=45.88.183.137&port=443&secret=8f6c8446d74171505de362436a541595
-https://t.me/proxy?server=216.176.237.249&port=443&secret=ddf8be2dcc3ee652612493fe64f503f979
-https://t.me/proxy?server=2.189.84.23&port=9450&secret=ddff9de92bfad6c2ac0a160666409a3095
