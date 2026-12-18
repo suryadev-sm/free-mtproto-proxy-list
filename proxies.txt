@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=saturn.velvetoak.work&port=8443&secret=ee7fce5af05f6a453db2e4f65a4e1fd8d4786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=opal.lanternmoss.top&port=8443&secret=ee920a4026fcc79354d87c30db9280e578786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -22,6 +25,3 @@ https://t.me/proxy?server=212.108.98.124&port=2020&secret=0000000000000000000000
 https://t.me/proxy?server=212.108.98.119&port=2020&secret=00000000000000000000000000000000
 https://t.me/proxy?server=138.124.85.126&port=443&secret=ddbb352595d1db4ce48b1f7250c2dd0f35
 https://t.me/proxy?server=104.168.33.13&port=443&secret=ee42bb0c845b95dcb264c0f5487967412c74672e6261697069616f2e66726565
-https://t.me/proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d
-https://t.me/proxy?server=oakpath.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b706174682e7061706572746561706f742e636f6d
-https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
