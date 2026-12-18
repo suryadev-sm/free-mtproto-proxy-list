@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ir-www.webmastering.info&port=5500&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
+https://t.me/proxy?server=https.www.tecnoligy.info&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
+https://t.me/proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=storm.lanternmoss.top&port=8443&secret=eecf97a7717ff57ef0b6ebcb47884a9c6c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=origin.hollowfern.sbs&port=8443&secret=ee73e7dbb3f2f846f567e24bee244c0f10786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
@@ -20,8 +25,3 @@ https://t.me/proxy?server=82.27.116.168&port=7777&secret=ee1eff1da6834c450e56b13
 https://t.me/proxy?server=5.222.80.243&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=103.240.197.251&port=443&secret=4cf2670beb1cb831f13cfba2ebbc56a3
 https://t.me/proxy?server=103.161.35.56&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=saturn.velvetoak.work&port=8443&secret=ee7fce5af05f6a453db2e4f65a4e1fd8d4786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=opal.lanternmoss.top&port=8443&secret=ee920a4026fcc79354d87c30db9280e578786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
