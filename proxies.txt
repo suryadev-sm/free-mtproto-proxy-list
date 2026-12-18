@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=vista.lanternmoss.top&port=8443&secret=ee6f7b4ccd07edb821ac27e4b0a5d8b359786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=clover.velvetoak.work&port=8443&secret=eea881007b38d5a73bdbdb67c6142053d0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
@@ -19,9 +24,4 @@ https://t.me/proxy?server=138.124.85.126&port=443&secret=ddbb352595d1db4ce48b1f7
 https://t.me/proxy?server=104.168.33.13&port=443&secret=ee42bb0c845b95dcb264c0f5487967412c74672e6261697069616f2e66726565
 https://t.me/proxy?server=ash.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136173682e636f7276656c6c616e652e636f6d
 https://t.me/proxy?server=oakpath.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b706174682e7061706572746561706f742e636f6d
-https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=sapphire.hollowfern.sbs&port=8443&secret=ee944df661e9fe09be4c8cbf7c3533703c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=ultra.velvetoak.work&port=8443&secret=ee9cbfac70061528273114bf7c5c64f17c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
