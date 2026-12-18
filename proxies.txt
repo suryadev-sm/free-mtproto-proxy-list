@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=node.velvetoak.work&port=8443&secret=eedb0c0c345e80d9b6ba41c27147931308786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=platinum.hollowfern.sbs&port=8443&secret=ee5968d9f8608df9bd929d3f8f9e313113786170692e6f7a6f6e2e7275
@@ -9,7 +11,6 @@ https://t.me/proxy?server=ivory.valencaroast.com&port=8443&secret=eea7ec724379e5
 https://t.me/proxy?server=hollow.valencaroast.com&port=8443&secret=eea7ec724379e500245d253e3dd4ad59b7686f6c6c6f772e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1
 https://t.me/proxy?server=delta.lanternmoss.top&port=8443&secret=eec31473f69de452d9e24fe5cd3c4e9781786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=nova.hollowfern.sbs&port=8443&secret=eec41711e4cbb31071c2af3559f00ce58f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=82.27.77.179&port=25337&secret=eeb575b114ecc83d36fac88d1428c573d27777772e73616d73756e672e636f6d
@@ -24,4 +25,3 @@ https://t.me/proxy?server=pulse3.lanternmoss.top&port=8443&secret=ee35abe5fe8448
 https://t.me/proxy?server=delta.velvetoak.work&port=8443&secret=ee899032aa75159cc1d735f15e7a0e3a6e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d
 https://t.me/proxy?server=alderhaven.brenktech.com&port=443&secret=ee698308788122cbabc4d9068e526f33cb616c646572686176656e2e6272656e6b746563682e636f6d
-https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=ee698308788122cbabc4d9068e526f33cb6d6973742e74617276656e6c6f6769632e636f6d
