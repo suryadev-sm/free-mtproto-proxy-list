@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=brook.velvetoak.work&port=8443&secret=ee15ac96f5261d246541fef56a2c401a24786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=fastnet.lanternmoss.top&port=8443&secret=ee2c2d57db24073a4b0b2f5a5b0ef394d5786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=tulippalm.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997c3d06ae6ae3fa374756c697070616c6d2e6272656e6b746563682e636f6d
+https://t.me/proxy?server=olivefable.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997c3d06ae6ae3fa36f6c6976656661626c652e6272656e6b746563682e636f6d
 https://t.me/proxy?server=hawk.lanternmoss.top&port=8443&secret=ee1a3bd56ded9c4d106c94dce4afce6864786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=storm.velvetoak.work&port=8443&secret=ee7e47980ad2fc8c51977af0c6718ced1a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=84.200.89.9&port=443&secret=ddac7368e3ece411a385917a27f572b2f8
@@ -21,7 +25,3 @@ https://t.me/proxy?server=coveridge.brenktech.com&port=8443&secret=ee69830878812
 https://t.me/proxy?server=aldermeadow.brenktech.com&port=443&secret=ee698308788122cbabc4d9068e526f33cb616c6465726d6561646f772e6272656e6b746563682e636f6d
 https://t.me/proxy?server=cobaltflora.dornavolt.com&port=8443&secret=ee871ae1e69f028a16ddc3d46a230c4831636f62616c74666c6f72612e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=lemon.dornavolt.com&port=8443&secret=ee871ae1e69f028a16ddc3d46a230c48316c656d6f6e2e646f726e61766f6c742e636f6d
-https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=node.velvetoak.work&port=8443&secret=eedb0c0c345e80d9b6ba41c27147931308786170692e6f7a6f6e2e7275
