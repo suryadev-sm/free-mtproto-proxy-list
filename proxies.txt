@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=wave.lanternmoss.top&port=8443&secret=ee481a8932343f440734d166e6f5866b57786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=aurora.velvetoak.work&port=8443&secret=ee6ce7aa9636179a5f67366aaab4702a26786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ashridge.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736872696467652e7061706572746561706f742e636f6d
@@ -19,9 +25,3 @@ https://t.me/proxy?server=oakpath.paperteapot.com&port=443&secret=eea0c4ef5deebd
 https://t.me/proxy?server=oak.ostrelcraft.com&port=8443&secret=ee51e77f76e5b82ebb521c946110cdd0e66f616b2e6f737472656c63726166742e636f6d
 https://t.me/proxy?server=connect.hollowfern.sbs&port=8443&secret=ee053e612a3988e18d603e69cc4a675120786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=mist.velvetoak.work&port=8443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=ee672d90684641cc6872c26a8df8bb861c6d6973742e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=ee672d90684641cc6872c26a8df8bb861c616c646572706174682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=oak.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16f616b2e6f737472656c63726166742e636f6d
-https://t.me/proxy?server=pinepath.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65706174682e7061706572746561706f742e636f6d
-https://t.me/proxy?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
