@@ -14,7 +14,6 @@ https://t.me/proxy?server=xn---------------------------------chetori-ugkpercdi.g
 https://t.me/proxy?server=mci.vipvip.click&port=2096&secret=dd160838a564f13105a48bec969e3dc466
 https://t.me/proxy?server=85.93.31.129&port=2053&secret=eedba2258697aaaa61f76a7d80b876fb60676f6f676c652e636f6d
 https://t.me/proxy?server=5.222.84.142&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=46.8.231.59&port=443&secret=ee1c895a14370b0fde4afbf6f75ab9db497777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=31.76.43.200&port=443&secret=ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275
 https://t.me/proxy?server=194.110.210.200&port=443&secret=dd3fb350b32fe1428eb0a3d432f9db6b96
 https://t.me/proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
@@ -25,3 +24,4 @@ https://t.me/proxy?server=oakhaven.paperteapot.com&port=443&secret=ee526aa627745
 https://t.me/proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d
 https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ir-www.webmastering.info&port=5500&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
+https://t.me/proxy?server=https.www.tecnoligy.info&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D
