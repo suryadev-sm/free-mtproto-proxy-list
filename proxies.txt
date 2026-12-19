@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=sun.velvetoak.work&port=8443&secret=ee7e3832d05c7b034ec344a971ef9046e1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=raven.hollowfern.sbs&port=8443&secret=ee13ad3d93bdcf5fed02b1252415631fd5786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=www.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+https://t.me/proxy?server=31.76.241.117&port=9443&secret=ee2728150856860d281b3336589e9e089f7275747562652e7275
+https://t.me/proxy?server=176.117.107.115&port=443&secret=ee06ab9fd9eca945e44ca64539da525b057777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -18,10 +25,3 @@ https://t.me/proxy?server=13.140.199.207&port=443&secret=ee964afbe47ebabbcdd35fc
 https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=xn---------------------------------chetori-ugkpercdi.gandhi-kimris-------www.0.ir.fuzqem.ir&port=6&secret=7gAAAAAAAAAAAAAAAAAAAABwZXRyb3ZpY2gucnU%3D
-https://t.me/proxy?server=85.93.31.129&port=2053&secret=eedba2258697aaaa61f76a7d80b876fb60676f6f676c652e636f6d
-https://t.me/proxy?server=5.222.84.142&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=31.76.43.200&port=443&secret=ee91d3588c06eb5720dfec98b9b1cbef677368616e676861696175746f2e7275
-https://t.me/proxy?server=194.110.210.200&port=443&secret=dd3fb350b32fe1428eb0a3d432f9db6b96
-https://t.me/proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=185.166.152.208&port=8443&secret=eeda7b196690e0301b21c086c175f9165370312e696b6f726b612e736273
