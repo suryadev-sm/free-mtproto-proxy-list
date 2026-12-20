@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.32&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=velvet.driftquill.click&port=8443&secret=eed693942d82d75dbf1897a0a666fef51a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=blue.lanternmoss.top&port=8443&secret=ee7d802c4dc6ebe610b7302b7095f184a3786170692e6f7a6f6e2e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a30637
 https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=mirage.velvetoak.work&port=8443&secret=eeb3adb057cb0e733d4b587f232e45753b786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=zero.hollowfern.sbs&port=8443&secret=eef5a1d5c1a26ba233f6ba1761163d0163786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=212.108.98.24&port=8443&secret=dd1603010200010001fc030386e24c3add
-https://t.me/proxy?server=212.108.98.125&port=8443&secret=dd1603010200010001fc030386e24c3add
-https://t.me/proxy?server=2.31.245.59&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
