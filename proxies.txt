@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=terial.nofex-co.info&port=8770&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=four.velvetoak.work&port=8443&secret=eeddb665d6d1a34025a1df2bf269e40f48786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=live.lanternmoss.top&port=8443&secret=eed5271bbef4df19dbd7f5b2e1907af6a7786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=94.184.39.133&port=443&secret=dd88e462779949db7ec888130660c40c77
@@ -23,5 +25,3 @@ https://t.me/proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=cobalt.hollowfern.sbs&port=8443&secret=ee473623ae1b66da0923b86063fca13fd9786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=wolf.lanternmoss.top&port=8443&secret=eea4497816abdf7eecc1c666766d48ab3a786170692e6f7a6f6e2e7275
