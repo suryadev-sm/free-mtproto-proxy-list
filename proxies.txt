@@ -24,4 +24,4 @@ https://t.me/proxy?server=5.222.109.80&port=8443&secret=dd104462821249bd7ac51913
 https://t.me/proxy?server=212.24.100.75&port=8080&secret=847e320cf906b3a05b170812d38948a1
 https://t.me/proxy?server=206.71.149.37&port=8080&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=ashbrook.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=pinelake.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d
+https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
