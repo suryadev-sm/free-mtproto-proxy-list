@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ivory.hollowfern.sbs&port=8443&secret=eea13e20101ab1912d25e68db0be37f767786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rapid.lanternmoss.top&port=8443&secret=ee57b6739f3aba6920635027022b629446786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
@@ -23,5 +25,3 @@ https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150
 https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=fast1.velvetoak.work&port=8443&secret=eea262a85059459051666c84c6cd173041786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=frost.hollowfern.sbs&port=8443&secret=ee0029b4c354c6326fd814c775591bf94d786170692e6f7a6f6e2e7275
