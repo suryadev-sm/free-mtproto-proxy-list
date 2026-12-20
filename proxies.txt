@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=alderpath.brenktech.com&port=443&secret=eedde249c7c14c3cd7e481823a3454c0e1616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=pine.tarvenlogic.com&port=8443&secret=eedde249c7c14c3cd7e481823a3454c0e170696e652e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=baymeadow.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626261796d6561646f772e76616c656e6361726f6173742e636f6d
+https://t.me/proxy?server=misthaven.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626d697374686176656e2e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=kamkamo.dada-co.info&port=2040&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=91.107.188.167&port=8880&secret=010010111001011101001w
 https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
@@ -8,7 +13,6 @@ https://t.me/proxy?server=193.23.212.163&port=443&secret=eeea71e9682cc0567c88e93
 https://t.me/proxy?server=176.117.107.152&port=443&secret=ee9a205e18fce3b5211ff3e467fe0a53ac7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=176.117.107.150&port=8443&secret=ee4afce1a4924c2f00217de07c295ac67c7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=176.117.107.143&port=2525&secret=eee0232905d12a6933bafc5dc04626bba67777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=168.222.43.201&port=2096&secret=dd160838a564f13105a48bec969e3dc467
 https://t.me/proxy?server=164.68.107.138&port=8443&secret=dde9ad509a2e191a42fdfbe0374593b0d8
 https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nsmartdns.ariprivateservice.ir&port=20209&secret=d54545cd7edcc9ddafca7f3d8058711b
@@ -21,7 +25,3 @@ https://t.me/proxy?server=80.47.31.106&port=443&secret=ee69e899d89ec68e220ca1775
 https://t.me/proxy?server=52.77.237.157&port=443&secret=eecc16c10c16dd8af59316237695ed7d39617a7572652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=5.222.111.234&port=44300&secret=88e462779949db7ec888130660c40c77
 https://t.me/proxy?server=5.222.109.80&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=212.24.100.75&port=8080&secret=847e320cf906b3a05b170812d38948a1
-https://t.me/proxy?server=206.71.149.37&port=8080&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=ashbrook.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=pinelake.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d
