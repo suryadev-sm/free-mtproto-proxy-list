@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=velvet.driftquill.click&port=8443&secret=eed693942d82d75dbf1897a0a666fef51a786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=blue.lanternmoss.top&port=8443&secret=ee7d802c4dc6ebe610b7302b7095f184a3786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275
+https://t.me/proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe059c5686f66662e7275
+https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7
 https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
@@ -18,10 +25,3 @@ https://t.me/proxy?server=zero.hollowfern.sbs&port=8443&secret=eef5a1d5c1a26ba23
 https://t.me/proxy?server=212.108.98.24&port=8443&secret=dd1603010200010001fc030386e24c3add
 https://t.me/proxy?server=212.108.98.125&port=8443&secret=dd1603010200010001fc030386e24c3add
 https://t.me/proxy?server=2.31.245.59&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
-https://t.me/proxy?server=2.26.76.109&port=3443&secret=eeca183721155e2e599158bf934192f2fd326769732e7275
-https://t.me/proxy?server=176.97.209.175&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
-https://t.me/proxy?server=ashhaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1617368686176656e2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=pinepath.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65706174682e7061706572746561706f742e636f6d
-https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ivory.hollowfern.sbs&port=8443&secret=eea13e20101ab1912d25e68db0be37f767786170692e6f7a6f6e2e7275
