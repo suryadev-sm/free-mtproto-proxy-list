@@ -1,5 +1,14 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=mirage.velvetoak.work&port=8443&secret=eeb3adb057cb0e733d4b587f232e45753b786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=zero.hollowfern.sbs&port=8443&secret=eef5a1d5c1a26ba233f6ba1761163d0163786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=212.108.98.24&port=8443&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=212.108.98.125&port=8443&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=2.31.245.59&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
+https://t.me/proxy?server=2.26.76.109&port=3443&secret=eeca183721155e2e599158bf934192f2fd326769732e7275
+https://t.me/proxy?server=176.97.209.175&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
+https://t.me/proxy?server=ashhaven.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1617368686176656e2e7061706572746561706f742e636f6d
+https://t.me/proxy?server=pinepath.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65706174682e7061706572746561706f742e636f6d
 https://t.me/proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ivory.hollowfern.sbs&port=8443&secret=eea13e20101ab1912d25e68db0be37f767786170692e6f7a6f6e2e7275
@@ -16,12 +25,3 @@ https://t.me/proxy?server=terial.nofex-co.info&port=8770&secret=eeNEgYdJvXrFGRMC
 https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=four.velvetoak.work&port=8443&secret=eeddb665d6d1a34025a1df2bf269e40f48786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=live.lanternmoss.top&port=8443&secret=eed5271bbef4df19dbd7f5b2e1907af6a7786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=94.184.39.133&port=443&secret=dd88e462779949db7ec888130660c40c77
-https://t.me/proxy?server=212.108.98.126&port=8443&secret=dd1603010200010001fc030386e24c3add
-https://t.me/proxy?server=2.26.147.245&port=443&secret=ee1ea111de0ad024e24b9bf36998d1f1ee61646f2e67796172752e7275
-https://t.me/proxy?server=cedarlake.paperteapot.com&port=443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae263656461726c616b652e7061706572746561706f742e636f6d
-https://t.me/proxy?server=oakpath.paperteapot.com&port=8443&secret=eeeb6aa67c9a2a2c8f67b23b1aee1f2ae26f616b706174682e7061706572746561706f742e636f6d
-https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
-https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
