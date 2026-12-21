@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 21 Dec 2026, 22:40 UTC | **Working now:** 25
+**Last update:** 21 Dec 2026, 23:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -21,12 +21,12 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 1 | `proxy.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 2 | `62.60.184.76` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 3 | `proxy.nizya.club` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562) |
-| 4 | `myweb.mangom-kangom.info` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=myweb.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 5 | `85.133.224.138` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 6 | `85.133.224.137` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 7 | `194.77.220.206` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.77.220.206&port=2096&secret=dd0c54ef4e88ffba2e14c710caeddb90e6) |
-| 8 | `116.203.65.155` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.65.155&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D) |
-| 9 | `yostavpn.casacam.net` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574) |
+| 4 | `85.133.224.138` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 5 | `85.133.224.137` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 6 | `194.77.220.206` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.77.220.206&port=2096&secret=dd0c54ef4e88ffba2e14c710caeddb90e6) |
+| 7 | `116.203.65.155` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.65.155&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D) |
+| 8 | `yostavpn.casacam.net` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574) |
+| 9 | `ad1.arixo.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70) |
 | 10 | `85.133.196.35` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 11 | `www.mangom-kangom.info.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=www.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 12 | `cirrus.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=cirrus.lanternmoss.top&port=8443&secret=ee8561aa727cef072bec4dd83da0d45476786170692e6f7a6f6e2e7275) |
