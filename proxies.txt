@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=www.afusbansdkfi.info.&port=8081&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=citrus.velvetoak.work&port=8443&secret=ee062b4eaede9bb5cebeb8d878d138708b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cipher.lanternmoss.top&port=8443&secret=ee79618c37750a3904f67395863ba521dd786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=bay.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d
@@ -23,5 +24,4 @@ https://t.me/proxy?server=falcon.brenktech.com&port=8443&secret=eee3c6c602fd0239
 https://t.me/proxy?server=citrus.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16369747275732e6272656e6b746563682e636f6d
 https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=alpha.hollowfern.sbs&port=8443&secret=ee545218f981987f5898c8ca159cdb5482786170692e6f7a6f6e2e7275
