@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=lynx.hollowfern.sbs&port=8443&secret=eeae1c65bba93acdaa95155e2fa0544903786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=lotus.lanternmoss.top&port=8443&secret=ee263ff479b3864c1cd118703497921ff2786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=157.180.24.4&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=56634.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=birchpath.dornavolt.com&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d
+https://t.me/proxy?server=heathmeadow.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d68656174686d6561646f772e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
@@ -19,9 +25,3 @@ https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eee3c6c602fd0239
 https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d
 https://t.me/proxy?server=foxcotton.valencaroast.com&port=8443&secret=ee266a7867d90561f739e46dac9d0960ed666f78636f74746f6e2e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=grove.valencaroast.com&port=8443&secret=ee266a7867d90561f739e46dac9d0960ed67726f76652e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=breeze.lanternmoss.top&port=8443&secret=ee1f0d31138e4420ddd38c3ad00f180ffa786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=delta.velvetoak.work&port=8443&secret=eebbe032a29b3464823cd80c146c3dca12786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438
-https://t.me/proxy?server=5.200.65.47&port=8443&secret=dd40816e8dd69bf78b2ee99214770a904c
-https://t.me/proxy?server=185.206.171.83&port=8443&secret=2adab36179e7a39026adf74034615248
-https://t.me/proxy?server=170.23.97.50&port=35098&secret=dd97a95b655f7ec1905fcad1e6994da6df
