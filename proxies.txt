@@ -3,7 +3,6 @@ https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562
-https://t.me/proxy?server=myweb.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.224.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=194.77.220.206&port=2096&secret=dd0c54ef4e88ffba2e14c710caeddb90e6
@@ -25,3 +24,4 @@ https://t.me/proxy?server=jade.velvetoak.work&port=8443&secret=ee820b68a059fba84
 https://t.me/proxy?server=instant.lanternmoss.top&port=8443&secret=eeee987d94a4ee2286e91e90b8979a7ba2786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
 https://t.me/proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
