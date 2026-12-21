@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=myweb.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=photon.hollowfern.sbs&port=8443&secret=eeafa3ef113e26a0c147181c6b5caf856c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=volt.lanternmoss.top&port=8443&secret=ee6d06865ef4435bea0d92bbd6a91c7fb7786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=srv-rjkgrv.smbiran.shop&port=443&secret=ee514b004bb429ea87efcf809f1f4cd02a646c2e676f6f676c652e636f6d
@@ -24,4 +25,3 @@ https://t.me/proxy?server=ultra.lanternmoss.top&port=8443&secret=ee354e3faddf4cf
 https://t.me/proxy?server=spruce.hollowfern.sbs&port=8443&secret=ee42e078bbbd88b63a56e70643dd024aac786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=mist.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16d6973742e6f737472656c63726166742e636f6d
 https://t.me/proxy?server=pinehaven.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e65686176656e2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=mistpath.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f6d697374706174682e76616c656e6361726f6173742e636f6d
