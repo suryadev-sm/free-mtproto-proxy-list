@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 https://t.me/proxy?server=torobchesho.co.uk.&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b
 https://t.me/proxy?server=62.60.184.86&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=fast2.hollowfern.sbs&port=8443&secret=ee18eb924000542786c2a9e7aebf4dceb1786170692e6f7a6f6e2e7275
@@ -24,4 +25,3 @@ https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=ee3d8ba8401e
 https://t.me/proxy?server=pine.tarvenlogic.com&port=443&secret=ee3d8ba8401e491a8776436118cc34bee870696e652e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=birch.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=floraruby.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f666c6f7261727562792e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
