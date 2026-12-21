@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=backup.lanternmoss.top&port=8443&secret=ee08215584e746d25f57091d7911191fa3786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=turbo.hollowfern.sbs&port=8443&secret=eef32039221f9a0a89f18c7388f97f8a39786170692e6f7a6f6e2e7275
@@ -22,6 +25,3 @@ https://t.me/proxy?server=myweb.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrF
 https://t.me/proxy?server=photon.hollowfern.sbs&port=8443&secret=eeafa3ef113e26a0c147181c6b5caf856c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=volt.lanternmoss.top&port=8443&secret=ee6d06865ef4435bea0d92bbd6a91c7fb7786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=srv-rjkgrv.smbiran.shop&port=443&secret=ee514b004bb429ea87efcf809f1f4cd02a646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=srv-joaajy.smbiran.shop&port=443&secret=eeb9d579bc666455233dbdcf8bd44d9252646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374
-https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465
