@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=citrus.velvetoak.work&port=8443&secret=ee062b4eaede9bb5cebeb8d878d138708b786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=cipher.lanternmoss.top&port=8443&secret=ee79618c37750a3904f67395863ba521dd786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=bay.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d
+https://t.me/proxy?server=pinebrook.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e6562726f6f6b2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
 https://t.me/proxy?server=lynx.hollowfern.sbs&port=8443&secret=eeae1c65bba93acdaa95155e2fa0544903786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=lotus.lanternmoss.top&port=8443&secret=ee263ff479b3864c1cd118703497921ff2786170692e6f7a6f6e2e7275
@@ -19,9 +23,5 @@ https://t.me/proxy?server=falcon.brenktech.com&port=8443&secret=eee3c6c602fd0239
 https://t.me/proxy?server=citrus.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16369747275732e6272656e6b746563682e636f6d
 https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=alpha.hollowfern.sbs&port=8443&secret=ee545218f981987f5898c8ca159cdb5482786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=drift.velvetoak.work&port=8443&secret=ee48faab0f4ef6809276c8ae5803024e92786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=3.14.86.9&port=443&secret=a7c205bb67db4cae4fed803d7b88e83f
-https://t.me/proxy?server=mist.tarvenlogic.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=alderridge.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d
-https://t.me/proxy?server=foxcotton.valencaroast.com&port=8443&secret=ee266a7867d90561f739e46dac9d0960ed666f78636f74746f6e2e76616c656e6361726f6173742e636f6d
