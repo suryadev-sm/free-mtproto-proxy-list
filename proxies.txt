@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=storm.velvetoak.work&port=8443&secret=ee707d1073adb48eb76d543fd232025aa2786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ivory.lanternmoss.top&port=8443&secret=ee1a6e7bf12c733fed94800e66825cd9ac786170692e6f7a6f6e2e7275
@@ -9,7 +12,6 @@ https://t.me/proxy?server=falcon.brenktech.com&port=8443&secret=eee3c6c602fd0239
 https://t.me/proxy?server=citrus.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16369747275732e6272656e6b746563682e636f6d
 https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q
 https://t.me/proxy?server=alpha.hollowfern.sbs&port=8443&secret=ee545218f981987f5898c8ca159cdb5482786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=drift.velvetoak.work&port=8443&secret=ee48faab0f4ef6809276c8ae5803024e92786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=3.14.86.9&port=443&secret=a7c205bb67db4cae4fed803d7b88e83f
@@ -23,5 +25,3 @@ https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33b
 https://t.me/proxy?server=5.200.65.47&port=8443&secret=dd40816e8dd69bf78b2ee99214770a904c
 https://t.me/proxy?server=185.206.171.83&port=8443&secret=2adab36179e7a39026adf74034615248
 https://t.me/proxy?server=170.23.97.50&port=35098&secret=dd97a95b655f7ec1905fcad1e6994da6df
-https://t.me/proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
