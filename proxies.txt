@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=www.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=cirrus.lanternmoss.top&port=8443&secret=ee8561aa727cef072bec4dd83da0d45476786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=vector3.velvetoak.work&port=8443&secret=ee8e4f7b7fd4e73702a04cd36ead27c949786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=45.65.8.174&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.43&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -19,9 +25,3 @@ https://t.me/proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=backup.lanternmoss.top&port=8443&secret=ee08215584e746d25f57091d7911191fa3786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=turbo.hollowfern.sbs&port=8443&secret=eef32039221f9a0a89f18c7388f97f8a39786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=3333.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=44418.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09
