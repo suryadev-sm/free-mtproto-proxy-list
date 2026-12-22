@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 22 Dec 2026, 04:40 UTC | **Working now:** 25
+**Last update:** 22 Dec 2026, 05:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -34,15 +34,15 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 14 | `proxy.foriran.co.uk` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 15 | `62.60.184.76` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 16 | `proxy.nizya.club` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562) |
-| 17 | `myweb.mangom-kangom.info` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=myweb.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 18 | `85.133.224.138` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 19 | `85.133.224.137` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 20 | `13.140.90.74` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=13.140.90.74&port=443&secret=eeb91affbd0975802ea6a7fec2e5f9e7ae7777772e636c6f7564666c6172652e636f6d) |
-| 21 | `116.203.65.155` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.65.155&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D) |
-| 22 | `ad1.arixo.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70) |
-| 23 | `85.133.196.35` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 24 | `www.mangom-kangom.info.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=www.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 25 | `cirrus.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=cirrus.lanternmoss.top&port=8443&secret=ee8561aa727cef072bec4dd83da0d45476786170692e6f7a6f6e2e7275) |
+| 17 | `85.133.224.138` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 18 | `85.133.224.137` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.224.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 19 | `13.140.90.74` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=13.140.90.74&port=443&secret=eeb91affbd0975802ea6a7fec2e5f9e7ae7777772e636c6f7564666c6172652e636f6d) |
+| 20 | `116.203.65.155` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.65.155&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D) |
+| 21 | `ad1.arixo.shop` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70) |
+| 22 | `85.133.196.35` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 23 | `www.mangom-kangom.info.` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=www.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 24 | `cirrus.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=cirrus.lanternmoss.top&port=8443&secret=ee8561aa727cef072bec4dd83da0d45476786170692e6f7a6f6e2e7275) |
+| 25 | `vector3.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=vector3.velvetoak.work&port=8443&secret=ee8e4f7b7fd4e73702a04cd36ead27c949786170692e6f7a6f6e2e7275) |
 
 ## How to use
 
