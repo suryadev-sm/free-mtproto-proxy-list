@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.196.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ivory.velvetoak.work&port=8443&secret=ee0eaac4de5a5016514405fe39f1e59d63786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=opal.lanternmoss.top&port=8443&secret=eea016fd266380c5d4b6b4a9bbec2849ea786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=birchridge.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636872696467652e646f726e61766f6c742e636f6d
@@ -22,6 +25,3 @@ https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302
 https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
 https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
 https://t.me/proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7
-https://t.me/proxy?server=flare.hollowfern.sbs&port=8443&secret=ee38dcc2a1a22ad708affd6e59216b455d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=sapphire.velvetoak.work&port=8443&secret=eed88dfee6eeab18fe8e5ecc900f7333e9786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=vale.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d76616c652e646f726e61766f6c742e636f6d
