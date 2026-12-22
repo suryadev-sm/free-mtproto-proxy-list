@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=orbit3.velvetoak.work&port=8443&secret=ee91efb389cec6b241b0f4483d78dfac32786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=direct.lanternmoss.top&port=8443&secret=ee6f7c521856bf338d3bc2adef4fb7e515786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
+https://t.me/proxy?server=shared.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275
+https://t.me/proxy?server=max.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
 https://t.me/proxy?server=85.133.219.21&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=Strait-of-Hormuz.ir.bcsadwtgd.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=Pooriyaye-vali.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -20,8 +25,3 @@ https://t.me/proxy?server=frost.velvetoak.work&port=8443&secret=ee986f94ffc0b202
 https://t.me/proxy?server=harbor.hollowfern.sbs&port=8443&secret=eec6db43f823fbdb01d411200212dc697e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cdnlagoon.com&port=443&secret=ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275
 https://t.me/proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275
-https://t.me/proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275
-https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
-https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=cosmo.velvetoak.work&port=8443&secret=ee62775585e5e1fda76cafd20338e31b20786170692e6f7a6f6e2e7275
