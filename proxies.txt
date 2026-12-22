@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=clover.lanternmoss.top&port=8443&secret=ee84affbee5d2bf0499c219e77dc2bd548786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=fast.hollowfern.sbs&port=8443&secret=ee80204cdfa53efcef7022e6181af03c5a786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451
 https://t.me/proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=orbit3.velvetoak.work&port=8443&secret=ee91efb389cec6b241b0f4483d78dfac32786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=direct.lanternmoss.top&port=8443&secret=ee6f7c521856bf338d3bc2adef4fb7e515786170692e6f7a6f6e2e7275
@@ -16,12 +20,8 @@ https://t.me/proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a9
 https://t.me/proxy?server=cdnreef.com&port=443&secret=ee96241d36a66d29c9e5d94ab66867c209686f66662e7275
 https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275
 https://t.me/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-https://t.me/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
 https://t.me/proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09
-https://t.me/proxy?server=frost.velvetoak.work&port=8443&secret=ee986f94ffc0b2020b174ab3010cac153c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=harbor.hollowfern.sbs&port=8443&secret=eec6db43f823fbdb01d411200212dc697e786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=cdnlagoon.com&port=443&secret=ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275
