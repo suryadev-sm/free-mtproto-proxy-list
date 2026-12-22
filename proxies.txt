@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=flare.hollowfern.sbs&port=8443&secret=ee38dcc2a1a22ad708affd6e59216b455d786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=sapphire.velvetoak.work&port=8443&secret=eed88dfee6eeab18fe8e5ecc900f7333e9786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=vale.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d76616c652e646f726e61766f6c742e636f6d
+https://t.me/proxy?server=reef.dornavolt.com&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d726565662e646f726e61766f6c742e636f6d
+https://t.me/proxy?server=trailquill.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a51482747261696c7175696c6c2e76616c656e6361726f6173742e636f6d
+https://t.me/proxy?server=oceansail.valencaroast.com&port=8443&secret=ee930f828335e7d5b9230f423732a514826f6365616e7361696c2e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=upd.road-digger.info.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk%3D
 https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
 https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
@@ -19,9 +25,3 @@ https://t.me/proxy?server=109.70.74.120&port=8882&secret=eea46ad9a195755aa9285cd
 https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65
 https://t.me/proxy?server=aurora.brenktech.com&port=8443&secret=eeef8977bfcab84465b324fadc0fd99bd86175726f72612e6272656e6b746563682e636f6d
 https://t.me/proxy?server=swanlemon.brenktech.com&port=8443&secret=eeef8977bfcab84465b324fadc0fd99bd87377616e6c656d6f6e2e6272656e6b746563682e636f6d
-https://t.me/proxy?server=jade.valencaroast.com&port=8443&secret=eeb5bd36cb7abe6524248679a648c2fdbc6a6164652e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=pixeltide.valencaroast.com&port=8443&secret=eeb5bd36cb7abe6524248679a648c2fdbc706978656c746964652e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=94.184.23.215&port=8888&secret=dd672b51f3a875e1c3f2bd5bb69fa4ba31
-https://t.me/proxy?server=85.133.224.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.245.229&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=www.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
