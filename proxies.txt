@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=cedar.hollowfern.sbs&port=8443&secret=ee4499fa53404edc594a5bc7e7b7456b64786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=pulse1.lanternmoss.top&port=8443&secret=eee821297997993445e39582785c2de128786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=web.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
@@ -14,7 +15,6 @@ https://t.me/proxy?server=swanlemon.brenktech.com&port=8443&secret=eeef8977bfcab
 https://t.me/proxy?server=jade.valencaroast.com&port=8443&secret=eeb5bd36cb7abe6524248679a648c2fdbc6a6164652e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=pixeltide.valencaroast.com&port=8443&secret=eeb5bd36cb7abe6524248679a648c2fdbc706978656c746964652e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=94.184.23.215&port=8888&secret=dd672b51f3a875e1c3f2bd5bb69fa4ba31
-https://t.me/proxy?server=85.202.207.149&port=443&secret=eeb91affbd0975802ea6a7fec2e5f9e7ae7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=85.133.224.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.222.245.229&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=www.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -23,5 +23,5 @@ https://t.me/proxy?server=176.117.107.234&port=8080&secret=ee91728efde83c047dfa7
 https://t.me/proxy?server=176.117.107.224&port=8443&secret=ee71107f66105a24d5b5a4e6589d815aac7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562
 https://t.me/proxy?server=myweb.mangom-kangom.info&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.224.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
