@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.86&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cirrus.velvetoak.work&port=8443&secret=ee5758acf633824677e2a963f7f04ae39e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=reef.hollowfern.sbs&port=8443&secret=eeb11741c22df79fff10790a736a43508a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=coveridge.brenktech.com&port=443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b6636f766572696467652e6272656e6b746563682e636f6d
@@ -20,8 +25,3 @@ https://t.me/proxy?server=orbit3.velvetoak.work&port=8443&secret=ee91efb389cec6b
 https://t.me/proxy?server=direct.lanternmoss.top&port=8443&secret=ee6f7c521856bf338d3bc2adef4fb7e515786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
 https://t.me/proxy?server=shared.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275
-https://t.me/proxy?server=max.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d
-https://t.me/proxy?server=85.133.219.21&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=Strait-of-Hormuz.ir.bcsadwtgd.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=Pooriyaye-vali.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.144.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
