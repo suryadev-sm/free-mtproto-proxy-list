@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cosmo.velvetoak.work&port=8443&secret=ee62775585e5e1fda76cafd20338e31b20786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rain.lanternmoss.top&port=8443&secret=eed445782cb1e82ad1cf49a53db0ec0ced786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=upd.road-digger.info&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk
@@ -11,7 +14,6 @@ https://t.me/proxy?server=10.89-bar.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=1.petros-m.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=bay.tarvenlogic.com&port=443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b66261792e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=alderbrook.brenktech.com&port=8443&secret=eec5bbe0ed68c9f428239fa449e6d1a8b6616c64657262726f6f6b2e6272656e6b746563682e636f6d
-https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
 https://t.me/proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275
 https://t.me/proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493c686f66662e7275
 https://t.me/proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
@@ -23,5 +25,3 @@ https://t.me/proxy?server=meadow.velvetoak.work&port=8443&secret=eea4f9220a241e8
 https://t.me/proxy?server=vertex.lanternmoss.top&port=8443&secret=ee89190b2103f8054fb78833d24e2498b9786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=sky.dornavolt.com&port=8443&secret=ee6c84985905d9392c3aaac168ce73501c736b792e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=prismsierra.dornavolt.com&port=8443&secret=ee6c84985905d9392c3aaac168ce73501c707269736d7369657272612e646f726e61766f6c742e636f6d
-https://t.me/proxy?server=85.133.196.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
