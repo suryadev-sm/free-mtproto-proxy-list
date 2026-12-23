@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.27&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.219.37&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -19,9 +25,3 @@ https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4
 https://t.me/proxy?server=planet.lanternmoss.top&port=8443&secret=ee513efe1f2efd57ba68031868ed4cf2bf786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=anchor.velvetoak.work&port=8443&secret=ee187e4005485ce2362f66ccea6b24ea9b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=tg.boursbato.ir&port=443&secret=ee47eed690e8a57000cd1c1a1655cc591974672e626f7572736261746f2e6972
-https://t.me/proxy?server=5.222.51.192&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
-https://t.me/proxy?server=45.38.143.252&port=443&secret=ee0c5db744fe31684a568848a3cb798a077777772e676f6f676c652e636f6d
-https://t.me/proxy?server=176.117.107.71&port=443&secret=ee4936aeb36e4ecdd482847cd23ebb184d7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=107.181.112.86&port=8880&secret=00000000000000000000000000000000
-https://t.me/proxy?server=107.181.112.236&port=8880&secret=00000000000000000000000000000000
-https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
