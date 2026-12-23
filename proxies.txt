@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=start.daveunik.eu.cc&port=9443&secret=eea1929765952730c4377fa2d2cc25f08e646c2e676f6f676c652e636f6d
+https://t.me/proxy?server=proxy.zabuza.ir&port=443&secret=eefadf23ea243b00589feccf3b7f02b8bb7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=plus.maheno.my&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=digiai.maheno.my&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ion.hollowfern.sbs&port=8443&secret=ee4bb0cc99db50249ad49bd41fa7d2d12c786170692e6f7a6f6e2e7275
@@ -13,7 +18,6 @@ https://t.me/proxy?server=194.29.79.94&port=8880&secret=000000000000000000000000
 https://t.me/proxy?server=176.117.107.132&port=443&secret=eed1c8dd6e83a74ec481fa67cde122b8157570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=176.117.107.122&port=443&secret=ee0ca08eb5451afc946a9ffec99e414ff67777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=143.14.59.6&port=2096&secret=ddcde83c77055e7162d255464a71031a0d
-https://t.me/proxy?server=82.40.62.129&port=8443&secret=dd295a1000e66581c2311b029814bdc991
 https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
 https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
 https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
@@ -21,7 +25,3 @@ https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=Strait-of-Hormuz.ir.bcsadwtgd.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.233&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=pine.lanternmoss.top&port=8443&secret=eee0ff55791e53251cfef88788de3f15a4786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=astra.hollowfern.sbs&port=8443&secret=eef24fdea024acae793e6ce811aae865a5786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=45.135.194.222&port=443&secret=dd4d88dcbd3b8c11d7169624e804a0c128
-https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
