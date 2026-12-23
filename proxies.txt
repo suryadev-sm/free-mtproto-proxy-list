@@ -4,6 +4,7 @@ https://t.me/proxy?server=5.160.131.77&port=443&secret=eeb29543a0af6c4cc981d06b0
 https://t.me/proxy?server=195.26.26.141&port=8443&secret=dd83792b2c6f5c5bf45c2b96400ea85678
 https://t.me/proxy?server=178.83.46.171&port=80&secret=eef207a0abf0679e199f29f7903f7d36d87777772e676f6f676c652e636f6d
 https://t.me/proxy?server=178.83.45.180&port=2096&secret=dde21a520d4904cfabf6fa05ae4c460b75
+https://t.me/proxy?server=176.117.107.197&port=443&secret=ee875404064023441f94e50bc1fb2aa7ea7570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=167.233.146.32&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D
 https://t.me/proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -18,10 +19,9 @@ https://t.me/proxy?server=194.110.210.177&port=8080&secret=000000000000000000000
 https://t.me/proxy?server=178.83.45.16&port=2096&secret=dd89f0c09e5dd690b00fa83473cf28e71a
 https://t.me/proxy?server=13.61.46.191&port=443&secret=eeba80b186aff11142163952de1e7c8f6c706574726f766963682e7275
 https://t.me/proxy?server=109.70.74.120&port=8443&secret=dd69151fecd77bfd3b4731b3606b29b871
+https://t.me/proxy?server=176.117.107.219&port=8443&secret=dd78454993a1ea59519e4acd62f6193732
 https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
 https://t.me/proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=onyx.hollowfern.sbs&port=8443&secret=eecc002e325080796ad1f662e99c0f7002786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rain.velvetoak.work&port=8443&secret=ee65db4bacc4aa04f79b1b99b90b39c38d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=mio.mizan23.ir&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
