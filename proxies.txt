@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=kite.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d
+https://t.me/proxy?server=sun.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a73756e2e6272656e6b746563682e636f6d
+https://t.me/proxy?server=mistridge.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d
+https://t.me/proxy?server=baypath.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b3626179706174682e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=api.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 https://t.me/proxy?server=5.222.97.86&port=8888&secret=dd672b51f3a875e1c3f2bd5bb69fa4ba31
 https://t.me/proxy?server=5.160.131.77&port=443&secret=eeb29543a0af6c4cc981d06b05608e25627777772e636c6f7564666c6172652e636f6d
@@ -20,8 +24,4 @@ https://t.me/proxy?server=13.61.46.191&port=443&secret=eeba80b186aff11142163952d
 https://t.me/proxy?server=109.70.74.120&port=8443&secret=dd69151fecd77bfd3b4731b3606b29b871
 https://t.me/proxy?server=176.117.107.219&port=8443&secret=dd78454993a1ea59519e4acd62f6193732
 https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
-https://t.me/proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=onyx.hollowfern.sbs&port=8443&secret=eecc002e325080796ad1f662e99c0f7002786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=rain.velvetoak.work&port=8443&secret=ee65db4bacc4aa04f79b1b99b90b39c38d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=mio.mizan23.ir&port=443&secret=EERighJJvXrFGRMCIMJdCQ
