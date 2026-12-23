@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=planet.lanternmoss.top&port=8443&secret=ee513efe1f2efd57ba68031868ed4cf2bf786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=anchor.velvetoak.work&port=8443&secret=ee187e4005485ce2362f66ccea6b24ea9b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=tg.boursbato.ir&port=443&secret=ee47eed690e8a57000cd1c1a1655cc591974672e626f7572736261746f2e6972
@@ -24,4 +25,3 @@ https://t.me/proxy?server=pebble.dornavolt.com&port=8443&secret=ee6c11739d793b35
 https://t.me/proxy?server=brookcrystal.dornavolt.com&port=8443&secret=ee6c11739d793b35cf4fedeec7564dbd1462726f6f6b6372797374616c2e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=upd.road-digger.info.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk%3D
 https://t.me/proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
-https://t.me/proxy?server=north.velvetoak.work&port=8443&secret=ee21cbccedcbe07c2f31bdd79f019d2310786170692e6f7a6f6e2e7275
