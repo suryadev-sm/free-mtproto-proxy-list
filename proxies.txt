@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=91.98.106.115&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=79.172.204.144&port=32000&secret=dd05105105105105105105105105105105
+https://t.me/proxy?server=5.222.221.122&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.179.8&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.179.21&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
+https://t.me/proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70
 https://t.me/proxy?server=85.133.219.47&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=sapphire.hollowfern.sbs&port=8443&secret=ee89a8b6205d681ab28158a42403e7f95f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=saturn.lanternmoss.top&port=8443&secret=ee8949b93282819357aeb77c5a7ab08054786170692e6f7a6f6e2e7275
@@ -18,10 +25,3 @@ https://t.me/proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac5191
 https://t.me/proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=start.daveunik.eu.cc&port=9443&secret=eea1929765952730c4377fa2d2cc25f08e646c2e676f6f676c652e636f6d
-https://t.me/proxy?server=proxy.zabuza.ir&port=443&secret=eefadf23ea243b00589feccf3b7f02b8bb7777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=plus.maheno.my&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=digiai.maheno.my&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ion.hollowfern.sbs&port=8443&secret=ee4bb0cc99db50249ad49bd41fa7d2d12c786170692e6f7a6f6e2e7275
