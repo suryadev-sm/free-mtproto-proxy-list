@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=lynx.hollowfern.sbs&port=8443&secret=ee494df6066495450d4f90691a7737b0a0786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=entry.velvetoak.work&port=8443&secret=eec1dd9c9e0c41db87706fd53310304100786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
+https://t.me/proxy?server=azure.valencaroast.com&port=8443&secret=eeed1b5072b35c3f702548d837efff3b6c617a7572652e76616c656e6361726f6173742e636f6d
+https://t.me/proxy?server=horizonivory.valencaroast.com&port=8443&secret=eeed1b5072b35c3f702548d837efff3b6c686f72697a6f6e69766f72792e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=65.109.98.207&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=drift.lanternmoss.top&port=8443&secret=ee8ab1ff434c50ad53b030ad2a2eea7226786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=iron.hollowfern.sbs&port=8443&secret=ee061d679899db3826a766f508ce5a0f2b786170692e6f7a6f6e2e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=5.222.248.159&port=8443&secret=dd104462821249bd7ac5191
 https://t.me/proxy?server=135-181-87-74.xip.pianodarya.ir&port=443&secret=eef31076429f838b0ed70c872eb8934b1b646967696b616c612e636f6d
 https://t.me/proxy?server=85.133.224.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=84.247.183.97&port=8888&secret=70b0f5304cb7ddb9560f6ad6bc6f80ac
-https://t.me/proxy?server=62.60.184.167&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.75.160&port=57497&secret=2db729f057f7c95491929d1a29b9134b
-https://t.me/proxy?server=195.201.193.75&port=4455&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=195.10.227.48&port=443&secret=5ec23bf5a3e0af6002eedf02a9577237
-https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
