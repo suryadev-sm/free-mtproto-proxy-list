@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=olamo.rafkado-co.cyou&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk
+https://t.me/proxy?server=91.107.191.94&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
+https://t.me/proxy?server=5.222.154.74&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=bay.ostrelcraft.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a16261792e6f737472656c63726166742e636f6d
+https://t.me/proxy?server=pineridge.paperteapot.com&port=8443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e6572696467652e7061706572746561706f742e636f6d
 https://t.me/proxy?server=62.60.184.205&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=open.lanternmoss.top&port=8443&secret=eee398b1d92f920468b131b202887ad90d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=breeze.hollowfern.sbs&port=8443&secret=eeb99f844e8c7460339a29b8211fac07d2786170692e6f7a6f6e2e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=Ariobarzanes.ir.igakwvwa.info.&port=7443&secret=eeNEgY
 https://t.me/proxy?server=amper.road-digger.info.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk%3D
 https://t.me/proxy?server=62.60.184.233&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=valley.lanternmoss.top&port=8443&secret=eecd1983f76b683cc38a0850b24d63c75e786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=star.velvetoak.work&port=8443&secret=ee1b411f451be0deed0762666093a267f3786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=profil.awexai.ir&port=8442&secret=ee0127afa569e8db5d9b652ade0f4023657777772e62696e672e636f6d
-https://t.me/proxy?server=95.216.141.178&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=89.167.77.37&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=65.108.250.194&port=8443&secret=dd104462821249bd7ac519130220c25d09
