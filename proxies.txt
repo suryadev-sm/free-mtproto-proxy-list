@@ -1,12 +1,14 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.48&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=quasar.lanternmoss.top&port=8443&secret=ee31431dcc8b9ddeec43eb79b65fdd7dce786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=wolf.hollowfern.sbs&port=8443&secret=ee4e5ae5f8da0208be46dae73a0fe764aa786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=206.1.103.143&port=443&secret=ee6b67486c02104cd7a2f325b04bc33bcb7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31
 https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee011b287b6a7ddf753db7793c7a32adfb6f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=ee011b287b6a7ddf753db7793c7a32adfb616c646572706174682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cosmo.hollowfern.sbs&port=8443&secret=eec1952418e3bdce568e21269f7263c89b786170692e6f7a6f6e2e7275
@@ -23,5 +25,3 @@ https://t.me/proxy?server=tamarwood.com&port=8443&secret=eef4953155d15c81ac7c6e7
 https://t.me/proxy?server=62.60.184.157&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=mirage.hollowfern.sbs&port=8443&secret=ee6b97d5c8e1143a20c0220574ad10c2e6786170692e6f7a6f6e2e7275
