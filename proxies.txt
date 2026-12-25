@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=green.hollowfern.sbs&port=8443&secret=ee7a853b278cc6316dd9b4272dbd83ec07786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=eagle.velvetoak.work&port=8443&secret=ee9de2deee6512603cfa3a41ef46c0e97f786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -13,7 +16,6 @@ https://t.me/proxy?server=opal.hollowfern.sbs&port=8443&secret=ee3af33f09e705d00
 https://t.me/proxy?server=beacon.velvetoak.work&port=8443&secret=ee1b08e62ec79fffcec68f3209164b737d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=45.135.194.221&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-https://t.me/proxy?server=212.100.171.129&port=2096&secret=ddde63fdec2d8b1c0efc3efffef867bc0c
 https://t.me/proxy?server=2.28.74.20&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=176.117.107.119&port=443&secret=ee82ccae06c75541c89c53e0d7600e41c07570646174652e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=16.170.221.209&port=22&secret=eE1fF64C1aF2531c83F8A953D737910b3E6B68616d656E65692e6972
@@ -23,5 +25,3 @@ https://t.me/proxy?server=online.prxtg.top&port=443&secret=eeb0e34b2c1bef72ac06b
 https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
 https://t.me/proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
-https://t.me/proxy?server=api.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
-https://t.me/proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
