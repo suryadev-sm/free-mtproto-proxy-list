@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=quasar.lanternmoss.top&port=8443&secret=ee31431dcc8b9ddeec43eb79b65fdd7dce786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=wolf.hollowfern.sbs&port=8443&secret=ee4e5ae5f8da0208be46dae73a0fe764aa786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=206.1.103.143&port=443&secret=ee6b67486c02104cd7a2f325b04bc33bcb7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31
+https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee011b287b6a7ddf753db7793c7a32adfb6f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=ee011b287b6a7ddf753db7793c7a32adfb616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cosmo.hollowfern.sbs&port=8443&secret=eec1952418e3bdce568e21269f7263c89b786170692e6f7a6f6e2e7275
@@ -17,11 +24,4 @@ https://t.me/proxy?server=62.60.184.157&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
-https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70
 https://t.me/proxy?server=mirage.hollowfern.sbs&port=8443&secret=ee6b97d5c8e1143a20c0220574ad10c2e6786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=mint.lanternmoss.top&port=8443&secret=ee565b72dc9e3aa1acad6678adbf4160e5786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=87.248.129.48&port=8080&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=786.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=00569.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=eea5b5b46ad1bc18ec0eac4ac2b41d28d76865617468706174682e646f726e61766f6c742e636f6d
