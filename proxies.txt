@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=lagoon.lanternmoss.top&port=8443&secret=ee85fc2f2e94009b7ced202e7e4e213d4a786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=cobalt.velvetoak.work&port=8443&secret=ee9319d6a8400019cc704da9a96537d0a1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
+https://t.me/proxy?server=Cafe.orchardloaf.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee596d69737472696467652e76616c656e6361726f6173742e636f6d
+https://t.me/proxy?server=stUdio.harborkiln.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee5962617972696467652e76616c656e6361726f6173742e636f6d
 https://t.me/proxy?server=85.133.219.37&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.47&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=layer.lanternmoss.top&port=8443&secret=eee9609a4d69b4366350512f22c349cd56786170692e6f7a6f6e2e7275
@@ -19,9 +25,3 @@ https://t.me/proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a
 https://t.me/proxy?server=bistoo.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=65.108.241.50&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=5.222.218.1&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=37.49.227.53&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=194.77.220.194&port=2096&secret=dd7350ba5ede52b6e753f04ed863cc26e3
-https://t.me/proxy?server=116.203.30.103&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-https://t.me/proxy?server=olamo.rafkado-co.cyou&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk
