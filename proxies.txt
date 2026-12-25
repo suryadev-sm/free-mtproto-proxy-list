@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=arash-kamangir.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=Ariobarzanes.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=falcon.velvetoak.work&port=8443&secret=ee8ce44822a55c4223b470a20d02f039d2786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=orbit2.lanternmoss.top&port=8443&secret=ee75e4121a6e924021e299b009a9fa16f9786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
@@ -23,5 +25,3 @@ https://t.me/proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=volt.velvetoak.work&port=8443&secret=ee25a1013cd6b3e18dd727c0f5014cae3c786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=onyx.lanternmoss.top&port=8443&secret=ee704c9352bad79b00f1e0677722777156786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=62.60.184.224&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
