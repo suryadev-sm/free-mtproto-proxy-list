@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ruby.lanternmoss.top&port=8443&secret=ee8d4357cbca83ea3aa4f6af21da693448786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=pixel.hollowfern.sbs&port=8443&secret=eebdca2ca78d0ac0970136c036ca187fd6786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=cakes.cedarbakes.com&port=8443&secret=eee27cc73b40e9b84ce04d86e61cd6dfb56f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=tables.tamarwood.com&port=8443&secret=eee27cc73b40e9b84ce04d86e61cd6dfb5616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=79.137.197.203&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -20,8 +25,3 @@ https://t.me/proxy?server=162.55.191.224&port=8443&secret=dd104462821249bd7ac519
 https://t.me/proxy?server=cedarbAKes.com&port=8443&secret=eebd3a46a0ceff4894e2a14c9b28743dbd6f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=tamaRwood.com&port=8443&secret=eebd3a46a0ceff4894e2a14c9b28743dbd616c646572706174682e6272656e6b746563682e636f6d
 https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=ordERs.cedarbakes.com&port=8443&secret=ee043f83af69788e6f32fbfc6b678b86de6f616b2e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=cataLog.tamarwood.com&port=8443&secret=ee043f83af69788e6f32fbfc6b678b86de616c646572706174682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=BreAd.orchardloaf.com&port=8443&secret=eef50bcd871b08afe3a84c40f1c66492cf6d69737472696467652e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=galleRY.harborkiln.com&port=8443&secret=eef50bcd871b08afe3a84c40f1c66492cf62617972696467652e76616c656e6361726f6173742e636f6d
-https://t.me/proxy?server=108.130.22.147&port=23&secret=DDEED0E0E0DE0DE00e000e00e0ee0e0e02
