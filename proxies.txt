@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=noble.velvetoak.work&port=8443&secret=eef50c455f4d9d60ff50889cc08a904459786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=service.hollowfern.sbs&port=8443&secret=ee88520a4798e086857d87fd444d0b4ab4786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -20,8 +25,3 @@ https://t.me/proxy?server=kestrel.lanternmoss.top&port=8443&secret=ee08f75cd75de
 https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=ee30cf18da9122e68f7a2c44d8fe1bd46f6865617468706174682e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=orchard.quincebarn.com&port=8443&secret=ee30cf18da9122e68f7a2c44d8fe1bd46f72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70
-https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
-https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
-https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=sky.velvetoak.work&port=8443&secret=eec9d5707e2d4e4ac813375b3df1266813786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=rain.hollowfern.sbs&port=8443&secret=eeb708c37805a01f1eee12075a3a06abe7786170692e6f7a6f6e2e7275
