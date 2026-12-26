@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=storm.velvetoak.work&port=8443&secret=ee811f417ea5495a610f0bf6a4139bae4a786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=topaz.hollowfern.sbs&port=8443&secret=eeebd6703d1bd4f9804f5635b25cf802e1786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=45.65.8.87&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+https://t.me/proxy?server=176.117.107.98&port=443&secret=ee12182379f46d4de48b2c627258e18e1f7570646174652e6d6963726f736f66742e636f6d
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 https://t.me/proxy?server=nova.hollowfern.sbs&port=8443&secret=ee1b20077b7c6cd5cf9d954e549abc1507786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=lotus.lanternmoss.top&port=8443&secret=ee1e423b42faed6b5717aac3520484e6b9786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=tables.tamarwood.com&port=8443&secret=ee0db996d8845dc90aa36ac51212b3bace616c646572706174682e6272656e6b746563682e636f6d
@@ -20,8 +25,3 @@ https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 https://t.me/proxy?server=88.99.188.5&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=78.47.246.253&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=46.224.219.182&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=s1.qrlink.my&port=443&secret=ee58c32eaf5c17d101679c31b3d3dbb5997777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=beest-sellerst.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-https://t.me/proxy?server=85.133.224.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
