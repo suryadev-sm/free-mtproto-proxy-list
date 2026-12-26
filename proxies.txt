@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.190&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.191&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=178.105.218.155&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=94.184.39.146&port=8880&secret=R2wuVzwgR7SM8D0GqXvLig
 https://t.me/proxy?server=ultra.velvetoak.work&port=8443&secret=ee8f2e46db5c058508697023181408edfe786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=horizon.lanternmoss.top&port=8443&secret=eee40372fda5f3fc2a6db7467d8137e374786170692e6f7a6f6e2e7275
@@ -19,9 +25,3 @@ https://t.me/proxy?server=85.133.219.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.141&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=main.lanternmoss.top&port=8443&secret=ee0d0e1a1ade866235cf8dea2a1e83708e786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=zephyr.velvetoak.work&port=8443&secret=ee219dc1aaf0a73a3838af26cd2f6245ee786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=jaMS.quincebarn.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d
-https://t.me/proxy?server=pastRY.lanternloaf.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c36865617468706174682e646f726e61766f6c742e636f6d
-https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
-https://t.me/proxy?server=orca.velvetoak.work&port=8443&secret=ee5b7d8506708660cf5e4bd70d0ccc91d2786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=garnet.hollowfern.sbs&port=8443&secret=eea0ff0ea774477bc344bd600702f4aea9786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=buns.lanternloaf.com&port=8443&secret=eeed47998307d0b3589b768b4ffe92dbe16865617468706174682e646f726e61766f6c742e636f6d
