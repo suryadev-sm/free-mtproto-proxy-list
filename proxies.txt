@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=orbit1.lanternmoss.top&port=8443&secret=eef205bb83cff0bb2118a3ab5b8fc30bc0786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=astra.hollowfern.sbs&port=8443&secret=eee3db4374cfa00ac0797ba04db0e6ffad786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=89.167.121.119&port=2096&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=49.12.218.62&port=8443&secret=3480844ce30411360e50000000000000
+https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee80f03093cb42e410fd7363e500f3fc596f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=ee80f03093cb42e410fd7363e500f3fc59616c646572706174682e6272656e6b746563682e636f6d
 https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=quiet.hollowfern.sbs&port=8443&secret=eee77e34351874e2ae1564b13852552155786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=kestrel.lanternmoss.top&port=8443&secret=ee08f75cd75def43c04382460a934e21a6786170692e6f7a6f6e2e7275
@@ -19,9 +25,3 @@ https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCI
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
 https://t.me/proxy?server=storm.velvetoak.work&port=8443&secret=ee811f417ea5495a610f0bf6a4139bae4a786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=topaz.hollowfern.sbs&port=8443&secret=eeebd6703d1bd4f9804f5635b25cf802e1786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=45.65.8.87&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-https://t.me/proxy?server=176.117.107.98&port=443&secret=ee12182379f46d4de48b2c627258e18e1f7570646174652e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
-https://t.me/proxy?server=nova.hollowfern.sbs&port=8443&secret=ee1b20077b7c6cd5cf9d954e549abc1507786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=lotus.lanternmoss.top&port=8443&secret=ee1e423b42faed6b5717aac3520484e6b9786170692e6f7a6f6e2e7275
