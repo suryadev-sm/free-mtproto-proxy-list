@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=sky.velvetoak.work&port=8443&secret=eec9d5707e2d4e4ac813375b3df1266813786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rain.hollowfern.sbs&port=8443&secret=eeb708c37805a01f1eee12075a3a06abe7786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cedarbakes.com&port=8443&secret=ee3afc4fd0f1071167cb339614028088646f616b2e74617276656e6c6f6769632e636f6d
@@ -8,6 +9,7 @@ https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442
 https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
 https://t.me/proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
 https://t.me/proxy?server=storm.velvetoak.work&port=8443&secret=ee811f417ea5495a610f0bf6a4139bae4a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=topaz.hollowfern.sbs&port=8443&secret=eeebd6703d1bd4f9804f5635b25cf802e1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=45.65.8.87&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
@@ -23,5 +25,3 @@ https://t.me/proxy?server=karma.velvetoak.work&port=8443&secret=eee36adac98fa6d0
 https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
 https://t.me/proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
 https://t.me/proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=noble.lanternmoss.top&port=8443&secret=ee42e8956cf35b556539d7b6cd700dceb2786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=anchor.velvetoak.work&port=8443&secret=ee1240edc9b6d8d2fdc74ba265b1a3572b786170692e6f7a6f6e2e7275
