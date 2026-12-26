@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=88.99.188.5&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=78.47.246.253&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=46.224.219.182&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=s1.qrlink.my&port=443&secret=ee58c32eaf5c17d101679c31b3d3dbb5997777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=beest-sellerst.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=85.133.224.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -22,6 +25,3 @@ https://t.me/proxy?server=amper.road-digger.info.&port=443&secret=3YnjRIGHSb16wS
 https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.233&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=lumen.hollowfern.sbs&port=8443&secret=ee099d88f6fcac4f79971738a99b8e802d786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=online.lanternmoss.top&port=8443&secret=eedb032c82e06131572d38ccd7c0fd7efe786170692e6f7a6f6e2e7275
