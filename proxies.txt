@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
+https://t.me/proxy?server=62.60.184.105&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.106&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.107&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.95&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.164&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=tiger.hollowfern.sbs&port=8443&secret=eee1665f1e6072f5e9b9471e2f966ed279786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=ion.velvetoak.work&port=8443&secret=ee39b02b17154fb63d766692b4c025153e786170692e6f7a6f6e2e7275
@@ -19,9 +25,3 @@ https://t.me/proxy?server=polar.lanternmoss.top&port=8443&secret=ee66209693c3192
 https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c
 https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
 https://t.me/proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664
-https://t.me/proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=62.60.184.161&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.162&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.163&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=raven.hollowfern.sbs&port=8443&secret=ee6dac28f8c09f7ebc43e708819dc3ae98786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=opal.lanternmoss.top&port=8443&secret=ee3e175e0503b04fc22a65e6b6b60d5d9c786170692e6f7a6f6e2e7275
