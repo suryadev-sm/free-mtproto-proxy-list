@@ -1,5 +1,10 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=176.117.107.241&port=8880&secret=ee3d842fa0fece0791e17b8b1846f2f0a26e3234312e7361666573656c6c65722e6972
+https://t.me/proxy?server=109.122.250.82&port=37346&secret=eeb8ccae0a9e941306dbc2ba7df9c77db47777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=roast.clovermug.com&port=8443&secret=eecce7d7fd1eccb163b0921eb105e4a93d70696e652e636f7276656c6c616e652e636f6d
+https://t.me/proxy?server=pots.hazelcrock.com&port=8443&secret=eecce7d7fd1eccb163b0921eb105e4a93d6f616b2e636f7276656c6c616e652e636f6d
 https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=signal.lanternmoss.top&port=8443&secret=eecc40fff678c0da67cf7d4d1fe9baf59a786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=lagoon.velvetoak.work&port=8443&secret=eebb9f7245cd6877bab1c80fbcb4ec13a0786170692e6f7a6f6e2e7275
@@ -20,8 +25,3 @@ https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e8
 https://t.me/proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=arrow.hollowfern.sbs&port=8443&secret=ee47ac838e865782efcb762298f82f38fa786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=meteor.velvetoak.work&port=8443&secret=ee79bb85ccf314a2ae99d362e84ed3104a786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=5.222.253.145&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=176.117.107.6&port=443&secret=ee40f9bc89e06f43e49648e33c42b44d09707970692e6f7267
-https://t.me/proxy?server=135.181.89.244&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
