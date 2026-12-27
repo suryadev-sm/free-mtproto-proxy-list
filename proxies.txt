@@ -8,7 +8,6 @@ https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8
 https://t.me/proxy?server=85.133.219.112&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=lynx.hollowfern.sbs&port=8443&secret=eeb4f6bc30c371fad3106153386a2eed97786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=nimbus.lanternmoss.top&port=8443&secret=eeec569fca8169b57457c573b55bbaa8ec786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=saturn.hollowfern.sbs&port=8443&secret=ee75612f386df9c9f4d8b83c2a04bf7ea6786170692e6f7a6f6e2e7275
@@ -25,3 +24,4 @@ https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3
 https://t.me/proxy?server=172.239.145.243&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=172.239.145.141&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=13.185.248.229&port=443&secret=ee9bf4fe22936db893f6a13b4fbc827d4a73746f726167652e676f6f676c65617069732e636f6d
+https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
