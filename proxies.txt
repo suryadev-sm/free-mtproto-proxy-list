@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=lynx.hollowfern.sbs&port=8443&secret=eeb4f6bc30c371fad3106153386a2eed97786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=nimbus.lanternmoss.top&port=8443&secret=eeec569fca8169b57457c573b55bbaa8ec786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=saturn.hollowfern.sbs&port=8443&secret=ee75612f386df9c9f4d8b83c2a04bf7ea6786170692e6f7a6f6e2e7275
@@ -11,7 +13,6 @@ https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.co.uk&port=443&secret=ee
 https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
-https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 https://t.me/proxy?server=ir.l0vi.info&port=443&secret=7oMClzQLLBZruPsHQt5bzRBpci5sMHZpLmluZm8
 https://t.me/proxy?server=172.239.145.243&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -22,6 +23,4 @@ https://t.me/proxy?server=95.135.125.218&port=8880&secret=eebb9eecc2a8ff90ac0428
 https://t.me/proxy?server=62.60.190.18&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.190.17&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=157.180.32.102&port=8880&secret=ee4c7313b5b0e82e331ea8211c2744070b31313073306530653030653065306530773077307730773065307730773030653077307730303030306530653065302e6972
-https://t.me/proxy?server=bakes.brambleoven.com&port=8443&secret=eeca397e31ce6913da4d2f8a2476c88eba70696e6572696467652e7061706572746561706f742e636f6d
 https://t.me/proxy?server=kitchen.thymeladle.com&port=8443&secret=eeca397e31ce6913da4d2f8a2476c88eba61736862726f6f6b2e7061706572746561706f742e636f6d
-https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70
