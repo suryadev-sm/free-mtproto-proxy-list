@@ -9,7 +9,6 @@ https://t.me/proxy?server=95.135.125.218&port=8880&secret=eebb9eecc2a8ff90ac0428
 https://t.me/proxy?server=62.60.190.18&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.190.17&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=157.180.32.102&port=8880&secret=ee4c7313b5b0e82e331ea8211c2744070b31313073306530653030653065306530773077307730773065307730773030653077307730303030306530653065302e6972
-https://t.me/proxy?server=13.140.95.93&port=8080&secret=eeb6e91d4a8c2f7053e1a9c6d84f3b20757777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=bakes.brambleoven.com&port=8443&secret=eeca397e31ce6913da4d2f8a2476c88eba70696e6572696467652e7061706572746561706f742e636f6d
 https://t.me/proxy?server=kitchen.thymeladle.com&port=8443&secret=eeca397e31ce6913da4d2f8a2476c88eba61736862726f6f6b2e7061706572746561706f742e636f6d
 https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70
@@ -25,3 +24,4 @@ https://t.me/proxy?server=velvet.velvetoak.work&port=8443&secret=eee269911715c9e
 https://t.me/proxy?server=nine.hollowfern.sbs&port=8443&secret=ee34fc0a2b54d93b1e88de37d5a16a6d31786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 https://t.me/proxy?server=meNu.cedarbakes.com&port=8443&secret=ee5a456b6f1e0fe215d03fe8e5309b348d6f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=Tables.tamarwood.com&port=8443&secret=ee5a456b6f1e0fe215d03fe8e5309b348d616c646572706174682e6272656e6b746563682e636f6d
