@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=live.lanternmoss.top&port=8443&secret=ee5aee87b91e709d034aed48cc4e7128ce786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=shield3.velvetoak.work&port=8443&secret=eec95ef2f2193afa5ec0abe73fb7e3ec3c786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=185.179.153.233&port=443&secret=dd03ea6d8c279e81b5a1bcb44efb46332b
@@ -13,6 +15,7 @@ https://t.me/proxy?server=catalOg.tamarwood.com&port=8443&secret=ee57a44892b9e8b
 https://t.me/proxy?server=MeNu.cedarbakes.com&port=8443&secret=ee57a44892b9e8b3f0b1d9b39fadc78ea96f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
+https://t.me/proxy?server=zhobin.road-digger.info.&port=6600&secret=3YnjRIGHSb16wSEzAiDCXQk%3D
 https://t.me/proxy?server=apex.velvetoak.work&port=8443&secret=eed0459ed90b04cfef2efc26ed76102755786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=fastnet.lanternmoss.top&port=8443&secret=ee6323c92ca880d08e5ed6e3aadfb73260786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.194.41&port=2020&secret=dd1603010200010001fc030386e24c3add
@@ -22,6 +25,3 @@ https://t.me/proxy?server=62.60.190.14&port=2020&secret=dd1603010200010001fc0303
 https://t.me/proxy?server=62.60.184.191&port=2053&secret=79e344818749bd7ac519130220c25d09
 https://t.me/proxy?server=62.238.74.219&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.243.11&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=hazelcrock.com&port=8443&secret=eecd905a55bd31384a0b3879bb99f3ff126f616b2e636f7276656c6c616e652e636f6d
-https://t.me/proxy?server=clovermug.com&port=8443&secret=eecd905a55bd31384a0b3879bb99f3ff1270696e652e636f7276656c6c616e652e636f6d
-https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
