@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 28 Dec 2026, 17:40 UTC | **Working now:** 25
+**Last update:** 28 Dec 2026, 18:10 UTC | **Working now:** 24
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -41,8 +41,7 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 21 | `62.60.184.104` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.104&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 22 | `vista.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=vista.velvetoak.work&port=8443&secret=ee65b68f63652bf330c4fa13ac0aad7af0786170692e6f7a6f6e2e7275) |
 | 23 | `jasper.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=jasper.lanternmoss.top&port=8443&secret=ee899032aa75159cc1d735f15e7a0e3a6e786170692e6f7a6f6e2e7275) |
-| 24 | `laNternloaf.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=laNternloaf.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d) |
-| 25 | `quincebArn.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=quincebArn.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d) |
+| 24 | `quincebArn.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=quincebArn.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d) |
 
 ## How to use
 
