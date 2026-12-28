@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70
 https://t.me/proxy?server=91.107.176.112&port=8443&secret=eefc9c32a254f51a4ec6d717437ed3c7af7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=5.222.247.234&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.242.214&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -23,5 +25,3 @@ https://t.me/proxy?server=signal.lanternmoss.top&port=8443&secret=eecc40fff678c0
 https://t.me/proxy?server=lagoon.velvetoak.work&port=8443&secret=eebb9f7245cd6877bab1c80fbcb4ec13a0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
 https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09
