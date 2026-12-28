@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.104&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=vista.velvetoak.work&port=8443&secret=ee65b68f63652bf330c4fa13ac0aad7af0786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=jasper.lanternmoss.top&port=8443&secret=ee899032aa75159cc1d735f15e7a0e3a6e786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=laNternloaf.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d
+https://t.me/proxy?server=quincebArn.com&port=8443&secret=ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d
+https://t.me/proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
+https://t.me/proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664
 https://t.me/proxy?server=87.248.144.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=Harry-Butter.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
 https://t.me/proxy?server=opal.velvetoak.work&port=8443&secret=eef99c23e3353ff9d0414e0f5cefe86d1c786170692e6f7a6f6e2e7275
@@ -18,10 +25,3 @@ https://t.me/proxy?server=62.60.190.30&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.222.169.30&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.175.232.77&port=443&secret=eedfe457cc357ec568fa0ef1721c06d1947777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=176.117.107.235&port=444&secret=ee9b5cb3420d7b633056dc985ed41ba2c97777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=online.prxtg.top&port=443&secret=eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70
-https://t.me/proxy?server=jasper.hollowfern.sbs&port=8443&secret=eef4378810bc02930eaebd4afe006d3f95786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=lotus.velvetoak.work&port=8443&secret=eebab032d37c0fdd1ea13eb87a843269cf786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374
