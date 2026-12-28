@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=Sorena.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=swift.lanternmoss.top&port=8443&secret=ee199ce967a34b8da5694614de3b1ab1df786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=beacon.hollowfern.sbs&port=8443&secret=ee6690a6a7bef52762263196cd6edaba59786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=pastry.lanternloaf.com&port=8443&secret=eef1009b1b4f4d08af9634431060e80e2e6865617468706174682e646f726e61766f6c742e636f6d
@@ -24,4 +25,3 @@ https://t.me/proxy?server=ridge.hollowfern.sbs&port=8443&secret=ee3382afa227b91d
 https://t.me/proxy?server=granite.velvetoak.work&port=8443&secret=ee9db59f5b1afdf9ec5084cb23fae4d104786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=jams.quincebarn.com&port=8443&secret=ee0e34c2581e2ce629f091dd6f00ecadad72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=buns.lanternloaf.com&port=8443&secret=ee0e34c2581e2ce629f091dd6f00ecadad6865617468706174682e646f726e61766f6c742e636f6d
-https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
