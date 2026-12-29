@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 29 Dec 2026, 03:10 UTC | **Working now:** 25
+**Last update:** 29 Dec 2026, 03:40 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -30,19 +30,19 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 10 | `7topmusicals.ir` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=7topmusicals.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
 | 11 | `5.222.249.174` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.249.174&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 | 12 | `5.222.245.198` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.245.198&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 13 | `168.222.43.57` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=168.222.43.57&port=443&secret=ddd24234d9be4629b8654bc24ce109973e) |
-| 14 | `87.248.144.90` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.90&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 15 | `87.248.144.88` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.88&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 16 | `85.133.194.242` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.194.242&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 17 | `46.8.68.195` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=46.8.68.195&port=443&secret=ee38ab2c02515f53826e5394f6f3b7f7207777772e636c6f7564666c6172652e636f6d) |
-| 18 | `201.8.71.221` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=201.8.71.221&port=443&secret=dd045adfaa278192dc39f8782b9fa17dd5) |
-| 19 | `178.105.221.129` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 20 | `138.199.220.230` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 21 | `cedarbakes.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=cedarbakes.com&port=8443&secret=ee5f1d2281e81d1adfc20be928957c132d6f616b2e74617276656e6c6f6769632e636f6d) |
-| 22 | `tamarwood.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=tamarwood.com&port=8443&secret=ee5f1d2281e81d1adfc20be928957c132d616c646572706174682e6272656e6b746563682e636f6d) |
-| 23 | `top.fastprx.top` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275) |
-| 24 | `85.133.219.219` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 25 | `62.60.223.80` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 13 | `87.248.144.90` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.90&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 14 | `87.248.144.88` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=87.248.144.88&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 15 | `85.133.194.242` | 8880 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.194.242&port=8880&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 16 | `46.8.68.195` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=46.8.68.195&port=443&secret=ee38ab2c02515f53826e5394f6f3b7f7207777772e636c6f7564666c6172652e636f6d) |
+| 17 | `201.8.71.221` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=201.8.71.221&port=443&secret=dd045adfaa278192dc39f8782b9fa17dd5) |
+| 18 | `178.105.221.129` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 19 | `138.199.220.230` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
+| 20 | `cedarbakes.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=cedarbakes.com&port=8443&secret=ee5f1d2281e81d1adfc20be928957c132d6f616b2e74617276656e6c6f6769632e636f6d) |
+| 21 | `tamarwood.com` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=tamarwood.com&port=8443&secret=ee5f1d2281e81d1adfc20be928957c132d616c646572706174682e6272656e6b746563682e636f6d) |
+| 22 | `top.fastprx.top` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275) |
+| 23 | `85.133.219.219` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 24 | `62.60.223.80` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 25 | `live.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=live.lanternmoss.top&port=8443&secret=ee5aee87b91e709d034aed48cc4e7128ce786170692e6f7a6f6e2e7275) |
 
 ## How to use
 

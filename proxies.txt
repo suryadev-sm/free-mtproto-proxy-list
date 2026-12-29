@@ -12,7 +12,6 @@ https://t.me/proxy?server=82.22.41.122&port=8443&secret=ee78d9a1f74ce9171556c621
 https://t.me/proxy?server=7topmusicals.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=5.222.249.174&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.245.198&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=168.222.43.57&port=443&secret=ddd24234d9be4629b8654bc24ce109973e
 https://t.me/proxy?server=87.248.144.90&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.88&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.194.242&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
@@ -25,3 +24,4 @@ https://t.me/proxy?server=tamarwood.com&port=8443&secret=ee5f1d2281e81d1adfc20be
 https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=live.lanternmoss.top&port=8443&secret=ee5aee87b91e709d034aed48cc4e7128ce786170692e6f7a6f6e2e7275
