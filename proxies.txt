@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee15eab0e3205810017636df59097963266f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=tables.tamarwood.com&port=8443&secret=ee15eab0e3205810017636df5909796326616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
+https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c
+https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
 https://t.me/proxy?server=62.60.184.19&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=51.21.194.92&port=443&secret=dd7b7adc2b58a6fc76a4496e60592d376a
 https://t.me/proxy?server=5.222.254.35&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -19,9 +25,3 @@ https://t.me/proxy?server=46.8.68.195&port=443&secret=ee38ab2c02515f53826e5394f6
 https://t.me/proxy?server=201.8.71.221&port=443&secret=dd045adfaa278192dc39f8782b9fa17dd5
 https://t.me/proxy?server=178.105.221.129&port=8443&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=138.199.220.230&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=cedarbakes.com&port=8443&secret=ee5f1d2281e81d1adfc20be928957c132d6f616b2e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=tamarwood.com&port=8443&secret=ee5f1d2281e81d1adfc20be928957c132d616c646572706174682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=live.lanternmoss.top&port=8443&secret=ee5aee87b91e709d034aed48cc4e7128ce786170692e6f7a6f6e2e7275
