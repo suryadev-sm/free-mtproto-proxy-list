@@ -4,9 +4,8 @@ https://t.me/proxy?server=aurora.velvetoak.work&port=8443&secret=ee2ebb337fe0213
 https://t.me/proxy?server=pearl.lanternmoss.top&port=8443&secret=eeae5ab45be1bccbba85eec21085b2fd20786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 https://t.me/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+https://t.me/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=62.60.184.145&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cirrus.hollowfern.sbs&port=8443&secret=ee1be3bff9ef860cff0d420e9e0c3abb88786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=citrus.velvetoak.work&port=8443&secret=ee80900736c157ea772517074dd8eac1d1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=91.234.147.45&port=2020&secret=00000000000000000000000000000000
@@ -25,3 +24,4 @@ https://t.me/proxy?server=62.60.184.121&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=fast1.lanternmoss.top&port=8443&secret=eebd63d9c7b06b9d506e47109187c7e936786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=service.hollowfern.sbs&port=8443&secret=ee73e7dbb3f2f846f567e24bee244c0f10786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=62.60.184.109&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
