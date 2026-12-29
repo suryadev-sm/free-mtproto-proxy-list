@@ -11,7 +11,6 @@ https://t.me/proxy?server=62.83.102.197&port=2053&secret=8e21d855ee0468e836c9938
 https://t.me/proxy?server=5.222.254.74&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=185.190.53.249&port=2053&secret=ee7c4e91a2f8d6305b1e9a47c2d5f0836b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c
-https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=ee15eab0e3205810017636df59097963266f616b2e74617276656e6c6f6769632e636f6d
@@ -25,3 +24,4 @@ https://t.me/proxy?server=51.21.194.92&port=443&secret=dd7b7adc2b58a6fc76a4496e6
 https://t.me/proxy?server=5.222.254.35&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.243.42&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=176.117.107.62&port=443&secret=eee730d14a745626419b260a2d2fea2a847777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=176.117.107.182&port=8443&secret=ee1453174884bf681cb9d8306e6ce097057777772e636c6f7564666c6172652e636f6d
