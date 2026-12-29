@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=pulse3.lanternmoss.top&port=8443&secret=ee08c2dee639e6e515c8134703694e7ca1786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=swift.velvetoak.work&port=8443&secret=ee8e5533d984ca2ffa568ec9e789632104786170692e6f7a6f6e2e7275
@@ -11,6 +14,7 @@ https://t.me/proxy?server=aurora.velvetoak.work&port=8443&secret=ee2ebb337fe0213
 https://t.me/proxy?server=pearl.lanternmoss.top&port=8443&secret=eeae5ab45be1bccbba85eec21085b2fd20786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 https://t.me/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+https://t.me/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=62.60.184.145&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
@@ -21,7 +25,3 @@ https://t.me/proxy?server=5.222.155.42&port=8443&secret=dd104462821249bd7ac51913
 https://t.me/proxy?server=116.203.85.206&port=8443&secret=104462821249bd7ac519130220c8dd09
 https://t.me/proxy?server=116.203.56.24&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343
-https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343
-https://t.me/proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=Strait-of-Hormuz.ir.bcsadwtgd.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
