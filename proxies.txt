@@ -1,5 +1,13 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.95&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.118&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.121&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=fast1.lanternmoss.top&port=8443&secret=eebd63d9c7b06b9d506e47109187c7e936786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=service.hollowfern.sbs&port=8443&secret=ee73e7dbb3f2f846f567e24bee244c0f10786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.109&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=delta.velvetoak.work&port=8443&secret=ee6d03242b354ea859ad6ad97a0771d2bc786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=orbit.hollowfern.sbs&port=8443&secret=ee210e812c62beaba8886a0e7042c435ce786170692e6f7a6f6e2e7275
@@ -17,11 +25,3 @@ https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIM
 https://t.me/proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.157&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=prism.lanternmoss.top&port=8443&secret=ee5b36956e3ccffeeeaa96221d89a0fa0b786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=stone.hollowfern.sbs&port=8443&secret=ee5930e8477f2227bbffb811456569caa1786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=38.17.67.90&port=443&secret=ee8a69d7cdce369458cfaa0134fa1f2c727777772e636c6f7564666c6172652e636f6d
-https://t.me/proxy?server=116.203.52.75&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=116.203.34.169&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-https://t.me/proxy?server=194.120.230.40&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
