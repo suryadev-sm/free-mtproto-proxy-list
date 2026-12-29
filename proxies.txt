@@ -4,7 +4,6 @@ https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae18
 https://t.me/proxy?server=95.182.81.142&port=443&secret=ee0188dd521a7f214c26dc0a4cac7a993b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=5.222.196.188&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=13.140.91.251&port=443&secret=dd09ae92aca0ae74fec102e10332a3e308
 https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
 https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
 https://t.me/proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -25,3 +24,4 @@ https://t.me/proxy?server=85.133.219.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.108&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=phoenix.hollowfern.sbs&port=8443&secret=eed2c4bb9737c062df7d87c1450a1bee27786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=bolt.velvetoak.work&port=8443&secret=ee214011ba04108a7b1836df3a5e918b3b786170692e6f7a6f6e2e7275
