@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 29 Dec 2026, 12:40 UTC | **Working now:** 25
+**Last update:** 29 Dec 2026, 13:10 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -37,12 +37,12 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 17 | `62.60.184.157` | 2053 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.184.157&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
 | 18 | `prism.lanternmoss.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=prism.lanternmoss.top&port=8443&secret=ee5b36956e3ccffeeeaa96221d89a0fa0b786170692e6f7a6f6e2e7275) |
 | 19 | `stone.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=stone.hollowfern.sbs&port=8443&secret=ee5930e8477f2227bbffb811456569caa1786170692e6f7a6f6e2e7275) |
-| 20 | `95.135.125.221` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=95.135.125.221&port=443&secret=eeb29543a0af6c4cc981d06b05608e25627777772e636c6f7564666c6172652e636f6d) |
-| 21 | `38.17.67.90` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=38.17.67.90&port=443&secret=ee8a69d7cdce369458cfaa0134fa1f2c727777772e636c6f7564666c6172652e636f6d) |
-| 22 | `116.203.52.75` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.52.75&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 23 | `116.203.34.169` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.34.169&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 24 | `194.120.230.26` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
-| 25 | `176.65.135.69` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
+| 20 | `38.17.67.90` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=38.17.67.90&port=443&secret=ee8a69d7cdce369458cfaa0134fa1f2c727777772e636c6f7564666c6172652e636f6d) |
+| 21 | `116.203.52.75` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.52.75&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 22 | `116.203.34.169` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=116.203.34.169&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
+| 23 | `194.120.230.26` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
+| 24 | `176.65.135.69` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
+| 25 | `194.120.230.40` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=194.120.230.40&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0) |
 
 ## How to use
 
