@@ -2,7 +2,7 @@
 
 Free, working MTProto proxies for Telegram. Every proxy here is checked automatically and the list is refreshed every 30 minutes.
 
-**Last update:** 30 Dec 2026, 00:10 UTC | **Working now:** 25
+**Last update:** 30 Dec 2026, 00:40 UTC | **Working now:** 25
 
 - More proxies all day: [Telegram channel @TGProxyMax](https://t.me/TGProxyMax)
 - Submit your own proxy: [@TGProxyMaxBot](https://t.me/TGProxyMaxBot)
@@ -34,15 +34,15 @@ Free, working MTProto proxies for Telegram. Every proxy here is checked automati
 | 14 | `206.71.158.23` | 2096 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd) |
 | 15 | `95.182.81.142` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=95.182.81.142&port=443&secret=ee0188dd521a7f214c26dc0a4cac7a993b7777772e636c6f7564666c6172652e636f6d) |
 | 16 | `5.222.196.188` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=5.222.196.188&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 17 | `213.207.241.25` | 7443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ) |
-| 18 | `13.140.91.251` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=13.140.91.251&port=443&secret=dd09ae92aca0ae74fec102e10332a3e308) |
-| 19 | `valenki.kemerovo.online` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 20 | `k7.prxtg.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70) |
-| 21 | `62.60.223.115` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
-| 22 | `chak-chak.kemerovo.online` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
-| 23 | `kitty.murka.fun` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
-| 24 | `falcon.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=falcon.velvetoak.work&port=8443&secret=eedbb759772605d74288ce840f8e03b268786170692e6f7a6f6e2e7275) |
-| 25 | `maple.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=maple.hollowfern.sbs&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd1786170692e6f7a6f6e2e7275) |
+| 17 | `13.140.91.251` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=13.140.91.251&port=443&secret=dd09ae92aca0ae74fec102e10332a3e308) |
+| 18 | `valenki.kemerovo.online` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 19 | `k7.prxtg.top` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70) |
+| 20 | `62.60.223.115` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ) |
+| 21 | `chak-chak.kemerovo.online` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65) |
+| 22 | `kitty.murka.fun` | 443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) |
+| 23 | `falcon.velvetoak.work` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=falcon.velvetoak.work&port=8443&secret=eedbb759772605d74288ce840f8e03b268786170692e6f7a6f6e2e7275) |
+| 24 | `maple.hollowfern.sbs` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=maple.hollowfern.sbs&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd1786170692e6f7a6f6e2e7275) |
+| 25 | `138.199.216.233` | 8443 | [Connect](https://suryadev-sm.github.io/free-mtproto-proxy-list/connect.html?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
 
 ## How to use
 
