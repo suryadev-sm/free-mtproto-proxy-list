@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=menu.cedarbakes.com&port=8443&secret=ee4f4309cc3e14c7deff987c5870e4b9866f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=ee4f4309cc3e14c7deff987c5870e4b986616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
+https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70
 https://t.me/proxy?server=go.rebirthconnect.com&port=443&secret=ee2c4bbeca3fd78c78ba5cd10ffff74c86676f2e72656269727468636f6e6e6563742e636f6d
 https://t.me/proxy?server=91.99.169.183&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.198.251&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -19,9 +23,5 @@ https://t.me/proxy?server=109.107.168.219&port=2087&secret=ee6b62d10199ce74f66ed
 https://t.me/proxy?server=206.71.158.23&port=2096&secret=7e46c440b7ad67520f7ae184478e79cd
 https://t.me/proxy?server=5.222.196.188&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=13.140.91.251&port=443&secret=dd09ae92aca0ae74fec102e10332a3e308
 https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
 https://t.me/proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
-https://t.me/proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
-https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
