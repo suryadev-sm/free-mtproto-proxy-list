@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=mist.lanternmoss.top&port=8443&secret=ee0c4d4840e4ee353e90e5bbd001909d18786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=neon.hollowfern.sbs&port=8443&secret=ee4abe44348ba405ac59448f7f9fe6353c786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343
 https://t.me/proxy?server=85.133.219.116&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=planet.hollowfern.sbs&port=8443&secret=eed4dc13f25dfbee7607af9911980d223f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=opal.lanternmoss.top&port=8443&secret=eed83d8a931d025ab6989e824ef614ce7d786170692e6f7a6f6e2e7275
@@ -22,6 +25,3 @@ https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7
 https://t.me/proxy?server=go.rebirthconnect.com&port=443&secret=ee2c4bbeca3fd78c78ba5cd10ffff74c86676f2e72656269727468636f6e6e6563742e636f6d
 https://t.me/proxy?server=91.99.169.183&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.198.251&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=85.133.219.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.13&port=8880&secret=79e344818749bd7ac519130220c25d09
-https://t.me/proxy?server=85.133.196.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
