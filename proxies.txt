@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=nocloudnew.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=lunar.velvetoak.work&port=8443&secret=eeb1079ab880799fdd99133a69a3a5fd95786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=blue.lanternmoss.top&port=8443&secret=ee162063fc602a74460eea3cb0135cc319786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=22o.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -22,6 +25,3 @@ https://t.me/proxy?server=153.70.231.122&port=8443&secret=eed09fb30e9ba945e3eb27
 https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=5.222.85.156&port=8443&secret=1603010200010001fc030386e24c3add
 https://t.me/proxy?server=tables.tamarwood.com&port=8443&secret=eea38ab189bc34d046a3366d6944009987616c646572706174682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=eea38ab189bc34d046a3366d69440099876f616b2e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
-https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
