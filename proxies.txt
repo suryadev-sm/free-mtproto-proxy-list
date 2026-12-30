@@ -20,8 +20,8 @@ https://t.me/proxy?server=153.70.231.48&port=8443&secret=ee0fde41eb62ad6ce7e55c5
 https://t.me/proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=menu.cedarbakes.com&port=8443&secret=ee4f4309cc3e14c7deff987c5870e4b9866f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=ee4f4309cc3e14c7deff987c5870e4b986616c646572706174682e6272656e6b746563682e636f6d
-https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
-https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70
 https://t.me/proxy?server=go.rebirthconnect.com&port=443&secret=ee2c4bbeca3fd78c78ba5cd10ffff74c86676f2e72656269727468636f6e6e6563742e636f6d
 https://t.me/proxy?server=91.99.169.183&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.198.251&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.200.13&port=8880&secret=79e344818749bd7ac519130220c25d09
