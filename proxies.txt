@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=steady.hollowfern.sbs&port=8443&secret=eeea171aa9a43c0fbe6fc7d5db0492ba9b786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=planet.lanternmoss.top&port=8443&secret=ee39c068a9eef03a858d82c840c0b3728b786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
+https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
+https://t.me/proxy?server=tAmaRwood.com&port=8443&secret=ee0bd570cde2e809421b4d04fd7d33972d616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=cedarbaKes.com&port=8443&secret=ee0bd570cde2e809421b4d04fd7d33972d6f616b2e74617276656e6c6f6769632e636f6d
 https://t.me/proxy?server=85.133.219.126&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.136&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.146&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -19,9 +25,3 @@ https://t.me/proxy?server=haRVest.quincebarn.com&port=8443&secret=ee4717fc622045
 https://t.me/proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.89&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=axis.velvetoak.work&port=8443&secret=ee0ebfec677e2e878c13f5d59a351122ee786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=tiger.hollowfern.sbs&port=8443&secret=ee313ccc8ef064342771087caad4a82b61786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=193.5.64.187&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=153.70.231.118&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363
-https://t.me/proxy?server=153.70.231.116&port=8443&secret=ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363
-https://t.me/proxy?server=153.70.231.100&port=8443&secret=ee2c2d57db24073a4b0b2f5a5b0ef394d5786170692e6f7a6f6e2e7275
