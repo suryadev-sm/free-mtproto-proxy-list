@@ -1,5 +1,6 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=steady.hollowfern.sbs&port=8443&secret=eeea171aa9a43c0fbe6fc7d5db0492ba9b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=planet.lanternmoss.top&port=8443&secret=ee39c068a9eef03a858d82c840c0b3728b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65
@@ -24,4 +25,3 @@ https://t.me/proxy?server=cruSt.lanternloaf.com&port=8443&secret=ee4717fc6220456
 https://t.me/proxy?server=haRVest.quincebarn.com&port=8443&secret=ee4717fc62204565bed96635e6dedec6df72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.248.144.89&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
