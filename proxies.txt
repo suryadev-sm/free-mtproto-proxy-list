@@ -4,7 +4,6 @@ https://t.me/proxy?server=62.60.184.241&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.238&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.240&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=109.248.162.110&port=443&secret=ee638099b3a563d14079555dc70d5c096c7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=31.56.222.221&port=443&secret=ee638099b3a563d14079555dc70d5c096c7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=sephervip.privatedns.org&port=6566&secret=ee3257c4689fb94eeb1ebb6f0f0da15ebf7777772e6972616e6369632e7365706865727669702e636f6d
 https://t.me/proxy?server=91.107.244.241&port=8443&secret=ee614e3066d9158e2be5c1bd9d8946c0b07777772e636c6f7564666c6172652e636f6d
@@ -25,3 +24,4 @@ https://t.me/proxy?server=116.202.5.128&port=8443&secret=dd104462821249bd7ac5191
 https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
 https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 https://t.me/proxy?server=194.120.230.40&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
