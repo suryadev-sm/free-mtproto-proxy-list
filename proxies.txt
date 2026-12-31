@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=reef.hollowfern.sbs&port=8443&secret=ee8af0e46b1c0e802d31620ab088dbe5c2786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=cobalt.lanternmoss.top&port=8443&secret=ee7cd9afb6618f1dbdf11318c0770aee64786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664
+https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
 https://t.me/proxy?server=65.109.98.207&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 https://t.me/proxy?server=168.119.142.36&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
@@ -19,9 +23,5 @@ https://t.me/proxy?server=vbn.o5l.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.199.136&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=31.15.17.200&port=443&secret=eeb0a5f3e383cd2ceec0f0241fa9b7b1387777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=185.19.33.63&port=443&secret=eed685c28dc6aa2cd989f8c90344159be47777772e6d6963726f736f66742e636f6d
-https://t.me/proxy?server=185.19.33.63&port=8443&secret=ee54979f17b221fdc24c9c18fd31594bd97777772e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=mirage.velvetoak.work&port=8443&secret=ee329874c0d1e59be85ffc73645f04aa09786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=silver.hollowfern.sbs&port=8443&secret=ee7d802c4dc6ebe610b7302b7095f184a3786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=85.133.219.127&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
