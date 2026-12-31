@@ -18,10 +18,10 @@ https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a
 https://t.me/proxy?server=clean.lanternmoss.top&port=8443&secret=ee87883b5d8a16b4c6e1976d7c1cf4416b786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=vertex.hollowfern.sbs&port=8443&secret=ee44f33295547b09ac13649a4c51c296f6786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d0874656c65646f6d656e2e6c6f6c
 https://t.me/proxy?server=85.133.219.148&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=194.60.228.51&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.190&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.191&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.192&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.130&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
