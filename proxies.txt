@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=ivory.hollowfern.sbs&port=8443&secret=ee9c56b21b071b1314a35371c9db6b56ed786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=fresh.velvetoak.work&port=8443&secret=eeac2e6aa9e9389f15b9c74eef95c30bbf786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=BUns.lanternloaf.com&port=8443&secret=ee6a39e9d7ed5ff69c3b66432696f2492f6865617468706174682e646f726e61766f6c742e636f6d
+https://t.me/proxy?server=jaMs.quincebarn.com&port=8443&secret=ee6a39e9d7ed5ff69c3b66432696f2492f72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
@@ -21,7 +25,3 @@ https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e
 https://t.me/proxy?server=CruSt.lanternloaf.com&port=8443&secret=eeda473c0df5294ffaddcf4b67b44900dd6865617468706174682e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=harvESt.quincebarn.com&port=8443&secret=eeda473c0df5294ffaddcf4b67b44900dd72697665722e6b657374726f627974652e636f6d
 https://t.me/proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
-https://t.me/proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70
-https://t.me/proxy?server=62.60.223.170&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=lotus.lanternmoss.top&port=8443&secret=ee19e801a0bfe1a0440038ab178ccb0c74786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=vega.velvetoak.work&port=8443&secret=ee63865830e5cb09d1fc9e3a614a70f9d5786170692e6f7a6f6e2e7275
