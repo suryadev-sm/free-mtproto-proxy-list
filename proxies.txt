@@ -1,5 +1,12 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.200.201&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.199.147&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.199.146&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.196.105&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.194.239&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.165.139&port=443&secret=eedaf42a6b3a713550962f50c821501e907777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=176.117.107.69&port=443&secret=ee5955bbee60d4677e134aeb7616d85b2c7777772e6d6963726f736f66742e636f6d
 https://t.me/proxy?server=85.133.200.85&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.206&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.207&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
@@ -18,10 +25,3 @@ https://t.me/proxy?server=62.60.190.32&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3
 https://t.me/proxy?server=62.60.190.31&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 https://t.me/proxy?server=179.253.93.118&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc166616c636f6e2e6272656e6b746563682e636f6d
 https://t.me/proxy?server=178.83.46.158&port=443&secret=ee3e8205d9200dded12f308e590462c0307777772e736f6e792e636f2e756b
-https://t.me/proxy?server=85.133.200.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.205&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.80&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.81&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.84&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.203&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.200&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
