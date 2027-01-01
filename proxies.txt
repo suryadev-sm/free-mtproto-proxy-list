@@ -1,5 +1,13 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=upd.road-digger.info.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk%3D
+https://t.me/proxy?server=laser.hollowfern.sbs&port=8443&secret=ee6b90ae17084bbe682b270374b5917901786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=fern.velvetoak.work&port=8443&secret=ee0e64e9c23cb7c36a7bdba40eabaf39be786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=n970d88.lumenpost.top&port=443&secret=ee1b2ecd9fb81450171be785e75cf8f07d6d2e6c756d656e706f73742e746f70
+https://t.me/proxy?server=Cakes.cedarbakes.com&port=8443&secret=eeede129209dbbd21d51627906012582556f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=CAtalog.tamarwood.com&port=8443&secret=eeede129209dbbd21d5162790601258255616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=65.109.176.240&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+https://t.me/proxy?server=65.109.189.206&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=olamo.rafkado-co.cyou.&port=443&secret=3YnjRIGHSb16wSEzAiDCXQk%3D
 https://t.me/proxy?server=stack.hollowfern.sbs&port=8443&secret=eed1933ca1f564a1d444d4c19394c4843f786170692e6f7a6f6e2e7275
@@ -17,11 +25,3 @@ https://t.me/proxy?server=fern.lanternmoss.top&port=8443&secret=ee7db479bb9f8042
 https://t.me/proxy?server=zenith.velvetoak.work&port=8443&secret=ee8a3710d2476a6976413c1654f262dc4d786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=85.133.200.217&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.216&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.214&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.209&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.171&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=46.224.16.43&port=443&secret=eec0de14c2bbeb40e40073a4f52fb75bcd7777772e62696e672e636f6d
-https://t.me/proxy?server=185.117.3.93&port=300&secret=79e344818749bd7ac519130220c25d09
-https://t.me/proxy?server=120.181.254.166&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d6561646f772e7061706572746561706f742e636f6d
-https://t.me/proxy?server=116.203.115.186&port=443&secret=ee1e72745b20476b929af5a4995bdbbb007777772e62696e672e636f6d
-https://t.me/proxy?server=taBles.tamarwood.com&port=8443&secret=ee434e6da30e1ad637836222a73ceddeb6616c646572706174682e6272656e6b746563682e636f6d
