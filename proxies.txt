@@ -1,5 +1,8 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=213.207.241.26&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=Sorena.ir.igakwvwa.info.&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d
+https://t.me/proxy?server=persian.gulf.ir.bcsadwtgd.info.&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d
 https://t.me/proxy?server=fresh.lanternmoss.top&port=8443&secret=ee1fa4f2a874585ce685a8bf862151929f786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=cosmo.hollowfern.sbs&port=8443&secret=eea016fd266380c5d4b6b4a9bbec2849ea786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
@@ -11,8 +14,8 @@ https://t.me/proxy?server=sorat-bala.ir.paeez-amad.info&port=88&secret=ee0000f00
 https://t.me/proxy?server=91.234.147.96&port=2021&secret=7gAAAAAAAAAAAAAAAAAAAABiaXNjb3R0aS55ZWt0YW5ldC5jb20
 https://t.me/proxy?server=5.75.223.130&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=5.222.217.161&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.209.37&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-https://t.me/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=Suodbo.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 https://t.me/proxy?server=brook.velvetoak.work&port=8443&secret=eec3fea4e02743b88d50fb57f212a0f357786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=aspen.hollowfern.sbs&port=8443&secret=ee387a13914598c71866258adf00a7a532786170692e6f7a6f6e2e7275
@@ -22,6 +25,3 @@ https://t.me/proxy?server=179.253.93.114&port=443&secret=ee4744890f29a9d82cf4673
 https://t.me/proxy?server=179.253.93.106&port=8443&secret=eed09fb30e9ba945e3eb272875413c8c9470686f656e69782e7061706572746561706f742e636f6d
 https://t.me/proxy?server=176.117.107.47&port=80&secret=ee1087896b06e7d23d84a8038dc98395247777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=176.117.107.21&port=52154&secret=ee2f9327050e5d5a43af0c727c7bd3db737777772e676f6f676c652e636f6d
-https://t.me/proxy?server=167.233.188.95&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=167.233.180.188&port=8443&secret=dd104462821249bd7ac519130220c25d09
-https://t.me/proxy?server=152.89.253.24&port=8443&secret=eec499107bc25da1adc3c027e6933015cc7777772e636c6f7564666c6172652e636f6d
