@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=85.133.200.170&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.200.169&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=zxcv.9l1.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.236.166.235&port=443&secret=7a531a2e65d2f62059a8f2bd90b480c5
 https://t.me/proxy?server=5.222.223.126&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -23,5 +25,3 @@ https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGR
 https://t.me/proxy?server=213.207.241.26&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=Sorena.ir.igakwvwa.info.&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d
 https://t.me/proxy?server=persian.gulf.ir.bcsadwtgd.info.&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d
-https://t.me/proxy?server=fresh.lanternmoss.top&port=8443&secret=ee1fa4f2a874585ce685a8bf862151929f786170692e6f7a6f6e2e7275
-https://t.me/proxy?server=cosmo.hollowfern.sbs&port=8443&secret=eea016fd266380c5d4b6b4a9bbec2849ea786170692e6f7a6f6e2e7275
