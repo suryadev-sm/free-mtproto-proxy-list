@@ -1,5 +1,9 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=62.60.184.195&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.194&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.192&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=91.107.170.251&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=cakeS.cedarbakes.com&port=8443&secret=ee4a750f7f6b283e133ca5e83985c8948463616b65732e636564617262616b65732e636f6d
 https://t.me/proxy?server=CaTalog.tamarwood.com&port=8443&secret=ee4a750f7f6b283e133ca5e83985c89484636174616c6f672e74616d6172776f6f642e636f6d
 https://t.me/proxy?server=tamaRwoOd.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be616c646572706174682e6272656e6b746563682e636f6d
@@ -20,7 +24,3 @@ https://t.me/proxy?server=179.253.93.14&port=443&secret=eefd7fd1e8f728bad75c6c2c
 https://t.me/proxy?server=120.181.254.80&port=443&secret=ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275
 https://t.me/proxy?server=120.181.254.50&port=443&secret=ee827bb7e0257a090d747ba7dde413ab05786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=120.181.254.100&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d
-https://t.me/proxy?server=85.133.219.128&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.219.147&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.152&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.151&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
