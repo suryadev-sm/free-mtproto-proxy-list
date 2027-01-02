@@ -1,5 +1,7 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=meli.markazi.9l1.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=87.248.129.48&port=8080&secret=104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=80.224.179.92&port=8880&secret=624f19adea3a1e4afefb007ffad2fd2a
 https://t.me/proxy?server=65.109.252.233&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=65.109.252.178&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -23,5 +25,3 @@ https://t.me/proxy?server=31.57.61.91&port=8888&secret=ee0b1fb28a9b9cb58990de0dc
 https://t.me/proxy?server=179.253.93.122&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=179.253.93.104&port=443&secret=eed5807cd8ecfdb9637c270be7d14be62c6f7a6f6e2e7275
 https://t.me/proxy?server=120.181.254.15&port=8443&secret=ee0c935561cabb6ca6e9199d01ee1829386f616b2e74617276656e6c6f6769632e636f6d
-https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343
-https://t.me/proxy?server=buNs.lanternloaf.com&port=8443&secret=eed773a1b6f498fd0c0580f433f9d1e14862756e732e6c616e7465726e6c6f61662e636f6d
