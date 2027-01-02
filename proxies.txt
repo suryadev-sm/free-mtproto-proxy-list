@@ -1,5 +1,11 @@
 https://t.me/proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=tg.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=cakeS.cedarbakes.com&port=8443&secret=ee4a750f7f6b283e133ca5e83985c8948463616b65732e636564617262616b65732e636f6d
+https://t.me/proxy?server=CaTalog.tamarwood.com&port=8443&secret=ee4a750f7f6b283e133ca5e83985c89484636174616c6f672e74616d6172776f6f642e636f6d
+https://t.me/proxy?server=tamaRwoOd.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be616c646572706174682e6272656e6b746563682e636f6d
+https://t.me/proxy?server=cEdaRbakes.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be6f616b2e74617276656e6c6f6769632e636f6d
+https://t.me/proxy?server=GallEry.harborkiln.com&port=8443&secret=eeff932a6d4b88f2c8ade50f9004ff668667616c6c6572792e686172626f726b696c6e2e636f6d
+https://t.me/proxy?server=cafE.orchardloaf.com&port=8443&secret=eeff932a6d4b88f2c8ade50f9004ff6686636166652e6f7263686172646c6f61662e636f6d
 https://t.me/proxy?server=62.60.184.156&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.173&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.139&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
@@ -16,10 +22,5 @@ https://t.me/proxy?server=120.181.254.50&port=443&secret=ee827bb7e0257a090d747ba
 https://t.me/proxy?server=120.181.254.100&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d626972636862726f6f6b2e646f726e61766f6c742e636f6d
 https://t.me/proxy?server=85.133.219.128&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.219.147&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.153&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.152&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.151&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.219.94&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.200.85&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=meli.markazi.9l1.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=80.224.179.92&port=8880&secret=624f19adea3a1e4afefb007ffad2fd2a
